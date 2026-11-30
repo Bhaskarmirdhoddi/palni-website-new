@@ -1,4 +1,5 @@
 // Extracted from local content; copy, links and visual variants arrive through props.
+import ContactMenuLink from './ContactMenuLink'
 
 
 export default function MobileNavigationVariant2({ content }) {
@@ -163,6 +164,8 @@ export default function MobileNavigationVariant2({ content }) {
           {content.aSpace40}
         </a>
         {content.divSpace29}
+        <a {...content.officesLinkProps}>{content.officesLinkLabel}</a>
+        <ContactMenuLink content={content} />
         <a {...content.aProps22}>
           {content.aSpace43}
           {content.linkLabel22}

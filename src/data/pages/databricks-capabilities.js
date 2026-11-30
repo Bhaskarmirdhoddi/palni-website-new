@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -556,7 +558,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M3 5h18l-7 8v6l-4 2v-8z"
+                    "d": iconPaths.workflow
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -584,7 +586,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M4 8h14l-3-3 M20 16H6l3 3"
+                    "d": iconPaths.supplyChain
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -632,7 +634,7 @@ export default {
             "divSpace4": "\n        ",
             "articleSpace2": "\n        ",
             "divProps2": {
-              "className": "items"
+              "className": "items items-stacked"
             },
             "featureCardItems": [
               {
@@ -679,7 +681,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M8.6 13.5l6.8 4 M15.4 6.5l-6.8 4"
+                    "d": iconPaths.lineage
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -783,7 +785,7 @@ export default {
             "divSpace4": "\n        ",
             "articleSpace2": "\n        ",
             "divProps2": {
-              "className": "items"
+              "className": "items items-stacked"
             },
             "featureCardItems": [
               {
@@ -934,7 +936,7 @@ export default {
             "divSpace4": "\n        ",
             "articleSpace2": "\n        ",
             "divProps2": {
-              "className": "items"
+              "className": "items items-stacked"
             },
             "featureCardItems": [
               {
@@ -1009,7 +1011,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M8.6 13.5l6.8 4 M15.4 6.5l-6.8 4"
+                    "d": iconPaths.people
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -1085,7 +1087,7 @@ export default {
             "divSpace4": "\n        ",
             "articleSpace2": "\n        ",
             "divProps2": {
-              "className": "items"
+              "className": "items items-stacked"
             },
             "featureCardItems": [
               {
@@ -1255,7 +1257,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M20.5 20.5l-4.5-4.5"
+                    "d": iconPaths.analyticsQuery
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -1283,7 +1285,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M5 9h14v10H5z M12 5v4 M12 3.6a1.4 1.4 0 1 0 0 .01 M9 13.5v1 M15 13.5v1 M9.5 17h5 M2.5 12.5v3 M21.5 12.5v3"
+                    "d": iconPaths.conversations
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -1311,7 +1313,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M5 9h14v10H5z M12 5v4 M12 3.6a1.4 1.4 0 1 0 0 .01 M9 13.5v1 M15 13.5v1 M9.5 17h5 M2.5 12.5v3 M21.5 12.5v3"
+                    "d": iconPaths.systems
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -1339,7 +1341,7 @@ export default {
                   },
                   "svgSpace": "\n                ",
                   "pathProps": {
-                    "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+                    "d": iconPaths.analytics
                   },
                   "svgSpace2": "\n              ",
                   "divSpace2": "\n            ",
@@ -1443,7 +1445,7 @@ export default {
         },
         "svgSpace": "\n                  ",
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.conversations
         },
         "svgSpace2": "\n                ",
         "liSpace2": "\n              ",
@@ -1489,7 +1491,7 @@ export default {
         },
         "svgSpace5": "\n                  ",
         "pathProps3": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+          "d": iconPaths.checklist
         },
         "svgSpace6": "\n                ",
         "liSpace8": "\n              ",
@@ -1536,21 +1538,6 @@ export default {
         },
         "svgSpace4": "\n            ",
         "label": "214 501 0690",
-        "aProps2": {
-          "href": "/contact-us#locations"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "svgSpace5": "\n              ",
-        "pathProps3": {
-          "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-        },
-        "svgSpace6": "\n            ",
-        "linkLabel2": "8 offices across the USA and India"
       },
       "divSpace15": "\n      ",
       "divSpace16": "\n    ",

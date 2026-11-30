@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -267,7 +269,7 @@ export default {
           "focusable": "false"
         },
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.route
         },
         "h3Props": {
           "className": "h3d"
@@ -291,7 +293,7 @@ export default {
           "focusable": "false"
         },
         "pathProps2": {
-          "d": "M12 3v3M12 18v3M3 12h3M18 12h3 M12 8.5l1.2 2.3 2.3 1.2-2.3 1.2L12 15.5l-1.2-2.3L8.5 12l2.3-1.2z M5.6 5.6l1.6 1.6 M16.8 16.8l1.6 1.6"
+          "d": iconPaths.headset
         },
         "h3Props2": {
           "className": "h3d"
@@ -339,7 +341,7 @@ export default {
           "focusable": "false"
         },
         "pathProps4": {
-          "d": "M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z M20 20a3 3 0 0 1-3 2h-3"
+          "d": iconPaths.channels
         },
         "h3Props4": {
           "className": "h3d"
@@ -358,7 +360,7 @@ export default {
       "content": "\n"
     },
     {
-      "type": "CapabilitiesSection",
+      "type": "PrinciplesSection",
       "key": "capabilities",
       "content": {
         "sectionProps": {
@@ -385,412 +387,214 @@ export default {
         },
         "description": "From customer journeys and intelligent support to omnichannel service, operations, insights, and knowledge, we design CX as one connected experience rather than a collection of channels. Shared customer context, clear ownership, and a consistent path to resolution keep every interaction informed and seamless.",
         "divProps4": {
-          "className": "xp"
-        },
-        "divProps5": {
-          "className": "xp-tabs",
-          "role": "tablist",
-          "aria-label": "CX Capabilities",
-          "aria-orientation": "vertical"
-        },
-        "buttonProps": {
-          "role": "tab",
-          "id": "xt-customer-journeys",
-          "aria-controls": "xp-customer-journeys",
-          "aria-selected": "true",
-          "tabIndex": "0",
-          "type": "button"
-        },
-        "spanProps": {
-          "className": "icb sm"
-        },
-        "svgProps": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
-        },
-        "spanProps2": {},
-        "label": "Customer Journeys",
-        "buttonProps2": {
-          "role": "tab",
-          "id": "xt-intelligent-support",
-          "aria-controls": "xp-intelligent-support",
-          "aria-selected": "false",
-          "tabIndex": "-1",
-          "type": "button"
-        },
-        "spanProps3": {
-          "className": "icb sm"
-        },
-        "svgProps2": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps2": {
-          "d": "M12 3v3M12 18v3M3 12h3M18 12h3 M12 8.5l1.2 2.3 2.3 1.2-2.3 1.2L12 15.5l-1.2-2.3L8.5 12l2.3-1.2z M5.6 5.6l1.6 1.6 M16.8 16.8l1.6 1.6"
-        },
-        "spanProps4": {},
-        "label2": "Intelligent Support",
-        "buttonProps3": {
-          "role": "tab",
-          "id": "xt-service-operations",
-          "aria-controls": "xp-service-operations",
-          "aria-selected": "false",
-          "tabIndex": "-1",
-          "type": "button"
-        },
-        "spanProps5": {
-          "className": "icb sm"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps3": {
-          "d": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"
-        },
-        "spanProps6": {},
-        "label3": "Service Operations",
-        "buttonProps4": {
-          "role": "tab",
-          "id": "xt-omnichannel",
-          "aria-controls": "xp-omnichannel",
-          "aria-selected": "false",
-          "tabIndex": "-1",
-          "type": "button"
-        },
-        "spanProps7": {
-          "className": "icb sm"
-        },
-        "svgProps4": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps4": {
-          "d": "M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z M20 20a3 3 0 0 1-3 2h-3"
-        },
-        "spanProps8": {},
-        "label4": "Omnichannel",
-        "buttonProps5": {
-          "role": "tab",
-          "id": "xt-insights-and-analytics",
-          "aria-controls": "xp-insights-and-analytics",
-          "aria-selected": "false",
-          "tabIndex": "-1",
-          "type": "button"
-        },
-        "spanProps9": {
-          "className": "icb sm"
-        },
-        "svgProps5": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps5": {
-          "d": "M3 17l6-6 4 4 8-8 M15 7h6v6"
-        },
-        "spanProps10": {},
-        "label5": "Insights and Analytics",
-        "buttonProps6": {
-          "role": "tab",
-          "id": "xt-knowledge",
-          "aria-controls": "xp-knowledge",
-          "aria-selected": "false",
-          "tabIndex": "-1",
-          "type": "button"
-        },
-        "spanProps11": {
-          "className": "icb sm"
-        },
-        "svgProps6": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps6": {
-          "d": "M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z M20 4h-6a3 3 0 0 0-3 3 M20 4v14h-7"
-        },
-        "spanProps12": {},
-        "label6": "Knowledge",
-        "divProps6": {
-          "className": "xp-panels"
-        },
-        "divProps7": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-customer-journeys",
-          "aria-labelledby": "xt-customer-journeys"
-        },
-        "divProps8": {
-          "className": "xp-copy"
-        },
-        "spanProps13": {
-          "className": "xp-k"
-        },
-        "label7": "Customer Journeys",
-        "h3Props": {
-          "className": "h3d"
-        },
-        "cardTitle": "Journeys that stay connected",
-        "pProps2": {},
-        "description2": "Design and optimize end-to-end customer journeys across digital and human touchpoints. We find the handoffs that break the experience and reconnect them so the journey stays consistent.",
-        "ulProps": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps": {},
-        "text": "Journey design",
-        "liProps2": {},
-        "text2": "Touchpoints",
-        "liProps3": {},
-        "text3": "Handoffs",
-        "aProps": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel": "Talk to us about customer journeys",
-        "figureProps": {
-          "className": "xp-art has-img"
-        },
-        "imgProps": {
-          "src": "/assets/img/connected-customer-journeys.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        "divProps9": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-intelligent-support",
-          "aria-labelledby": "xt-intelligent-support",
-          "hidden": true
-        },
-        "divProps10": {
-          "className": "xp-copy"
-        },
-        "spanProps14": {
-          "className": "xp-k"
-        },
-        "label8": "Intelligent Support",
-        "h3Props2": {
-          "className": "h3d"
-        },
-        "cardTitle2": "Support that resolves faster",
-        "pProps3": {},
-        "description3": "Embed AI into customer interactions and support workflows for smarter routing and better resolution. We put assist where agents and customers already work so cases close faster without extra tools.",
-        "ulProps2": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps4": {},
-        "text4": "Routing",
-        "liProps5": {},
-        "text5": "AI assist",
-        "liProps6": {},
-        "text6": "Resolution",
-        "aProps2": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel2": "Talk to us about intelligent support",
-        "figureProps2": {
-          "className": "xp-art has-img"
-        },
-        "imgProps2": {
-          "src": "/assets/img/intelligent-support-resolution.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        "divProps11": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-service-operations",
-          "aria-labelledby": "xt-service-operations",
-          "hidden": true
-        },
-        "divProps12": {
-          "className": "xp-copy"
-        },
-        "spanProps15": {
-          "className": "xp-k"
-        },
-        "label9": "Service Operations",
-        "h3Props3": {
-          "className": "h3d"
-        },
-        "cardTitle3": "Service performance you can see",
-        "pProps4": {},
-        "description4": "Improve service performance with better case management and real-time insights. We make SLAs, queues, and ownership visible so leaders can see where work stalls and why.",
-        "ulProps3": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps7": {},
-        "text7": "Case management",
-        "liProps8": {},
-        "text8": "SLAs",
-        "liProps9": {},
-        "text9": "Visibility",
-        "aProps3": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel3": "Talk to us about service operations",
-        "figureProps3": {
-          "className": "xp-art has-img"
-        },
-        "imgProps3": {
-          "src": "/assets/img/visible-service-operations.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        "divProps13": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-omnichannel",
-          "aria-labelledby": "xt-omnichannel",
-          "hidden": true
-        },
-        "divProps14": {
-          "className": "xp-copy"
-        },
-        "spanProps16": {
-          "className": "xp-k"
-        },
-        "label10": "Omnichannel",
-        "h3Props4": {
-          "className": "h3d"
-        },
-        "cardTitle4": "One support model across channels",
-        "pProps5": {},
-        "description5": "Voice, chat, email, and digital channels managed in a unified support model. Customers keep the same context and ownership as they move between channels, instead of starting over.",
-        "ulProps4": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps10": {},
-        "text10": "Voice",
-        "liProps11": {},
-        "text11": "Chat",
-        "liProps12": {},
-        "text12": "Email",
-        "aProps4": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel4": "Talk to us about omnichannel",
-        "figureProps4": {
-          "className": "xp-art has-img"
-        },
-        "imgProps4": {
-          "src": "/assets/img/unified-omnichannel-context.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        "divProps15": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-insights-and-analytics",
-          "aria-labelledby": "xt-insights-and-analytics",
-          "hidden": true
-        },
-        "divProps16": {
-          "className": "xp-copy"
-        },
-        "spanProps17": {
-          "className": "xp-k"
-        },
-        "label11": "Insights and Analytics",
-        "h3Props5": {
-          "className": "h3d"
-        },
-        "cardTitle5": "Experience measured, not guessed",
-        "pProps6": {},
-        "description6": "Capture and analyze interaction data to understand behavior, sentiment, and service performance. We turn those signals into actions teams can use — not a dashboard that sits unused.",
-        "ulProps5": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps13": {},
-        "text13": "Sentiment",
-        "liProps14": {},
-        "text14": "Behaviour",
-        "liProps15": {},
-        "text15": "Service performance",
-        "aProps5": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel5": "Talk to us about insights and analytics",
-        "figureProps5": {
-          "className": "xp-art has-img"
-        },
-        "imgProps5": {
-          "src": "/assets/img/actionable-customer-insights.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        "divProps17": {
-          "className": "xp-panel",
-          "role": "tabpanel",
-          "id": "xp-knowledge",
-          "aria-labelledby": "xt-knowledge",
-          "hidden": true
-        },
-        "divProps18": {
-          "className": "xp-copy"
-        },
-        "spanProps18": {
-          "className": "xp-k"
-        },
-        "label12": "Knowledge",
-        "h3Props6": {
-          "className": "h3d"
-        },
-        "cardTitle6": "Answers that stay consistent",
-        "pProps7": {},
-        "description7": "Centralize knowledge bases to enable faster resolution and consistent customer responses. Agents and customers get the same answer from owned content, so service quality does not depend on who picks up the case.",
-        "ulProps6": {
-          "className": "xp-tags",
-          "aria-label": "Includes"
-        },
-        "liProps16": {},
-        "text16": "Knowledge bases",
-        "liProps17": {},
-        "text17": "Consistency",
-        "liProps18": {},
-        "text18": "Faster resolution",
-        "aProps6": {
-          "className": "link more",
-          "href": "/contact-us"
-        },
-        "linkLabel6": "Talk to us about knowledge",
-        "figureProps6": {
-          "className": "xp-art has-img"
-        },
-        "imgProps6": {
-          "src": "/assets/img/consistent-customer-knowledge.webp",
-          "alt": "",
-          "loading": "lazy",
-          "decoding": "async"
-        }
+          "className": "tiles"
+        },
+        "featureCardItems": [
+          {
+            "key": "xp-customer-journeys",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-customer-journeys"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": iconPaths.route
+              },
+              "cardTitle": "Customer Journeys",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Design and optimize end-to-end customer journeys across digital and human touchpoints. We find the handoffs that break the experience and reconnect them so the journey stays consistent.",
+              "details": {
+                "headline": "Journeys that stay connected",
+                "items": [
+                  "Journey design",
+                  "Touchpoints",
+                  "Handoffs"
+                ]
+              }
+            }
+          },
+          {
+            "key": "xp-intelligent-support",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-intelligent-support"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": iconPaths.headset
+              },
+              "cardTitle": "Intelligent Support",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Embed AI into customer interactions and support workflows for smarter routing and better resolution. We put assist where agents and customers already work so cases close faster without extra tools.",
+              "details": {
+                "headline": "Support that resolves faster",
+                "items": [
+                  "Routing",
+                  "AI assist",
+                  "Resolution"
+                ]
+              }
+            }
+          },
+          {
+            "key": "xp-service-operations",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-service-operations"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"
+              },
+              "cardTitle": "Service Operations",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Improve service performance with better case management and real-time insights. We make SLAs, queues, and ownership visible so leaders can see where work stalls and why.",
+              "details": {
+                "headline": "Service performance you can see",
+                "items": [
+                  "Case management",
+                  "SLAs",
+                  "Visibility"
+                ]
+              }
+            }
+          },
+          {
+            "key": "xp-omnichannel",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-omnichannel"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": iconPaths.channels
+              },
+              "cardTitle": "Omnichannel",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Voice, chat, email, and digital channels managed in a unified support model. Customers keep the same context and ownership as they move between channels, instead of starting over.",
+              "details": {
+                "headline": "One support model across channels",
+                "items": [
+                  "Voice",
+                  "Chat",
+                  "Email"
+                ]
+              }
+            }
+          },
+          {
+            "key": "xp-insights-and-analytics",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-insights-and-analytics"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": iconPaths.analytics
+              },
+              "cardTitle": "Insights and Analytics",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Capture and analyze interaction data to understand behavior, sentiment, and service performance. We turn those signals into actions teams can use — not a dashboard that sits unused.",
+              "details": {
+                "headline": "Experience measured, not guessed",
+                "items": [
+                  "Sentiment",
+                  "Behaviour",
+                  "Service performance"
+                ]
+              }
+            }
+          },
+          {
+            "key": "xp-knowledge",
+            "content": {
+              "divProps": {
+                "className": "tile",
+                "id": "xp-knowledge"
+              },
+              "spanProps": {
+                "className": "icb"
+              },
+              "svgProps": {
+                "className": "ic",
+                "viewBox": "0 0 24 24",
+                "aria-hidden": "true",
+                "focusable": "false"
+              },
+              "pathProps": {
+                "d": iconPaths.book
+              },
+              "cardTitle": "Knowledge",
+              "h3Props": {
+                "className": "h4d"
+              },
+              "description": "Centralize knowledge bases to enable faster resolution and consistent customer responses. Agents and customers get the same answer from owned content, so service quality does not depend on who picks up the case.",
+              "details": {
+                "headline": "Answers that stay consistent",
+                "items": [
+                  "Knowledge bases",
+                  "Consistency",
+                  "Faster resolution"
+                ]
+              }
+            }
+          }
+        ]
       }
     },
     {
@@ -838,10 +642,12 @@ export default {
             "aria-hidden": "true"
           },
           "pathProps": {
-            "d": "M4 10L10 4M5 4h5v5",
+            "d": iconPaths.buttonArrow,
             "fill": "none",
             "stroke": "currentColor",
-            "strokeWidth": "1.4"
+            "strokeWidth": "1.4",
+            "strokeLinecap": "round",
+            "strokeLinejoin": "round"
           }
         }
       }
@@ -886,10 +692,7 @@ export default {
             "key": "FeatureCardVariant3-24d301f1",
             "space": "",
             "content": {
-              "aProps": {
-                "className": "tile offer",
-                "href": "/contact-us"
-              },
+              "articleProps": { "className": "tile offer" },
               "spanProps": {
                 "className": "pill"
               },
@@ -915,21 +718,14 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Journey friction map, ranked fixes, and a 90-day CX path.",
-              "spanProps3": {
-                "className": "link more"
-              },
-              "label4": "Request this"
+              "label3": "Journey friction map, ranked fixes, and a 90-day CX path."
             }
           },
           {
             "key": "FeatureCardVariant3-5c5a2493",
             "space": "",
             "content": {
-              "aProps": {
-                "className": "tile offer",
-                "href": "/contact-us"
-              },
+              "articleProps": { "className": "tile offer" },
               "spanProps": {
                 "className": "pill"
               },
@@ -955,21 +751,14 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Support flow map, assist opportunities, and a fundable automation scope.",
-              "spanProps3": {
-                "className": "link more"
-              },
-              "label4": "Request this"
+              "label3": "Support flow map, assist opportunities, and a fundable automation scope."
             }
           },
           {
             "key": "FeatureCardVariant3-65f8993b",
             "space": "",
             "content": {
-              "aProps": {
-                "className": "tile offer",
-                "href": "/contact-us"
-              },
+              "articleProps": { "className": "tile offer" },
               "spanProps": {
                 "className": "pill"
               },
@@ -995,21 +784,14 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Channel operating model, case ownership rules, and an implementation plan.",
-              "spanProps3": {
-                "className": "link more"
-              },
-              "label4": "Request this"
+              "label3": "Channel operating model, case ownership rules, and an implementation plan."
             }
           },
           {
             "key": "FeatureCardVariant3-f9d51295",
             "space": "",
             "content": {
-              "aProps": {
-                "className": "tile offer",
-                "href": "/contact-us"
-              },
+              "articleProps": { "className": "tile offer" },
               "spanProps": {
                 "className": "pill"
               },
@@ -1035,11 +817,7 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Knowledge gap list, ownership model, and a first consistent answer set.",
-              "spanProps3": {
-                "className": "link more"
-              },
-              "label4": "Request this"
+              "label3": "Knowledge gap list, ownership model, and a first consistent answer set."
             }
           }
         ]
@@ -1255,7 +1033,7 @@ export default {
                 "focusable": "false"
               },
               "pathProps": {
-                "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+                "d": iconPaths.route
               },
               "h3Props": {},
               "cardTitle": "Journey Expertise",
@@ -1278,7 +1056,7 @@ export default {
                 "focusable": "false"
               },
               "pathProps": {
-                "d": "M12 3l9 5-9 5-9-5z M3 12.5l9 5 9-5 M3 17l9 5 9-5"
+                "d": iconPaths.integration
               },
               "h3Props": {},
               "cardTitle": "Platform Fluency",
@@ -1408,7 +1186,7 @@ export default {
             "focusable": "false"
           },
           "pathProps": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+            "d": iconPaths.conversations
           },
           "divProps": {},
           "bProps": {},
@@ -1444,7 +1222,7 @@ export default {
             "focusable": "false"
           },
           "pathProps3": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+            "d": iconPaths.checklist
           },
           "divProps3": {},
           "bProps3": {},
@@ -1480,19 +1258,6 @@ export default {
             "d": "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
           },
           "label": "214 501 0690",
-          "aProps2": {
-            "href": "/contact-us#locations"
-          },
-          "svgProps3": {
-            "className": "ic",
-            "viewBox": "0 0 24 24",
-            "aria-hidden": "true",
-            "focusable": "false"
-          },
-          "pathProps3": {
-            "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-          },
-          "linkLabel2": "8 offices across the USA and India"
         }
       }
     },

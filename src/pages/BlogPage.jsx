@@ -1,6 +1,8 @@
 ﻿import { useLayoutEffect, useState } from 'react'
 import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import PageLayout from '../components/composed/PageLayout'
+import InlineArrow from '../components/composed/InlineArrow'
+import useReadingNavigation from '../components/sections/useReadingNavigation'
 import { chromeByPage } from '../data/pages/navigation'
 import { archivePath, blogMetadata, blogMetaTags, journalDescription, pageSize, posts } from '../content/blog'
 import { initSite } from '../vendor/site'
@@ -69,7 +71,7 @@ function Card({ post, featured = false }) {
           <Heading id={`journal-title-${post.id}`}>{post.title}</Heading>
           <p className="journal-excerpt">{post.excerpt}</p>
           <PostMeta post={post} />
-          <span className="journal-read">Read article <span aria-hidden="true">↗</span></span>
+          <span className="journal-read">Read article <span><InlineArrow /></span></span>
         </div>
       </Link>
     </article>
@@ -139,7 +141,7 @@ function Archive() {
           </div>
           <div className="journal-hero-intro">
             <p className="lead">{journalDescription}</p>
-            <a href="#latest-insights" className="journal-read">Explore the journal <span aria-hidden="true">↓</span></a>
+            <a href="#latest-insights" className="journal-read">Explore the journal <span><InlineArrow direction="down" /></span></a>
           </div>
         </div>
       </section>
@@ -179,12 +181,12 @@ function Archive() {
           )}
           {lastPage > 1 && (
             <nav aria-label="Article pages" className="journal-pagination">
-              {page > 1 && <Link to={urlFor(page - 1) + '#latest-insights'} rel="prev">← Previous</Link>}
+              {page > 1 && <Link to={urlFor(page - 1) + '#latest-insights'} rel="prev"><InlineArrow direction="left" /> Previous</Link>}
               {Array.from({ length: lastPage }, (_, index) => {
                 const target = index + 1
                 return <Link key={target} to={urlFor(target) + '#latest-insights'} aria-label={`Page ${target}`} aria-current={target === page ? 'page' : undefined}>{target}</Link>
               })}
-              {page < lastPage && <Link to={urlFor(page + 1) + '#latest-insights'} rel="next">Next →</Link>}
+              {page < lastPage && <Link to={urlFor(page + 1) + '#latest-insights'} rel="next">Next <InlineArrow /></Link>}
             </nav>
           )}
         </section>
@@ -210,7 +212,7 @@ function Share({ post }) {
   return (
     <div className="journal-share" role="group" aria-label="Share this article">
       <span>Share</span>
-      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer">LinkedIn <span><InlineArrow direction="up-right" /></span></a>
       <a href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encoded}`}>Email</a>
       <button type="button" onClick={copy}>Copy link</button>
       <span role="status">{feedback}</span>
@@ -220,6 +222,7 @@ function Share({ post }) {
 
 function Article({ post }) {
   useBlogMetadata(post, 1)
+  const navRef = useReadingNavigation(post.outline)
   const index = posts.indexOf(post)
   const related = posts.filter(other => other !== post)
     .sort((left, right) => right.tags.filter(tag => post.tags.some(item => item.slug === tag.slug)).length -
@@ -246,7 +249,7 @@ function Article({ post }) {
         <div className="journal-reading">
           {post.outline.length >= 4 && (
             <aside className="journal-toc">
-              <nav aria-label="On this page">
+              <nav ref={navRef} aria-label="On this page">
                 <p className="journal-kicker">On this page</p>
                 <ul>{post.outline.map(item => <li key={item.id} className={item.depth === 3 ? 'journal-toc-sub' : undefined}><a href={`#${item.id}`}>{item.label}</a></li>)}</ul>
               </nav>
@@ -260,13 +263,13 @@ function Article({ post }) {
         </div>
       </article>
       <nav aria-label="Adjacent articles" className="journal-neighbors">
-        {previous && <Link to={previous.path}><span className="journal-kicker">← Previous article</span>{previous.title}</Link>}
-        {next && <Link to={next.path}><span className="journal-kicker">Next article →</span>{next.title}</Link>}
+        {previous && <Link to={previous.path}><span className="journal-kicker"><InlineArrow direction="left" /> Previous article</span>{previous.title}</Link>}
+        {next && <Link to={next.path}><span className="journal-kicker">Next article <InlineArrow /></span>{next.title}</Link>}
       </nav>
       <section className="journal-related" aria-labelledby="journal-related">
         <div className="journal-index-head">
           <h2 id="journal-related">Related articles</h2>
-          <Link className="journal-read" to={archivePath()}>Back to all insights <span aria-hidden="true">↗</span></Link>
+          <Link className="journal-read" to={archivePath()}>Back to all insights <span><InlineArrow /></span></Link>
         </div>
         <div className="journal-grid">{related.map(item => <Card post={item} key={item.id} />)}</div>
       </section>

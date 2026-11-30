@@ -23,12 +23,6 @@ export default function MegaMenu({ content }) {
       {content.divSpace2}
       <div {...content.divProps2}>
         {content.divSpace3}
-        <p {...content.pProps}>
-          {content.pSpace}
-          {content.description}
-          {content.pSpace2}
-        </p>
-        {content.divSpace4}
         <div {...content.divProps3}>
           {content.divSpace5}
           <PracticeNavigation content={content.practiceNavigation} />

@@ -3,6 +3,7 @@ import { Fragment } from 'react'
 import OfficeCard from './OfficeCard'
 
 export default function LocationsSection({ content }) {
+  const Heading = content.headingTag ?? 'h2'
   return (
     <section {...content.sectionProps}>
       {content.sectionSpace}
@@ -12,11 +13,11 @@ export default function LocationsSection({ content }) {
           {content.divSpace2}
           <div {...content.divProps3}>
             {content.divSpace3}
-            <h2 {...content.h2Props}>
+            <Heading {...content.headingProps}>
               {content.h2Space}
               {content.heading}
               {content.h2Space2}
-            </h2>
+            </Heading>
             {content.divSpace4}
           </div>
           {content.divSpace5}

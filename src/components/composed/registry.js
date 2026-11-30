@@ -12,7 +12,6 @@ import PeopleSection from './PeopleSection'
 import DiscoveryCTA from './DiscoveryCTA'
 import HeroSubSectionVariant2 from './HeroSubSectionVariant2'
 import FocusSection from './FocusSection'
-import CapabilitiesSection from './CapabilitiesSection'
 import TalkSection from './TalkSection'
 import OffersSection from './OffersSection'
 import HowSectionVariant2 from './HowSectionVariant2'
@@ -30,6 +29,7 @@ import DiscoveryCTAVariant2 from './DiscoveryCTAVariant2'
 import HeroSubSectionVariant4 from './HeroSubSectionVariant4'
 import FormSection from './FormSection'
 import LocationsSection from './LocationsSection'
+import { ContactTeamSection } from './ContactTeam'
 import HeroSubSectionVariant5 from './HeroSubSectionVariant5'
 import ResultsSectionVariant2 from './ResultsSectionVariant2'
 import HeroSubHasSceneSection from './HeroSubHasSceneSection'
@@ -62,5 +62,5 @@ import LibrarySection from './LibrarySection'
 import { PolicyHero, PolicyContent } from '../sections/PolicySections'
 import PageLayout from './PageLayout'
 
-export const sectionRegistry = { ServiceIntroSection, HeroSubSection, StorySection, PhilosophySection, PrinciplesSection, HowSection, RoutesSection, LeadershipSection, FootprintSection, PartnersSection, PeopleSection, DiscoveryCTA, HeroSubSectionVariant2, FocusSection, CapabilitiesSection, TalkSection, OffersSection, HowSectionVariant2, ResultsSection, WhySection, HeroSubSectionVariant3, ValuesSection, NumbersSection, TeamSection, TracksSection, OpenrolesSection, LifeSection, HireSection, DiscoveryCTAVariant2, HeroSubSectionVariant4, FormSection, LocationsSection, HeroSubSectionVariant5, ResultsSectionVariant2, HeroSubHasSceneSection, SectionNavigation, ValueSection, SecSection, CertifiedSection, IndustriesSection, SolutionsSection, ScaleSection, HeroSubHasSceneSectionVariant2, PracticeSection, JourneySection, IntelligenceSection, HeroSection, TrustSection, ServicesSection, ProofSection, CareersSection, SalesforceOverviewSection, UsecasesSection, HeroSubHasSceneSectionVariant3, PartnerSection, SolutionsSectionVariant2, VoicecueSection, UsecasesSectionVariant2, AcceleratorsSection, HeroSubSectionVariant6, LibrarySection, PolicyHero, PolicyContent }
+export const sectionRegistry = { ServiceIntroSection, HeroSubSection, StorySection, PhilosophySection, PrinciplesSection, HowSection, RoutesSection, LeadershipSection, FootprintSection, PartnersSection, PeopleSection, DiscoveryCTA, HeroSubSectionVariant2, FocusSection, TalkSection, OffersSection, HowSectionVariant2, ResultsSection, WhySection, HeroSubSectionVariant3, ValuesSection, NumbersSection, TeamSection, TracksSection, OpenrolesSection, LifeSection, HireSection, DiscoveryCTAVariant2, HeroSubSectionVariant4, FormSection, LocationsSection, ContactTeamSection, HeroSubSectionVariant5, ResultsSectionVariant2, HeroSubHasSceneSection, SectionNavigation, ValueSection, SecSection, CertifiedSection, IndustriesSection, SolutionsSection, ScaleSection, HeroSubHasSceneSectionVariant2, PracticeSection, JourneySection, IntelligenceSection, HeroSection, TrustSection, ServicesSection, ProofSection, CareersSection, SalesforceOverviewSection, UsecasesSection, HeroSubHasSceneSectionVariant3, PartnerSection, SolutionsSectionVariant2, VoicecueSection, UsecasesSectionVariant2, AcceleratorsSection, HeroSubSectionVariant6, LibrarySection, PolicyHero, PolicyContent }
 export const layoutRegistry = { PageLayout }

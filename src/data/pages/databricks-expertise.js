@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -378,7 +380,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M8.6 13.5l6.8 4 M15.4 6.5l-6.8 4"
+              "d": iconPaths.lineage
             },
             "h3Props": {
               "className": "h4d"
@@ -459,7 +461,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M8 12.2l2.8 2.8L16 9.5"
+              "d": iconPaths.heartPulse
             },
             "h3Props": {
               "className": "h4d"
@@ -486,7 +488,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+              "d": iconPaths.analytics
             },
             "h3Props": {
               "className": "h4d"
@@ -572,7 +574,7 @@ export default {
           "focusable": "false"
         },
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.conversations
         },
         "divProps": {},
         "bProps": {},
@@ -608,7 +610,7 @@ export default {
           "focusable": "false"
         },
         "pathProps3": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+          "d": iconPaths.checklist
         },
         "divProps3": {},
         "bProps3": {},
@@ -644,19 +646,6 @@ export default {
           "d": "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
         },
         "label": "214 501 0690",
-        "aProps2": {
-          "href": "/contact-us#locations"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps3": {
-          "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-        },
-        "linkLabel2": "8 offices across the USA and India"
       }
     }
   },

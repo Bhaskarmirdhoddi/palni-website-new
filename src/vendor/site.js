@@ -291,7 +291,7 @@ export function initSite() {
   if (!reduce && canHover) {
     const glow = document.querySelector('.bg .glow'); let gq = null;
     if (glow) addEventListener('pointermove', e => { if (gq) return; gq = requestAnimationFrame(() => { gq = null; glow.style.transform = `translate(${e.clientX - 320}px, ${e.clientY - 320}px)`; }); }, { passive: true });
-    document.querySelectorAll('.btn').forEach(b => {
+    document.querySelectorAll('.btn:not(:has(svg))').forEach(b => {
       b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${((e.clientX - r.left) / r.width - .5) * 8}px, ${((e.clientY - r.top) / r.height - .5) * 6}px)`; });
       b.addEventListener('pointerleave', () => { b.style.transform = ''; });
     });
@@ -322,38 +322,9 @@ export function initSite() {
     tickClock(); setInterval(tickClock, 30000);
   }
 
-  /* ---------------- careers: roles filter, search, accordion ---------------- */
-  const roleList = document.querySelector('.roles');
-  if (roleList) {
-    const roles = [...roleList.querySelectorAll('.role')];
-    const chips = [...document.querySelectorAll('[data-team]')].filter(b => b.tagName === 'BUTTON');
-    const q = document.getElementById('role-q'), empty = document.getElementById('roles-empty');
-    let team = 'all';
-    const run = () => {
-      const term = (q?.value || '').trim().toLowerCase(); let shown = 0;
-      roles.forEach(r => { const ok = (team === 'all' || r.dataset.team === team) && (!term || r.dataset.q.includes(term)); r.hidden = !ok; if (ok) shown++; });
-      chips.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.team === team)));
-      if (empty) empty.hidden = shown > 0;
-    };
-    chips.forEach(b => b.addEventListener('click', () => { team = b.dataset.team; run(); }));
-    q?.addEventListener('input', run);
-    roles.forEach(r => {
-      const b = r.querySelector(':scope > button'), d = r.querySelector('.detail');
-      b.addEventListener('click', () => { const open = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(open)); d.hidden = !open; r.toggleAttribute('data-open', open); });
-    });
-    document.querySelectorAll('.track-card[data-track]').forEach(a => a.addEventListener('click', () => {
-      const t = a.dataset.track; if (chips.some(c => c.dataset.team === t)) { team = t; if (q) q.value = ''; run(); }
-    }));
-  }
   /* ---------------- tabs ---------------- */
   document.querySelectorAll('[role="tablist"]').forEach(list => {
     const tabs = [...list.querySelectorAll('[role="tab"]')];
-    if (list.classList.contains('xp-tabs')) {
-      const narrow = matchMedia('(max-width: 760px)');
-      const updateOrientation = () => list.setAttribute('aria-orientation', narrow.matches ? 'horizontal' : 'vertical');
-      updateOrientation();
-      narrow.addEventListener('change', updateOrientation);
-    }
     const select = (tab, focus) => {
       tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; const p = document.getElementById(t.getAttribute('aria-controls')); if (p) p.hidden = !on; });
       if (focus) tab.focus();
@@ -389,25 +360,6 @@ export function initSite() {
     fromHash(); addEventListener('hashchange', fromHash);
   }
 
-  /* ---------------- contact form ---------------- */
-  const form = document.getElementById('enquiry');
-  if (form) {
-    const done = document.getElementById('enquiry-done');
-    const check = el => {
-      const err = document.getElementById(el.id + '-err'); let msg = '';
-      if (el.required && !el.value.trim()) msg = 'Enter your ' + el.dataset.label.toLowerCase() + '.';
-      else if (el.type === 'email' && el.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)) msg = 'Enter a work email in the format name@company.com.';
-      el.setAttribute('aria-invalid', msg ? 'true' : 'false'); if (err) err.textContent = msg; return !msg;
-    };
-    form.querySelectorAll('input[required], input[type=email]').forEach(el => el.addEventListener('blur', () => check(el)));
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const bad = [...form.querySelectorAll('input[required], input[type=email]')].filter(el => !check(el));
-      if (bad.length) { bad[0].focus(); return; }
-      form.hidden = true; done.hidden = false; done.focus();
-    });
-    document.getElementById('enquiry-again')?.addEventListener('click', () => { form.reset(); form.hidden = false; done.hidden = true; form.querySelector('input')?.focus(); });
-  }
 })();
 
 /* ---------------- outcome slider ---------------- */

@@ -62,8 +62,6 @@ export default function ReferencePage({ page }) {
     window.dispatchEvent(new HashChangeEvent('hashchange'))
     const hash = location.hash.slice(1)
     if (hash) {
-      const service = document.getElementById(`service-${hash}`)
-      if (service) service.checked = true
       requestAnimationFrame(() => {
         document.getElementById(hash)?.scrollIntoView({ block: 'start' })
       })

@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -451,7 +453,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z M20 4h-6a3 3 0 0 0-3 3 M20 4v14h-7"
+              "d": iconPaths.book
             },
             "h3Props": {
               "className": "h4d"
@@ -655,7 +657,7 @@ export default {
         "focusable": "false"
       },
       "pathProps2": {
-        "d": "M9 3h6 M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3 M7 15h10"
+        "d": iconPaths.checklist
       },
       "h3Props2": {
         "className": "h3d"
@@ -1269,7 +1271,7 @@ export default {
       },
       "aProps": {
         "className": "btn btn-ghost",
-        "href": "/contact-us#locations"
+        "href": "/offices"
       },
       "linkLabel": "See All Office Locations"
     }
@@ -1327,7 +1329,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M9 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M15 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"
+              "d": iconPaths.workflow
             },
             "spanProps2": {
               "className": "chip c-servicenow"
@@ -1354,7 +1356,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M9 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M15 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"
+              "d": iconPaths.layers
             },
             "spanProps2": {
               "className": "chip c-databricks"
@@ -1381,7 +1383,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M9 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M15 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"
+              "d": iconPaths.cloud
             },
             "spanProps2": {
               "className": "chip c-salesforce"
@@ -1575,7 +1577,7 @@ export default {
           "focusable": "false"
         },
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.conversations
         },
         "divProps": {},
         "bProps": {},
@@ -1611,7 +1613,7 @@ export default {
           "focusable": "false"
         },
         "pathProps3": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+          "d": iconPaths.checklist
         },
         "divProps3": {},
         "bProps3": {},
@@ -1647,19 +1649,6 @@ export default {
           "d": "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
         },
         "label": "214 501 0690",
-        "aProps2": {
-          "href": "/contact-us#locations"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps3": {
-          "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-        },
-        "linkLabel2": "8 offices across the USA and India"
       }
     }
   },

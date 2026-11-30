@@ -59,7 +59,7 @@
 }
 
 .service-intro {
-  padding-block: var(--sec-y);
+  padding-block: var(--sec-y) 0;
 }
 
 .service-intro__head {
@@ -169,21 +169,21 @@ body[data-svc="databricks"] :is(#outcomes, #solutions) .sec-head {
   padding-block: var(--s7) var(--s6);
 }
 
-.service-page .sec:not(.tight) + .sec:not(.tight),
+/* .service-page .sec:not(.tight) + .sec:not(.tight),
 .service-page .band-sec + .sec {
   padding-top: var(--s7);
-}
+} */
 
 #certified,
 body[data-svc="databricks"] #outcomes {
   padding-bottom: var(--s6);
 }
 
-#certified + #accelerators,
+/* #certified + #accelerators,
 body[data-svc="databricks"] #outcomes + #solutions {
   padding-top: var(--s6);
-  border-top: 1px solid var(--line);
-}
+   border-top: 1px solid var(--line); 
+} */
 
 #services,
 #how {

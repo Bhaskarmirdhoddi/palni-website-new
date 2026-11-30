@@ -32,21 +32,6 @@ export default function ContactDetails({ content }) {
         {content.label}
         {content.spanSpace3}
       </span>
-      {content.divSpace3}
-      <a {...content.aProps2}>
-        {content.aSpace4}
-        <svg {...content.svgProps3}>
-          {content.svgSpace5}
-          <path {...content.pathProps3}>
-            {content.pathSpace3}
-          </path>
-          {content.svgSpace6}
-        </svg>
-        {content.aSpace5}
-        {content.linkLabel2}
-        {content.aSpace6}
-      </a>
-      {content.divSpace4}
     </div>
   )
 }

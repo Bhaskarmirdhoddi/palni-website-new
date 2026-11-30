@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { servicePrinciples } from './servicePrinciples'
 import { homeServiceIntro } from './homeServiceIntro'
 import { chromeByPage } from './navigation'
@@ -1393,7 +1395,7 @@ export default {
         },
         "svgSpace": "\n                  ",
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.conversations
         },
         "svgSpace2": "\n                ",
         "liSpace2": "\n              ",
@@ -1440,7 +1442,7 @@ export default {
         },
         "svgSpace5": "\n                  ",
         "pathProps3": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+          "d": iconPaths.checklist
         },
         "svgSpace6": "\n                ",
         "liSpace8": "\n              ",
@@ -1487,21 +1489,6 @@ export default {
         },
         "svgSpace4": "\n            ",
         "label": "214 501 0690",
-        "aProps2": {
-          "href": "/contact-us#locations"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "svgSpace5": "\n              ",
-        "pathProps3": {
-          "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-        },
-        "svgSpace6": "\n            ",
-        "linkLabel2": "8 offices across the USA and India"
       },
       "divSpace15": "\n      ",
       "divSpace16": "\n    ",

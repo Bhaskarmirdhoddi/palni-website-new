@@ -1,4 +1,6 @@
 // Extracted from local content; copy, links and visual variants arrive through props.
+import InlineArrow from './InlineArrow'
+import ContactMenuLink from './ContactMenuLink'
 
 
 export default function MegaMenuVariant3({ content }) {
@@ -71,6 +73,7 @@ export default function MegaMenuVariant3({ content }) {
                   {content.aSpace4}
                   {content.linkLabel}
                   {content.aSpace5}
+                  <InlineArrow />
                 </a>
                 {content.liSpace2}
               </li>
@@ -81,6 +84,7 @@ export default function MegaMenuVariant3({ content }) {
                   {content.aSpace6}
                   {content.linkLabel2}
                   {content.aSpace7}
+                  <InlineArrow />
                 </a>
                 {content.liSpace4}
               </li>
@@ -91,6 +95,7 @@ export default function MegaMenuVariant3({ content }) {
                   {content.aSpace8}
                   {content.linkLabel3}
                   {content.aSpace9}
+                  <InlineArrow />
                 </a>
                 {content.liSpace6}
               </li>
@@ -101,6 +106,7 @@ export default function MegaMenuVariant3({ content }) {
                   {content.aSpace10}
                   {content.linkLabel4}
                   {content.aSpace11}
+                  <InlineArrow />
                 </a>
                 {content.liSpace8}
               </li>
@@ -138,6 +144,7 @@ export default function MegaMenuVariant3({ content }) {
               </span>
               {content.aSpace14}
             </a>
+            <ContactMenuLink content={content} />
           </div>
           {content.divSpace11}
           <div {...content.divProps5}>

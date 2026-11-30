@@ -3,8 +3,7 @@
 
 export default function FeatureCardVariant3({ content }) {
   return (
-    <a {...content.aProps}>
-      {content.aSpace}
+    <article {...content.articleProps}>
       <span {...content.spanProps}>
         {content.spanSpace}
         <svg {...content.svgProps}>
@@ -18,19 +17,16 @@ export default function FeatureCardVariant3({ content }) {
         {content.label}
         {content.spanSpace3}
       </span>
-      {content.aSpace2}
       <h3 {...content.h3Props}>
         {content.h3Space}
         {content.cardTitle}
         {content.h3Space2}
       </h3>
-      {content.aSpace3}
       <p {...content.pProps}>
         {content.pSpace}
         {content.description}
         {content.pSpace2}
       </p>
-      {content.aSpace4}
       <div {...content.divProps}>
         {content.divSpace}
         <b {...content.bProps}>
@@ -46,13 +42,6 @@ export default function FeatureCardVariant3({ content }) {
         </span>
         {content.divSpace3}
       </div>
-      {content.aSpace5}
-      <span {...content.spanProps3}>
-        {content.spanSpace6}
-        {content.label4}
-        {content.spanSpace7}
-      </span>
-      {content.aSpace6}
-    </a>
+    </article>
   )
 }

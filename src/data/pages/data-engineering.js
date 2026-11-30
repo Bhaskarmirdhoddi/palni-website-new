@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -356,7 +358,7 @@ export default {
     "content": "\n"
   },
   {
-    "type": "CapabilitiesSection",
+    "type": "PrinciplesSection",
     "key": "capabilities",
     "content": {
       "sectionProps": {
@@ -383,412 +385,214 @@ export default {
       },
       "description": "From ingestion to insight, we engineer data platforms, pipelines, warehousing, analytics, transformation, and governance as one connected foundation. Cloud warehouses, lakehouse platforms, and governed data models work together so reporting, analytics, and AI operate on consistent, trusted data.",
       "divProps4": {
-        "className": "xp"
-      },
-      "divProps5": {
-        "className": "xp-tabs",
-        "role": "tablist",
-        "aria-label": "Data Engineering Capabilities",
-        "aria-orientation": "vertical"
-      },
-      "buttonProps": {
-        "role": "tab",
-        "id": "xt-data-platforms",
-        "aria-controls": "xp-data-platforms",
-        "aria-selected": "true",
-        "tabIndex": "0",
-        "type": "button"
-      },
-      "spanProps": {
-        "className": "icb sm"
-      },
-      "svgProps": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps": {
-        "d": "M12 3l9 5-9 5-9-5z M3 12.5l9 5 9-5 M3 17l9 5 9-5"
-      },
-      "spanProps2": {},
-      "label": "Data Platforms",
-      "buttonProps2": {
-        "role": "tab",
-        "id": "xt-warehousing",
-        "aria-controls": "xp-warehousing",
-        "aria-selected": "false",
-        "tabIndex": "-1",
-        "type": "button"
-      },
-      "spanProps3": {
-        "className": "icb sm"
-      },
-      "svgProps2": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps2": {
-        "d": "M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"
-      },
-      "spanProps4": {},
-      "label2": "Warehousing",
-      "buttonProps3": {
-        "role": "tab",
-        "id": "xt-integration-and-pipelines",
-        "aria-controls": "xp-integration-and-pipelines",
-        "aria-selected": "false",
-        "tabIndex": "-1",
-        "type": "button"
-      },
-      "spanProps5": {
-        "className": "icb sm"
-      },
-      "svgProps3": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps3": {
-        "d": "M4 4h6v5H4z M14 15h6v5h-6z M7 9v4a2 2 0 0 0 2 2h5"
-      },
-      "spanProps6": {},
-      "label3": "Integration and Pipelines",
-      "buttonProps4": {
-        "role": "tab",
-        "id": "xt-analytics",
-        "aria-controls": "xp-analytics",
-        "aria-selected": "false",
-        "tabIndex": "-1",
-        "type": "button"
-      },
-      "spanProps7": {
-        "className": "icb sm"
-      },
-      "svgProps4": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps4": {
-        "d": "M4 20h16 M7 16v-5 M12 16V7 M17 16v-8"
-      },
-      "spanProps8": {},
-      "label4": "Analytics",
-      "buttonProps5": {
-        "role": "tab",
-        "id": "xt-transformation",
-        "aria-controls": "xp-transformation",
-        "aria-selected": "false",
-        "tabIndex": "-1",
-        "type": "button"
-      },
-      "spanProps9": {
-        "className": "icb sm"
-      },
-      "svgProps5": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps5": {
-        "d": "M21 12a9 9 0 1 1-3-6.7 M21 4v5h-5"
-      },
-      "spanProps10": {},
-      "label5": "Transformation",
-      "buttonProps6": {
-        "role": "tab",
-        "id": "xt-governance",
-        "aria-controls": "xp-governance",
-        "aria-selected": "false",
-        "tabIndex": "-1",
-        "type": "button"
-      },
-      "spanProps11": {
-        "className": "icb sm"
-      },
-      "svgProps6": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps6": {
-        "d": "M4 4h5v5H4z M15 15h5v5h-5z M15 4h5v5h-5z M9 6.5h6 M17.5 9v6"
-      },
-      "spanProps12": {},
-      "label6": "Governance",
-      "divProps6": {
-        "className": "xp-panels"
-      },
-      "divProps7": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-data-platforms",
-        "aria-labelledby": "xt-data-platforms"
-      },
-      "divProps8": {
-        "className": "xp-copy"
-      },
-      "spanProps13": {
-        "className": "xp-k"
-      },
-      "label7": "Data Platforms",
-      "h3Props": {
-        "className": "h3d"
-      },
-      "cardTitle": "Lakehouse architectures that unify the estate",
-      "pProps2": {},
-      "description2": "Cloud data platforms that bring sources, models, and access onto one foundation — lakehouse or warehouse, chosen for how the business actually operates. We unify those stores so teams stop working from competing copies of the same data.",
-      "ulProps": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps": {},
-      "text": "Lakehouse",
-      "liProps2": {},
-      "text2": "Cloud warehouses",
-      "liProps3": {},
-      "text3": "Platform design",
-      "aProps": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel": "Talk to us about data platforms",
-      "figureProps": {
-        "className": "xp-art has-img"
-      },
-      "imgProps": {
-        "src": "/assets/img/unified-data-platform.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      },
-      "divProps9": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-warehousing",
-        "aria-labelledby": "xt-warehousing",
-        "hidden": true
-      },
-      "divProps10": {
-        "className": "xp-copy"
-      },
-      "spanProps14": {
-        "className": "xp-k"
-      },
-      "label8": "Warehousing",
-      "h3Props2": {
-        "className": "h3d"
-      },
-      "cardTitle2": "Warehousing built for scale",
-      "pProps3": {},
-      "description3": "Snowflake and cloud warehouses for sharing, performance, and analytics that grow with the business. We design the warehouse so reporting stays fast, governed, and ready as volumes and users increase.",
-      "ulProps2": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps4": {},
-      "text4": "Snowflake",
-      "liProps5": {},
-      "text5": "Sharing",
-      "liProps6": {},
-      "text6": "Scalable analytics",
-      "aProps2": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel2": "Talk to us about warehousing",
-      "figureProps2": {
-        "className": "xp-art has-img"
-      },
-      "imgProps2": {
-        "src": "/assets/img/scalable-cloud-warehouse.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      },
-      "divProps11": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-integration-and-pipelines",
-        "aria-labelledby": "xt-integration-and-pipelines",
-        "hidden": true
-      },
-      "divProps12": {
-        "className": "xp-copy"
-      },
-      "spanProps15": {
-        "className": "xp-k"
-      },
-      "label9": "Integration and Pipelines",
-      "h3Props3": {
-        "className": "h3d"
-      },
-      "cardTitle3": "Data that moves when the business needs it",
-      "pProps4": {},
-      "description4": "Streaming, ingestion, and automated pipelines that connect systems without brittle handoffs. We move data when the business needs it — with monitoring, retries, and ownership so jobs do not fail silently.",
-      "ulProps3": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps7": {},
-      "text7": "Kafka",
-      "liProps8": {},
-      "text8": "Ingestion",
-      "liProps9": {},
-      "text9": "Event processing",
-      "aProps3": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel3": "Talk to us about integration and pipelines",
-      "figureProps3": {
-        "className": "xp-art has-img"
-      },
-      "imgProps3": {
-        "src": "/assets/img/reliable-data-pipelines.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      },
-      "divProps13": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-analytics",
-        "aria-labelledby": "xt-analytics",
-        "hidden": true
-      },
-      "divProps14": {
-        "className": "xp-copy"
-      },
-      "spanProps16": {
-        "className": "xp-k"
-      },
-      "label10": "Analytics",
-      "h3Props4": {
-        "className": "h3d"
-      },
-      "cardTitle4": "Insights teams can trust",
-      "pProps5": {},
-      "description5": "Tableau, Power BI, and reporting layers on consistent models — so every team sees the same numbers. We fix metric conflicts at the model layer instead of patching dashboards after the fact.",
-      "ulProps4": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps10": {},
-      "text10": "Visualisation",
-      "liProps11": {},
-      "text11": "Reporting",
-      "liProps12": {},
-      "text12": "Business insights",
-      "aProps4": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel4": "Talk to us about analytics",
-      "figureProps4": {
-        "className": "xp-art has-img"
-      },
-      "imgProps4": {
-        "src": "/assets/img/trusted-analytics.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      },
-      "divProps15": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-transformation",
-        "aria-labelledby": "xt-transformation",
-        "hidden": true
-      },
-      "divProps16": {
-        "className": "xp-copy"
-      },
-      "spanProps17": {
-        "className": "xp-k"
-      },
-      "label11": "Transformation",
-      "h3Props5": {
-        "className": "h3d"
-      },
-      "cardTitle5": "Models that stay maintainable",
-      "pProps6": {},
-      "description6": "DBT and analytics engineering that turn raw data into governed, reusable models. We build transformations teams can maintain, test, and trust as new sources and use cases are added.",
-      "ulProps5": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps13": {},
-      "text13": "dbt",
-      "liProps14": {},
-      "text14": "Modelling",
-      "liProps15": {},
-      "text15": "Analytics engineering",
-      "aProps5": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel5": "Talk to us about transformation",
-      "figureProps5": {
-        "className": "xp-art has-img"
-      },
-      "imgProps5": {
-        "src": "/assets/img/maintainable-data-transformation.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      },
-      "divProps17": {
-        "className": "xp-panel",
-        "role": "tabpanel",
-        "id": "xp-governance",
-        "aria-labelledby": "xt-governance",
-        "hidden": true
-      },
-      "divProps18": {
-        "className": "xp-copy"
-      },
-      "spanProps18": {
-        "className": "xp-k"
-      },
-      "label12": "Governance",
-      "h3Props6": {
-        "className": "h3d"
-      },
-      "cardTitle6": "Quality and control as the data grows",
-      "pProps7": {},
-      "description7": "Access, lineage, quality, and compliance designed into the platform — not added after the fact. We make it clear who owns the data, who can use it, and whether it is ready for analytics or AI.",
-      "ulProps6": {
-        "className": "xp-tags",
-        "aria-label": "Includes"
-      },
-      "liProps16": {},
-      "text16": "Access control",
-      "liProps17": {},
-      "text17": "Lineage",
-      "liProps18": {},
-      "text18": "Compliance",
-      "aProps6": {
-        "className": "link more",
-        "href": "/contact-us"
-      },
-      "linkLabel6": "Talk to us about governance",
-      "figureProps6": {
-        "className": "xp-art has-img"
-      },
-      "imgProps6": {
-        "src": "/assets/img/governed-data-quality.webp",
-        "alt": "",
-        "loading": "lazy",
-        "decoding": "async"
-      }
+        "className": "tiles"
+      },
+      "featureCardItems": [
+        {
+          "key": "xp-data-platforms",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-data-platforms"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": iconPaths.layers
+            },
+            "cardTitle": "Data Platforms",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "Cloud data platforms that bring sources, models, and access onto one foundation — lakehouse or warehouse, chosen for how the business actually operates. We unify those stores so teams stop working from competing copies of the same data.",
+            "details": {
+              "headline": "Lakehouse architectures that unify the estate",
+              "items": [
+                "Lakehouse",
+                "Cloud warehouses",
+                "Platform design"
+              ]
+            }
+          }
+        },
+        {
+          "key": "xp-warehousing",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-warehousing"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": "M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"
+            },
+            "cardTitle": "Warehousing",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "Snowflake and cloud warehouses for sharing, performance, and analytics that grow with the business. We design the warehouse so reporting stays fast, governed, and ready as volumes and users increase.",
+            "details": {
+              "headline": "Warehousing built for scale",
+              "items": [
+                "Snowflake",
+                "Sharing",
+                "Scalable analytics"
+              ]
+            }
+          }
+        },
+        {
+          "key": "xp-integration-and-pipelines",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-integration-and-pipelines"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": iconPaths.workflow
+            },
+            "cardTitle": "Integration and Pipelines",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "Streaming, ingestion, and automated pipelines that connect systems without brittle handoffs. We move data when the business needs it — with monitoring, retries, and ownership so jobs do not fail silently.",
+            "details": {
+              "headline": "Data that moves when the business needs it",
+              "items": [
+                "Kafka",
+                "Ingestion",
+                "Event processing"
+              ]
+            }
+          }
+        },
+        {
+          "key": "xp-analytics",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-analytics"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": iconPaths.analytics
+            },
+            "cardTitle": "Analytics",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "Tableau, Power BI, and reporting layers on consistent models — so every team sees the same numbers. We fix metric conflicts at the model layer instead of patching dashboards after the fact.",
+            "details": {
+              "headline": "Insights teams can trust",
+              "items": [
+                "Visualisation",
+                "Reporting",
+                "Business insights"
+              ]
+            }
+          }
+        },
+        {
+          "key": "xp-transformation",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-transformation"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": iconPaths.workflow
+            },
+            "cardTitle": "Transformation",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "DBT and analytics engineering that turn raw data into governed, reusable models. We build transformations teams can maintain, test, and trust as new sources and use cases are added.",
+            "details": {
+              "headline": "Models that stay maintainable",
+              "items": [
+                "dbt",
+                "Modelling",
+                "Analytics engineering"
+              ]
+            }
+          }
+        },
+        {
+          "key": "xp-governance",
+          "content": {
+            "divProps": {
+              "className": "tile",
+              "id": "xp-governance"
+            },
+            "spanProps": {
+              "className": "icb"
+            },
+            "svgProps": {
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
+            },
+            "pathProps": {
+              "d": iconPaths.governance
+            },
+            "cardTitle": "Governance",
+            "h3Props": {
+              "className": "h4d"
+            },
+            "description": "Access, lineage, quality, and compliance designed into the platform — not added after the fact. We make it clear who owns the data, who can use it, and whether it is ready for analytics or AI.",
+            "details": {
+              "headline": "Quality and control as the data grows",
+              "items": [
+                "Access control",
+                "Lineage",
+                "Compliance"
+              ]
+            }
+          }
+        }
+      ]
     }
   },
   {
@@ -836,10 +640,12 @@ export default {
           "aria-hidden": "true"
         },
         "pathProps": {
-          "d": "M4 10L10 4M5 4h5v5",
+          "d": iconPaths.buttonArrow,
           "fill": "none",
           "stroke": "currentColor",
-          "strokeWidth": "1.4"
+          "strokeWidth": "1.4",
+          "strokeLinecap": "round",
+          "strokeLinejoin": "round"
         }
       }
     }
@@ -884,10 +690,7 @@ export default {
           "key": "FeatureCardVariant3-c35f4de5",
           "space": "",
           "content": {
-            "aProps": {
-              "className": "tile offer",
-              "href": "/contact-us"
-            },
+            "articleProps": { "className": "tile offer" },
             "spanProps": {
               "className": "pill"
             },
@@ -913,21 +716,14 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Source map, quality risks, and a sequenced modernization plan.",
-            "spanProps3": {
-              "className": "link more"
-            },
-            "label4": "Request this"
+            "label3": "Source map, quality risks, and a sequenced modernization plan."
           }
         },
         {
           "key": "FeatureCardVariant3-d1ec51d6",
           "space": "",
           "content": {
-            "aProps": {
-              "className": "tile offer",
-              "href": "/contact-us"
-            },
+            "articleProps": { "className": "tile offer" },
             "spanProps": {
               "className": "pill"
             },
@@ -953,21 +749,14 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Pipeline inventory, bottleneck list, and a 90-day acceleration scope.",
-            "spanProps3": {
-              "className": "link more"
-            },
-            "label4": "Request this"
+            "label3": "Pipeline inventory, bottleneck list, and a 90-day acceleration scope."
           }
         },
         {
           "key": "FeatureCardVariant3-1fa698da",
           "space": "",
           "content": {
-            "aProps": {
-              "className": "tile offer",
-              "href": "/contact-us"
-            },
+            "articleProps": { "className": "tile offer" },
             "spanProps": {
               "className": "pill"
             },
@@ -993,21 +782,14 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Metric conflict list, governed model recommendations, and dashboard priorities.",
-            "spanProps3": {
-              "className": "link more"
-            },
-            "label4": "Request this"
+            "label3": "Metric conflict list, governed model recommendations, and dashboard priorities."
           }
         },
         {
           "key": "FeatureCardVariant3-15c20e65",
           "space": "",
           "content": {
-            "aProps": {
-              "className": "tile offer",
-              "href": "/contact-us"
-            },
+            "articleProps": { "className": "tile offer" },
             "spanProps": {
               "className": "pill"
             },
@@ -1033,11 +815,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Readiness score, data gaps, and the first AI-safe use case.",
-            "spanProps3": {
-              "className": "link more"
-            },
-            "label4": "Request this"
+            "label3": "Readiness score, data gaps, and the first AI-safe use case."
           }
         }
       ]
@@ -1445,7 +1223,7 @@ export default {
               "focusable": "false"
             },
             "pathProps": {
-              "d": "M12 2.5l8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3z M3.5 7.3L12 12l8.5-4.7 M12 12v9.5"
+              "d": iconPaths.cloud
             },
             "h3Props": {},
             "cardTitle": "Cloud-Native Expertise",
@@ -1575,7 +1353,7 @@ export default {
           "focusable": "false"
         },
         "pathProps": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+          "d": iconPaths.conversations
         },
         "divProps": {},
         "bProps": {},
@@ -1611,7 +1389,7 @@ export default {
           "focusable": "false"
         },
         "pathProps3": {
-          "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+          "d": iconPaths.checklist
         },
         "divProps3": {},
         "bProps3": {},
@@ -1647,19 +1425,6 @@ export default {
           "d": "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
         },
         "label": "214 501 0690",
-        "aProps2": {
-          "href": "/contact-us#locations"
-        },
-        "svgProps3": {
-          "className": "ic",
-          "viewBox": "0 0 24 24",
-          "aria-hidden": "true",
-          "focusable": "false"
-        },
-        "pathProps3": {
-          "d": "M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-        },
-        "linkLabel2": "8 offices across the USA and India"
       }
     }
   },

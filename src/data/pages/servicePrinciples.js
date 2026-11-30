@@ -1,3 +1,5 @@
+import { iconPaths } from '../iconPaths'
+
 // Shared copy and icons from the existing homepage; wording preserved.
 export const servicePrinciples = [
   {
@@ -16,7 +18,7 @@ export const servicePrinciples = [
       },
       "svgSpace": "\n              ",
       "pathProps": {
-        "d": "M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z M8.5 14L7 22l5-3 5 3-1.5-8"
+        "d": iconPaths.systems
       },
       "svgSpace2": "\n            ",
       "divSpace2": "\n          ",
@@ -44,7 +46,7 @@ export const servicePrinciples = [
       },
       "svgSpace": "\n              ",
       "pathProps": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+        "d": iconPaths.briefcase
       },
       "svgSpace2": "\n            ",
       "divSpace2": "\n          ",
@@ -100,7 +102,7 @@ export const servicePrinciples = [
       },
       "svgSpace": "\n              ",
       "pathProps": {
-        "d": "M2 11l4-4 4 1 3-2 3 1 6 5-3 3 M7 16l2 2 M9.5 14l2.5 2.5 M12 12l3 3 M2 11l5 5"
+        "d": iconPaths.boxPlus
       },
       "svgSpace2": "\n            ",
       "divSpace2": "\n          ",

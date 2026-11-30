@@ -18,6 +18,19 @@ See [the Content & Design Editing Guide](docs/CONTENT-EDITING-GUIDE.md) for exac
 
 Run npm install when dependencies are needed, npm run dev for a local preview, and npm run build for production output.
 
+## Email delivery for website forms
+
+The contact and careers forms post to the Vercel function at `/api/submissions`, which sends through the [Resend email API](https://resend.com/docs/api-reference/emails/send-email). Set these variables in the Vercel project before deploying.
+
+| Variable | Value |
+| --- | --- |
+| `RESEND_API_KEY` | A server-side Resend API key with permission to send email. |
+| `MAIL_FROM` | A sender on a domain verified in Resend, for example `Palni Website <website@palni.com>` after verifying that domain. |
+| `CONTACT_TO` | Optional override for the enquiry inbox. Defaults to `info@palni.com`. |
+| `HR_TO` | Optional override for the recruiting inbox. Defaults to `jobs@palni.com`. |
+
+Use Vercel Dev to run the function locally. For preview testing, set both recipient overrides to test inboxes. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
+
 ## Verify routes and content isolation
 
 Start the server with npm run dev -- --host 127.0.0.1 --port 5174, then run node scripts/verify-site.mjs in another terminal.

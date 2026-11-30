@@ -18,12 +18,6 @@ export default function DesktopNavigation({ content }) {
         {content.linkLabel}
         {content.aSpace2}
       </a>
-      {content.navSpace5}
-      <a {...content.aProps2}>
-        {content.aSpace3}
-        {content.linkLabel2}
-        {content.aSpace4}
-      </a>
       {content.navSpace6}
     </nav>
   )

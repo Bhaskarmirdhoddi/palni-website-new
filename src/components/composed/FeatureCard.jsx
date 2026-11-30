@@ -2,6 +2,7 @@
 
 
 export default function FeatureCard({ content }) {
+  const { details } = content
   return (
     <div {...content.divProps}>
       {content.divSpace}
@@ -23,11 +24,17 @@ export default function FeatureCard({ content }) {
         {content.h3Space2}
       </h3>
       {content.divSpace3}
+      {details && <p><strong>{details.headline}</strong></p>}
       <p {...content.pProps}>
         {content.pSpace}
         {content.description}
         {content.pSpace2}
       </p>
+      {details && (
+        <ul className="capability-tags" aria-label="Includes">
+          {details.items.map(item => <li key={item}>{item}</li>)}
+        </ul>
+      )}
       {content.divSpace4}
     </div>
   )

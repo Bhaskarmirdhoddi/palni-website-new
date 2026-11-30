@@ -90,6 +90,14 @@ export const pages = [
     svc: "brand",
   },
   {
+    key: "offices",
+    path: "/offices",
+    htmlPath: "/offices.html",
+    title: "Palni Offices and Team Contacts",
+    description: "Find Palni office locations in the United States and India and contact the right team for your enquiry.",
+    svc: "brand",
+  },
+  {
     key: "privacy-policy",
     path: "/privacy-policy",
     htmlPath: "/privacy-policy.html",

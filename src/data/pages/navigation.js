@@ -1,3 +1,11 @@
+import { iconPaths } from '../iconPaths'
+
+const contactMenu = {
+  contactLinkProps: { href: "/contact-us" },
+  contactLinkLabel: "Contact",
+  contactLinkDescription: "Talk to the right team.",
+}
+
 // Shared navigation/footer defaults; sparse overrides preserve local active states and copy.
 const defaults = {
   "compact": {
@@ -65,10 +73,6 @@ const defaults = {
             "role": "group",
             "aria-label": "Capabilities"
           },
-          "pProps": {
-            "className": "mg-lbl"
-          },
-          "description": "Partner practices",
           "divProps3": {
             "className": "mg-practices"
           },
@@ -84,38 +88,17 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
-            "ellipseProps": {
-              "cx": "20",
-              "cy": "22",
-              "rx": "16",
-              "ry": "6.5",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".45"
+            "pathProps": {
+              "d": iconPaths.cloud
             },
-            "ellipseProps2": {
-              "cx": "20",
-              "cy": "22",
-              "rx": "9",
-              "ry": "3.6",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".75"
-            },
-            "circleProps": {
-              "cx": "20",
-              "cy": "20.5",
-              "r": "3.6",
-              "fill": "currentColor"
-            },
-            "circleProps2": {
-              "cx": "35.2",
-              "cy": "20.2",
-              "r": "1.8",
-              "fill": "var(--value)"
+            "highlightProps": {
+              "d": "M10 14h4",
+              "stroke": "var(--value)"
             },
             "spanProps2": {},
             "bProps": {},
@@ -123,30 +106,7 @@ const defaults = {
             "spanProps3": {
               "className": "d"
             },
-            "label2": "Revenue, service and customer operations.",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "liProps": {},
-            "aProps2": {
-              "href": "/salesforce"
-            },
-            "linkLabel": "Overview",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/salesforce#focus"
-            },
-            "linkLabel2": "Focus areas",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/salesforce#clouds"
-            },
-            "linkLabel3": "Capabilities",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/salesforce#usecases"
-            },
-            "linkLabel4": "Use cases"
+            "label2": "Revenue, service and customer operations."
           },
           "practiceNavigationVariant2": {
             "divProps": {
@@ -160,48 +120,17 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
             "pathProps": {
-              "d": "M4 30l16-7 16 7-16 7z",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".45"
+              "d": iconPaths.workflow
             },
-            "rectProps": {
-              "x": "8",
-              "y": "17",
-              "width": "4",
-              "height": "12",
-              "rx": "1",
-              "fill": "currentColor",
-              "fillOpacity": ".55"
-            },
-            "rectProps2": {
-              "x": "15",
-              "y": "12",
-              "width": "4",
-              "height": "15",
-              "rx": "1",
-              "fill": "currentColor",
-              "fillOpacity": ".75"
-            },
-            "rectProps3": {
-              "x": "22",
-              "y": "15",
-              "width": "4",
-              "height": "13",
-              "rx": "1",
-              "fill": "currentColor"
-            },
-            "rectProps4": {
-              "x": "29",
-              "y": "9",
-              "width": "4",
-              "height": "18",
-              "rx": "1",
-              "fill": "var(--value)"
+            "highlightProps": {
+              "d": "M16 17.5h2",
+              "stroke": "var(--value)"
             },
             "spanProps2": {},
             "bProps": {},
@@ -209,30 +138,7 @@ const defaults = {
             "spanProps3": {
               "className": "d"
             },
-            "label2": "IT, operations and workflow automation.",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "liProps": {},
-            "aProps2": {
-              "href": "/servicenow"
-            },
-            "linkLabel": "Overview",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/servicenow#solutions"
-            },
-            "linkLabel2": "Capabilities",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/servicenow#voicecue"
-            },
-            "linkLabel3": "VoiceCueAI",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/servicenow#accelerators"
-            },
-            "linkLabel4": "Accelerators"
+            "label2": "IT, operations and workflow automation."
           },
           "practiceNavigationVariant3": {
             "divProps": {
@@ -246,27 +152,13 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
             "pathProps": {
-              "d": "M4 30l16-7 16 7-16 7z",
-              "fill": "currentColor",
-              "fillOpacity": ".25",
-              "stroke": "currentColor",
-              "strokeOpacity": ".6"
-            },
-            "pathProps2": {
-              "d": "M4 22l16-7 16 7-16 7z",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".8"
-            },
-            "pathProps3": {
-              "d": "M4 14l16-7 16 7-16 7z",
-              "fill": "var(--value)",
-              "fillOpacity": ".3",
-              "stroke": "var(--value)"
+              "d": iconPaths.layers
             },
             "spanProps2": {},
             "bProps": {},
@@ -274,30 +166,7 @@ const defaults = {
             "spanProps3": {
               "className": "d"
             },
-            "label2": "Unity Catalog, SQL, Lakeflow and Mosaic AI.",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "liProps": {},
-            "aProps2": {
-              "href": "/databricks"
-            },
-            "linkLabel": "Overview",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/databricks-capabilities"
-            },
-            "linkLabel2": "Capabilities",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/databricks-industries"
-            },
-            "linkLabel3": "Industry Solutions",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/databricks-expertise"
-            },
-            "linkLabel4": "Expertise and Accelerators"
+            "label2": "Unity Catalog, SQL, Lakeflow and Mosaic AI."
           },
           "pProps2": {
             "className": "mg-lbl"
@@ -366,7 +235,7 @@ const defaults = {
             "focusable": "false"
           },
           "pathProps4": {
-            "d": "M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z M20 20a3 3 0 0 1-3 2h-3"
+            "d": iconPaths.route
           },
           "spanProps8": {},
           "bProps3": {},
@@ -436,7 +305,7 @@ const defaults = {
             "focusable": "false"
           },
           "pathProps2": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+            "d": iconPaths.clipboard
           },
           "spanProps2": {},
           "bProps": {},
@@ -459,7 +328,7 @@ const defaults = {
             "focusable": "false"
           },
           "pathProps3": {
-            "d": "M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z M20 4h-6a3 3 0 0 0-3 3 M20 4v14h-7"
+            "d": iconPaths.book
           },
           "spanProps5": {},
           "bProps2": {},
@@ -542,7 +411,7 @@ const defaults = {
             "focusable": "false"
           },
           "pathProps2": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+            "d": iconPaths.people
           },
           "spanProps2": {},
           "bProps": {},
@@ -571,9 +440,10 @@ const defaults = {
           "linkLabel3": "Principles",
           "liProps4": {},
           "aProps5": {
-            "href": "/contact-us#locations"
+            "href": "/offices"
           },
           "linkLabel4": "Offices",
+          ...contactMenu,
           "aProps6": {
             "className": "mg-s",
             "href": "/careers"
@@ -588,7 +458,7 @@ const defaults = {
             "focusable": "false"
           },
           "pathProps3": {
-            "d": "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20a6.5 6.5 0 0 1 13 0 M16 4.6a3.5 3.5 0 0 1 0 6.8 M18 14.2a6 6 0 0 1 3.5 5.8"
+            "d": iconPaths.briefcase
           },
           "spanProps5": {},
           "bProps2": {},
@@ -657,12 +527,6 @@ const defaults = {
           "href": "/careers"
         },
         "linkLabel": "Careers",
-        "navSpace5": "\n    ",
-        "aProps2": {
-          "className": "top",
-          "href": "/contact-us"
-        },
-        "linkLabel2": "Contact",
         "navSpace6": "\n  "
       },
       "divSpace3": "\n  ",
@@ -894,6 +758,9 @@ const defaults = {
           "href": "/careers"
         },
         "linkLabel20": "Careers",
+        "officesLinkProps": { "href": "/offices" },
+        "officesLinkLabel": "Offices",
+        ...contactMenu,
         "aProps22": {
           "className": "s",
           "href": "https://palnies.com/",
@@ -1010,7 +877,7 @@ const defaults = {
         "focusable": "false"
       },
       "pathProps2": {
-        "d": "M4 4l16 16 M20 4L4 20"
+        "d": iconPaths.socialX
       },
       "linkLabel2": "X",
       "divProps5": {
@@ -1126,7 +993,7 @@ const defaults = {
         "linkLabel4": "Contact",
         "liProps5": {},
         "aProps5": {
-          "href": "/contact-us#locations"
+          "href": "/offices"
         },
         "linkLabel5": "Offices",
         "liProps6": {},
@@ -1274,11 +1141,6 @@ const defaults = {
             "aria-label": "Capabilities"
           },
           "divSpace3": "\n          ",
-          "pProps": {
-            "className": "mg-lbl"
-          },
-          "description": "Partner practices",
-          "divSpace4": "\n          ",
           "divProps3": {
             "className": "mg-practices"
           },
@@ -1295,81 +1157,25 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
-            "svgSpace": "\n                    ",
-            "ellipseProps": {
-              "cx": "20",
-              "cy": "22",
-              "rx": "16",
-              "ry": "6.5",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".45"
+            "pathProps": {
+              "d": iconPaths.cloud
             },
-            "svgSpace2": "\n                    ",
-            "ellipseProps2": {
-              "cx": "20",
-              "cy": "22",
-              "rx": "9",
-              "ry": "3.6",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".75"
+            "highlightProps": {
+              "d": "M10 14h4",
+              "stroke": "var(--value)"
             },
-            "svgSpace3": "\n                    ",
-            "circleProps": {
-              "cx": "20",
-              "cy": "20.5",
-              "r": "3.6",
-              "fill": "currentColor"
-            },
-            "svgSpace4": "\n                    ",
-            "circleProps2": {
-              "cx": "35.2",
-              "cy": "20.2",
-              "r": "1.8",
-              "fill": "var(--value)"
-            },
-            "svgSpace5": "\n                  ",
             "spanProps2": {},
             "bProps": {},
             "label": "Salesforce",
             "spanProps3": {
               "className": "d"
             },
-            "label2": "Revenue, service and customer\n                    operations.",
-            "divSpace2": "\n              ",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "ulSpace": "\n                ",
-            "liProps": {},
-            "aProps2": {
-              "href": "/salesforce"
-            },
-            "linkLabel": "Overview",
-            "ulSpace2": "\n                ",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/salesforce#focus"
-            },
-            "linkLabel2": "Focus areas",
-            "ulSpace3": "\n                ",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/salesforce#clouds"
-            },
-            "linkLabel3": "Capabilities",
-            "ulSpace4": "\n                ",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/salesforce#usecases"
-            },
-            "linkLabel4": "Use cases",
-            "ulSpace5": "\n              ",
-            "divSpace3": "\n            "
+            "label2": "Revenue, service and customer\n                    operations."
           },
           "divSpace6": "\n            ",
           "practiceNavigationVariant2": {
@@ -1384,92 +1190,25 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
-            "svgSpace": "\n                    ",
             "pathProps": {
-              "d": "M4 30l16-7 16 7-16 7z",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".45"
+              "d": iconPaths.workflow
             },
-            "svgSpace2": "\n                    ",
-            "rectProps": {
-              "x": "8",
-              "y": "17",
-              "width": "4",
-              "height": "12",
-              "rx": "1",
-              "fill": "currentColor",
-              "fillOpacity": ".55"
+            "highlightProps": {
+              "d": "M16 17.5h2",
+              "stroke": "var(--value)"
             },
-            "svgSpace3": "\n                    ",
-            "rectProps2": {
-              "x": "15",
-              "y": "12",
-              "width": "4",
-              "height": "15",
-              "rx": "1",
-              "fill": "currentColor",
-              "fillOpacity": ".75"
-            },
-            "svgSpace4": "\n                    ",
-            "rectProps3": {
-              "x": "22",
-              "y": "15",
-              "width": "4",
-              "height": "13",
-              "rx": "1",
-              "fill": "currentColor"
-            },
-            "svgSpace5": "\n                    ",
-            "rectProps4": {
-              "x": "29",
-              "y": "9",
-              "width": "4",
-              "height": "18",
-              "rx": "1",
-              "fill": "var(--value)"
-            },
-            "svgSpace6": "\n                  ",
             "spanProps2": {},
             "bProps": {},
             "label": "ServiceNow",
             "spanProps3": {
               "className": "d"
             },
-            "label2": "IT, operations and workflow\n                    automation.",
-            "divSpace2": "\n              ",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "ulSpace": "\n                ",
-            "liProps": {},
-            "aProps2": {
-              "href": "/servicenow"
-            },
-            "linkLabel": "Overview",
-            "ulSpace2": "\n                ",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/servicenow#solutions"
-            },
-            "linkLabel2": "Capabilities",
-            "ulSpace3": "\n                ",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/servicenow#voicecue"
-            },
-            "linkLabel3": "VoiceCueAI",
-            "ulSpace4": "\n                ",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/servicenow#accelerators"
-            },
-            "linkLabel4": "Accelerators",
-            "ulSpace5": "\n              ",
-            "divSpace3": "\n            "
+            "label2": "IT, operations and workflow\n                    automation."
           },
           "divSpace7": "\n            ",
           "practiceNavigationVariant3": {
@@ -1484,69 +1223,21 @@ const defaults = {
               "className": "em"
             },
             "svgProps": {
-              "viewBox": "0 0 40 40",
-              "aria-hidden": "true"
+              "className": "ic",
+              "viewBox": "0 0 24 24",
+              "aria-hidden": "true",
+              "focusable": "false"
             },
-            "svgSpace": "\n                    ",
             "pathProps": {
-              "d": "M4 30l16-7 16 7-16 7z",
-              "fill": "currentColor",
-              "fillOpacity": ".25",
-              "stroke": "currentColor",
-              "strokeOpacity": ".6"
+              "d": iconPaths.layers
             },
-            "svgSpace2": "\n                    ",
-            "pathProps2": {
-              "d": "M4 22l16-7 16 7-16 7z",
-              "fill": "none",
-              "stroke": "currentColor",
-              "strokeOpacity": ".8"
-            },
-            "svgSpace3": "\n                    ",
-            "pathProps3": {
-              "d": "M4 14l16-7 16 7-16 7z",
-              "fill": "var(--value)",
-              "fillOpacity": ".3",
-              "stroke": "var(--value)"
-            },
-            "svgSpace4": "\n                  ",
             "spanProps2": {},
             "bProps": {},
             "label": "Databricks",
             "spanProps3": {
               "className": "d"
             },
-            "label2": "Unity Catalog, SQL, Lakeflow and Mosaic\n                    AI.",
-            "divSpace2": "\n              ",
-            "ulProps": {
-              "className": "mg-sub"
-            },
-            "ulSpace": "\n                ",
-            "liProps": {},
-            "aProps2": {
-              "href": "/databricks"
-            },
-            "linkLabel": "Overview",
-            "ulSpace2": "\n                ",
-            "liProps2": {},
-            "aProps3": {
-              "href": "/databricks-capabilities"
-            },
-            "linkLabel2": "Capabilities",
-            "ulSpace3": "\n                ",
-            "liProps3": {},
-            "aProps4": {
-              "href": "/databricks-industries"
-            },
-            "linkLabel3": "Industry Solutions",
-            "ulSpace4": "\n                ",
-            "liProps4": {},
-            "aProps5": {
-              "href": "/databricks-expertise"
-            },
-            "linkLabel4": "Expertise and Accelerators",
-            "ulSpace5": "\n              ",
-            "divSpace3": "\n            "
+            "label2": "Unity Catalog, SQL, Lakeflow and Mosaic\n                    AI."
           },
           "divSpace8": "\n          ",
           "divSpace9": "\n          ",
@@ -1623,7 +1314,7 @@ const defaults = {
           },
           "svgSpace7": "\n                  ",
           "pathProps4": {
-            "d": "M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z M20 20a3 3 0 0 1-3 2h-3"
+            "d": iconPaths.route
           },
           "svgSpace8": "\n                ",
           "spanProps8": {},
@@ -1704,7 +1395,7 @@ const defaults = {
           },
           "svgSpace3": "\n                    ",
           "pathProps2": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9z M12 12.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"
+            "d": iconPaths.clipboard
           },
           "svgSpace4": "\n                  ",
           "spanProps2": {},
@@ -1729,7 +1420,7 @@ const defaults = {
           },
           "svgSpace5": "\n                    ",
           "pathProps3": {
-            "d": "M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z M20 4h-6a3 3 0 0 0-3 3 M20 4v14h-7"
+            "d": iconPaths.book
           },
           "svgSpace6": "\n                  ",
           "spanProps5": {},
@@ -1823,7 +1514,7 @@ const defaults = {
           },
           "svgSpace3": "\n                    ",
           "pathProps2": {
-            "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z"
+            "d": iconPaths.people
           },
           "svgSpace4": "\n                  ",
           "spanProps2": {},
@@ -1858,9 +1549,10 @@ const defaults = {
           "ulSpace4": "\n                ",
           "liProps4": {},
           "aProps5": {
-            "href": "/contact-us#locations"
+            "href": "/offices"
           },
           "linkLabel4": "Offices",
+          ...contactMenu,
           "ulSpace5": "\n              ",
           "aProps6": {
             "className": "mg-s",
@@ -1877,7 +1569,7 @@ const defaults = {
           },
           "svgSpace5": "\n                    ",
           "pathProps3": {
-            "d": "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20a6.5 6.5 0 0 1 13 0 M16 4.6a3.5 3.5 0 0 1 0 6.8 M18 14.2a6 6 0 0 1 3.5 5.8"
+            "d": iconPaths.briefcase
           },
           "svgSpace6": "\n                  ",
           "spanProps5": {},
@@ -1957,12 +1649,6 @@ const defaults = {
           "href": "/careers"
         },
         "linkLabel": "Careers",
-        "navSpace5": "\n      ",
-        "aProps2": {
-          "className": "top",
-          "href": "/contact-us"
-        },
-        "linkLabel2": "Contact",
         "navSpace6": "\n    "
       },
       "divSpace3": "\n    ",
@@ -2210,6 +1896,9 @@ const defaults = {
           "href": "/careers"
         },
         "linkLabel20": "Careers",
+        "officesLinkProps": { "href": "/offices" },
+        "officesLinkLabel": "Offices",
+        ...contactMenu,
         "aProps22": {
           "className": "s",
           "href": "https://palnies.com/",
@@ -2337,7 +2026,7 @@ const defaults = {
       },
       "svgSpace3": "\n              ",
       "pathProps2": {
-        "d": "M4 4l16 16 M20 4L4 20"
+        "d": iconPaths.socialX
       },
       "svgSpace4": "\n            ",
       "linkLabel2": "X",
@@ -2479,7 +2168,7 @@ const defaults = {
         "ulSpace5": "\n          ",
         "liProps5": {},
         "aProps5": {
-          "href": "/contact-us#locations"
+          "href": "/offices"
         },
         "linkLabel5": "Offices",
         "ulSpace6": "\n          ",
@@ -2631,14 +2320,34 @@ const pageOverrides = {
         "desktopNavigation": {
           "megaMenuVariant3": {
             "divProps": {
-              "className": "item mega-item"
+              "className": "item mega-item is-current"
             },
             "aProps": {
               "aria-current": null
+            },
+            "contactLinkProps": {
+              "aria-current": "page"
             }
-          },
-          "aProps2": {
-            "aria-current": "page"
+          }
+        }
+      }
+    }
+  },
+  "offices": {
+    "base": "compact",
+    "overrides": {
+      "siteHeader": {
+        "desktopNavigation": {
+          "megaMenuVariant3": {
+            "divProps": {
+              "className": "item mega-item is-current"
+            },
+            "aProps": {
+              "aria-current": null
+            },
+            "aProps5": {
+              "aria-current": "page"
+            }
           }
         }
       }
