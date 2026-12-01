@@ -1,5 +1,6 @@
 // Extracted from local content; copy, links and visual variants arrive through props.
 import { Fragment } from 'react'
+import { ContactTeamSection } from './ContactTeam'
 import OfficeCard from './OfficeCard'
 
 export default function LocationsSection({ content }) {
@@ -134,6 +135,7 @@ export default function LocationsSection({ content }) {
           </div>
           {content.divSpace18}
         </div>
+        <ContactTeamSection content={content.contactTeam} />
         {content.divSpace19}
       </div>
       {content.sectionSpace2}

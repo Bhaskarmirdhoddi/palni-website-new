@@ -1,13 +1,6 @@
 import { salesEnquiry } from './contactTeams'
 import { chromeByPage } from './navigation'
 
-const serviceOptions = [
-  { value: 'salesforce', label: 'Salesforce' },
-  { value: 'servicenow', label: 'ServiceNow' },
-  { value: 'databricks', label: 'Databricks' },
-  { value: 'not-sure-yet', label: 'Not sure yet' },
-]
-
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
 export default {
   layout: "PageLayout",
@@ -154,7 +147,6 @@ export default {
     content: {
       heading: 'Get in Touch',
       description: 'Tell us about your project using the form, or email our sales team directly.',
-      serviceOptions,
       salesEnquiry,
       smsConsent: "By providing your phone number, you agree to receive text messages from Palni. Message and data rates may apply. Message frequency varies. To stop receiving messages, reply 'STOP' at any time. For more information, reply 'HELP'.",
       legalLinks: [

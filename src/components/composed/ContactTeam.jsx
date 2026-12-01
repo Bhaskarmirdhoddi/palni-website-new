@@ -20,15 +20,11 @@ export default function ContactTeam({ teams }) {
 
 export function ContactTeamSection({ content }) {
   return (
-    <section className="sec tight" aria-labelledby="h-other" data-tone="sf">
-      <div className="wrap">
-        <div className="office-teams">
-          <h2 className="h3d" id="h-other">{content.heading}</h2>
-          <p className="muted">{content.description}</p>
-          <p><a href={content.phone.href}>{content.phone.label}</a></p>
-          <ContactTeam teams={content.teams} />
-        </div>
-      </div>
+    <section className="office-teams" aria-labelledby="h-other">
+      <h2 className="h3d" id="h-other">{content.heading}</h2>
+      <p className="muted">{content.description}</p>
+      <p><a href={content.phone.href}>{content.phone.label}</a></p>
+      <ContactTeam teams={content.teams} />
     </section>
   )
 }

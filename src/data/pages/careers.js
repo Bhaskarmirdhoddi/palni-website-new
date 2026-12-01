@@ -65,30 +65,30 @@ export default {
           "className": "crumbs",
           "aria-label": "Breadcrumb"
         },
-        "aProps": {
-          "href": "/"
-        },
+        // "aProps": {
+        //   "href": "/"
+        // },
         "linkLabel": "Home",
-        "spanProps": {
-          "aria-hidden": "true"
-        },
+        // "spanProps": {
+        //   "aria-hidden": "true"
+        // },
         "label": "/",
         "spanProps2": {
           "aria-current": "page"
         },
         "label2": "Careers"
       },
-      "aProps": {
-        "className": "open-count",
-        "href": "#openroles"
-      },
-      "bProps": {},
-      "label": "7",
-      "linkLabel": " open roles",
-      "h1Props": {
-        "id": "h1",
-        "className": "home"
-      },
+      // "aProps": {
+      //   "className": "open-count",
+      //   "href": "#openroles"
+      // },
+      // "bProps": {},
+      // "label": "7",
+      // "linkLabel": " open roles",
+      // "h1Props": {
+      //   "id": "h1",
+      //   "className": "home"
+      // },
       "spanProps": {
         "className": "w"
       },
@@ -130,7 +130,7 @@ export default {
       "pProps": {
         "className": "lead"
       },
-      "description": "Every role at Palni comes with room to stretch, learn and lead, starting in your first week.",
+      "description": "Grow Beyond Your Role. Learn Continuously. Lead with Confidence",
       "divProps2": {
         "className": "btns"
       },
@@ -138,12 +138,12 @@ export default {
         "className": "btn btn-primary",
         "href": "#openroles"
       },
-      "linkLabel2": "Start Your Search",
+      "linkLabel2": "Build with passion",
       "aProps3": {
         "className": "btn btn-ghost",
         "href": "#life"
       },
-      "linkLabel3": "Life at Palni"
+      "linkLabel3": "Innovate with Intent"
     }
   },
   {
@@ -151,57 +151,57 @@ export default {
     "key": "space-2",
     "content": "\n\n"
   },
-  {
-    "type": "ValuesSection",
-    "key": "values",
-    "content": {
-      "sectionProps": {
-        "data-tone": "sf",
-        "className": "sec tight",
-        "id": "values",
-        "aria-label": "What We Stand For"
-      },
-      "divProps": {
-        "className": "marquee"
-      },
-      "divProps2": {
-        "className": "track",
-        "aria-hidden": "true"
-      },
-      "spanProps": {},
-      "label": "Aim high",
-      "spanProps2": {},
-      "label2": "Own it",
-      "spanProps3": {},
-      "label3": "Build with care",
-      "spanProps4": {},
-      "label4": "Stay curious",
-      "spanProps5": {},
-      "label5": "Ship real things",
-      "spanProps6": {},
-      "label6": "Grow together",
-      "spanProps7": {},
-      "label7": "Aim high",
-      "spanProps8": {},
-      "label8": "Own it",
-      "spanProps9": {},
-      "label9": "Build with care",
-      "spanProps10": {},
-      "label10": "Stay curious",
-      "spanProps11": {},
-      "label11": "Ship real things",
-      "spanProps12": {},
-      "label12": "Grow together",
-      "pProps": {
-        "className": "sr",
-        "style": {
-          "position": "absolute",
-          "left": "-9999px"
-        }
-      },
-      "description": "Aim high, Own it, Build with care, Stay curious, Ship real things, Grow together"
-    }
-  },
+  // {
+  //   "type": "ValuesSection",
+  //   "key": "values",
+  //   "content": {
+  //     "sectionProps": {
+  //       "data-tone": "sf",
+  //       "className": "sec tight",
+  //       "id": "values",
+  //       "aria-label": "What We Stand For"
+  //     },
+  //     "divProps": {
+  //       "className": "marquee"
+  //     },
+  //     "divProps2": {
+  //       "className": "track",
+  //       "aria-hidden": "true"
+  //     },
+  //     "spanProps": {},
+  //     "label": "Aim high",
+  //     "spanProps2": {},
+  //     "label2": "Own it",
+  //     "spanProps3": {},
+  //     "label3": "Build with care",
+  //     "spanProps4": {},
+  //     "label4": "Stay curious",
+  //     "spanProps5": {},
+  //     "label5": "Ship real things",
+  //     "spanProps6": {},
+  //     "label6": "Grow together",
+  //     "spanProps7": {},
+  //     "label7": "Aim high",
+  //     "spanProps8": {},
+  //     "label8": "Own it",
+  //     "spanProps9": {},
+  //     "label9": "Build with care",
+  //     "spanProps10": {},
+  //     "label10": "Stay curious",
+  //     "spanProps11": {},
+  //     "label11": "Ship real things",
+  //     "spanProps12": {},
+  //     "label12": "Grow together",
+  //     "pProps": {
+  //       "className": "sr",
+  //       "style": {
+  //         "position": "absolute",
+  //         "left": "-9999px"
+  //       }
+  //     },
+  //     "description": "Aim high, Own it, Build with care, Stay curious, Ship real things, Grow together"
+  //   }
+  // },
   {
     "type": "text",
     "key": "space-4",
@@ -229,11 +229,11 @@ export default {
       "h2Props": {
         "id": "h-how"
       },
-      "heading": "How We Work",
+      "heading": "What Drives Us",
       "pProps": {
         "className": "lead"
       },
-      "description": "We hire curious people, hand them real problems and back them all the way. Fewer layers, more ownership, and a team that keeps raising the bar together.",
+      "description": "Real challenges. Greater ownership. Stronger collaboration. We create the space for curious minds to learn, innovate and make an impact — together.",
       "divProps4": {
         "className": "quad"
       },
@@ -256,7 +256,7 @@ export default {
               "d": iconPaths.mountain
             },
             "h3Props": {},
-            "cardTitle": "Aim high",
+            "cardTitle": "Ambition",
             "pProps": {},
             "description": "We set ambitious goals and give people the support to reach them, not just the pressure."
           }
@@ -279,7 +279,7 @@ export default {
               "d": iconPaths.checklist
             },
             "h3Props": {},
-            "cardTitle": "Own it",
+            "cardTitle": "Ownership",
             "pProps": {},
             "description": "Small teams own problems end to end. Fewer handoffs, clearer decisions, faster answers."
           }
@@ -302,7 +302,7 @@ export default {
               "d": iconPaths.book
             },
             "h3Props": {},
-            "cardTitle": "Learn out loud",
+            "cardTitle": "Curiosity",
             "pProps": {},
             "description": "We share what we know, ask when we don't, and treat feedback as a gift."
           }
@@ -325,7 +325,7 @@ export default {
               "d": iconPaths.rocket
             },
             "h3Props": {},
-            "cardTitle": "Ship for real",
+            "cardTitle": "Impact",
             "pProps": {},
             "description": "What we build goes to real users. We measure ourselves by what works, not what we planned."
           }

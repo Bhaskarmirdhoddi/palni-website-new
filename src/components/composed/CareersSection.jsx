@@ -33,6 +33,7 @@ export default function CareersSection({ content }) {
             {content.aSpace2}
           </a>
           {content.divSpace6}
+          {content.aProps2 && <a {...content.aProps2}>{content.linkLabel2}</a>}
         </div>
         {content.divSpace7}
       </div>

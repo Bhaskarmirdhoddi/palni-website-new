@@ -2535,12 +2535,6 @@ fieldset {
   align-items: start;
 }
 
-.office-teams {
-  display: grid;
-  gap: var(--s4);
-  max-width: 30rem;
-}
-
 #form,
 #locations {
   scroll-margin-top: var(--hdr-h);
@@ -3449,6 +3443,30 @@ fieldset {
   gap: var(--s7);
 }
 
+.office-teams {
+  display: grid;
+  gap: var(--s4);
+  max-width: 30rem;
+  margin-top: var(--s7);
+}
+
+@media (min-width: 901px) {
+  .office-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 0.75fr);
+    column-gap: var(--s7);
+    align-items: start;
+  }
+
+  .office-layout > .sec-head {
+    grid-column: 1 / -1;
+  }
+
+  .office-teams {
+    margin-top: 0;
+  }
+}
+
 .office-group h3 {
   display: flex;
   align-items: center;
@@ -3538,7 +3556,7 @@ fieldset {
   color: var(--brand-hi);
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 1150px) {
   .office-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -3624,36 +3642,20 @@ fieldset {
   grid-column: 1 / -1;
 }
 
-.contact-form-compact :is(input:where(:not([type="checkbox"])), select, textarea) {
+.contact-form-compact [placeholder] {
   border-radius: 14px;
   padding: var(--s4) 1.2rem;
 }
 
-.contact-form-compact :is(input, textarea)::placeholder {
-  color: var(--dim);
+.contact-form-compact [placeholder]::placeholder {
+  color: #fff;
   opacity: 1;
 }
 
-.contact-form-select {
-  position: relative;
-}
-
-.contact-form-select select {
-  appearance: none;
-  padding-inline-end: var(--s7);
-}
-
-.contact-form-select::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  inset-inline-end: 1.2rem;
-  width: .55rem;
-  height: .55rem;
-  border: solid var(--mist);
-  border-width: 0 2px 2px 0;
-  transform: translateY(-70%) rotate(45deg);
-  pointer-events: none;
+:root[data-theme="light"] .contact-form-compact [placeholder] {
+  color-scheme: dark;
+  color: #fff;
+  background: var(--pearl);
 }
 
 .contact-form-compact .consent,
@@ -4535,17 +4537,12 @@ fieldset {
 }
 
 .menu.mega .mg-sub a .inline-arrow {
-  opacity: 0;
   color: var(--c, var(--accent));
 }
 
 .menu.mega .mg-sub a:hover {
   color: var(--pearl);
   background: rgb(var(--wash) / .05);
-}
-
-.menu.mega .mg-sub a:is(:hover, :focus-visible) .inline-arrow {
-  opacity: 1;
 }
 
 .mg-sub.inline {
@@ -4558,14 +4555,11 @@ fieldset {
 }
 
 .menu.mega .mg-sub.inline a {
+  gap: .35rem;
   padding: .25rem .65rem;
   border: 1px solid var(--line);
   border-radius: var(--r-chip);
   font-size: var(--fs-micro);
-}
-
-.menu.mega .mg-sub.inline a::after {
-  display: none;
 }
 
 .mg-solutions {

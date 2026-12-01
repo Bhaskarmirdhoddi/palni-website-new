@@ -1,13 +1,9 @@
 import { useLayoutEffect, useRef } from 'react'
-import { useLocation } from 'react-router-dom'
 import { submissionLimits as limits } from '../../content/submissionLimits'
 import useFormSubmission from '../sections/useFormSubmission'
 
 export default function CompactContactForm({ content }) {
   const { submit, status, error, reset } = useFormSubmission('contact')
-  const { hash } = useLocation()
-  const matchingService = content.serviceOptions.find(({ value }) => hash === `#${value}`)
-  const selectedService = matchingService?.value ?? ''
   const confirmation = useRef(null)
   const fullName = useRef(null)
   const focusNameOnReset = useRef(false)
@@ -34,14 +30,6 @@ export default function CompactContactForm({ content }) {
         <input name="company" autoComplete="organization" placeholder="Company Name" aria-label="Company name" maxLength={limits.company} required />
         <input className="contact-form-wide" name="email" type="email" autoComplete="email" placeholder="Work Email" aria-label="Work email" maxLength={limits.email} required />
         <input className="contact-form-wide" name="phone" type="tel" autoComplete="tel" placeholder="Phone number" aria-label="Phone number" maxLength={limits.phone} />
-        <div className="contact-form-select contact-form-wide">
-          <select key={selectedService} name="service" aria-label="Service interest" defaultValue={selectedService}>
-            <option value="">Service Interest</option>
-            {content.serviceOptions.map(({ value, label }) => (
-              <option key={value} value={value}>{label}</option>
-            ))}
-          </select>
-        </div>
         <textarea className="contact-form-wide" name="message" placeholder="Project Details" aria-label="Project details" maxLength={limits.message} />
         <label className="consent contact-form-wide">
           <input type="checkbox" name="sms" />

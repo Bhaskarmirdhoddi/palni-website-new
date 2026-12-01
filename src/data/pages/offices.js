@@ -24,7 +24,7 @@ export default {
           "aria-labelledby": "h-locations"
         },
         "divProps": {
-          "className": "wrap"
+          "className": "wrap office-layout"
         },
         "divProps2": {
           "className": "sec-head"
@@ -506,18 +506,14 @@ export default {
               "linkLabel": "Get directions"
             }
           }
-        ]
+        ],
+        contactTeam: {
+          heading: 'Talk to the Right Team',
+          description: 'For direct assistance, call Palni or email the team that can help.',
+          phone: { href: 'tel:+12145010690', label: '214 501 0690' },
+          teams: contactTeams,
+        },
       }
-    },
-    {
-      type: 'ContactTeamSection',
-      key: 'contact-teams',
-      content: {
-        heading: 'Talk to the Right Team',
-        description: 'For direct assistance, call Palni or email the team that can help.',
-        phone: { href: 'tel:+12145010690', label: '214 501 0690' },
-        teams: contactTeams,
-      },
     },
   ],
 }

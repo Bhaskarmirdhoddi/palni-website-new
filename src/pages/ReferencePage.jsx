@@ -62,8 +62,9 @@ export default function ReferencePage({ page }) {
     window.dispatchEvent(new HashChangeEvent('hashchange'))
     const hash = location.hash.slice(1)
     if (hash) {
+      const target = page.key === 'contact' && hash === 'databricks' ? 'form' : hash
       requestAnimationFrame(() => {
-        document.getElementById(hash)?.scrollIntoView({ block: 'start' })
+        document.getElementById(target)?.scrollIntoView({ block: 'start' })
       })
     } else {
       window.scrollTo(0, 0)
