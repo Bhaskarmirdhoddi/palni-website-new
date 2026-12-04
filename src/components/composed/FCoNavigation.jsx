@@ -23,16 +23,6 @@ export default function FCoNavigation({ content }) {
           {content.liSpace2}
         </li>
         {content.ulSpace2}
-        <li {...content.liProps2}>
-          {content.liSpace3}
-          <a {...content.aProps2}>
-            {content.aSpace3}
-            {content.linkLabel2}
-            {content.aSpace4}
-          </a>
-          {content.liSpace4}
-        </li>
-        {content.ulSpace3}
         <li {...content.liProps3}>
           {content.liSpace5}
           <a {...content.aProps3}>

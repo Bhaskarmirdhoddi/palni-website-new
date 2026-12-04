@@ -189,7 +189,9 @@ body[data-svc="databricks"] #outcomes + #solutions {
 #how {
   scroll-margin-top: var(--hdr-h);
 }
-
+/* #how {
+  padding-top: var(--s6);
+} */
 #h-openroles {
   font-size: var(--fs-h1);
 

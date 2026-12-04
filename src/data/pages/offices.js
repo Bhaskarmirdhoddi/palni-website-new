@@ -24,7 +24,7 @@ export default {
           "aria-labelledby": "h-locations"
         },
         "divProps": {
-          "className": "wrap office-layout"
+          "className": "wrap"
         },
         "divProps2": {
           "className": "sec-head"
@@ -41,7 +41,7 @@ export default {
         "pProps": {
           "className": "lead"
         },
-        "description": "Eight offices across the United States and India.",
+        // "description": "Eight offices across the United States and India.",
         "divProps4": {
           "className": "offices"
         },

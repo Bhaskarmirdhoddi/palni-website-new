@@ -362,6 +362,13 @@ img {
   padding-right: max(24px, env(safe-area-inset-right, 0px));
 }
 
+@media (min-width: 1200px) and (max-width: 1320px) {
+  .wrap {
+    padding-left: max(var(--s7), env(safe-area-inset-left, 0px));
+    padding-right: max(var(--s7), env(safe-area-inset-right, 0px));
+  }
+}
+
 @media (max-width: 640px) {
   .wrap {
     padding-left: max(16px, env(safe-area-inset-left, 0px));
@@ -1943,7 +1950,7 @@ a.tile:focus-visible::before {
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: .5rem;
+  gap: .9rem;
   margin-bottom: var(--s6);
 }
 
@@ -3446,25 +3453,7 @@ fieldset {
 .office-teams {
   display: grid;
   gap: var(--s4);
-  max-width: 30rem;
   margin-top: var(--s7);
-}
-
-@media (min-width: 901px) {
-  .office-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 0.75fr);
-    column-gap: var(--s7);
-    align-items: start;
-  }
-
-  .office-layout > .sec-head {
-    grid-column: 1 / -1;
-  }
-
-  .office-teams {
-    margin-top: 0;
-  }
 }
 
 .office-group h3 {
@@ -3499,8 +3488,8 @@ fieldset {
 
 .office {
   display: grid;
+  grid-template-rows: auto 1fr;
   gap: var(--s3);
-  align-content: start;
   padding: var(--s5);
   border-radius: var(--r-tile);
   background: var(--glass);
@@ -3538,6 +3527,7 @@ fieldset {
 
 .office .dir {
   display: inline-flex;
+  align-self: end;
   align-items: center;
   gap: .4rem;
   font: 600 var(--fs-small) var(--display);
@@ -3556,7 +3546,13 @@ fieldset {
   color: var(--brand-hi);
 }
 
-@media (max-width: 1150px) {
+@media (min-width: 1024px) {
+  .office-teams .office-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1023px) {
   .office-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -3875,11 +3871,15 @@ fieldset {
 
 .roles-bar {
   display: flex;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   gap: var(--s4);
-  align-items: center;
+  align-items: start;
   justify-content: space-between;
   margin-bottom: var(--s5);
+}
+
+.roles-bar .filters {
+  margin-bottom: 0;
 }
 
 .search {

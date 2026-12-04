@@ -593,7 +593,7 @@ export default {
       "pProps": {
         "className": "lead"
       },
-      "description": "Search our openings or filter by country. Select a role to see the details."
+      "description": "Search our openings or filter by job category. Select a role to see the details."
     }
   },
   {

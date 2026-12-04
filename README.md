@@ -20,16 +20,26 @@ Run npm install when dependencies are needed, npm run dev for a local preview, a
 
 ## Email delivery for website forms
 
-The contact and careers forms post to the Vercel function at `/api/submissions`, which sends through the [Resend email API](https://resend.com/docs/api-reference/emails/send-email). Set these variables in the Vercel project before deploying.
+The contact, careers, and Engagement Models Guide forms post to the Vercel function at `/api/submissions`, which sends through [Mailgun SMTP](https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/send-smtp).
+
+| Form | Recipient |
+| --- | --- |
+| Contact | `bhaskar.m@palni.com` |
+| Careers job application | `jobs@palni.com` |
+| Engagement Models Guide | `sales@palni.com` |
+
+Set these server-side variables in the Vercel project before deploying. For Vercel Dev, use the same variables in the ignored `.env.local` file.
 
 | Variable | Value |
 | --- | --- |
-| `RESEND_API_KEY` | A server-side Resend API key with permission to send email. |
-| `MAIL_FROM` | A sender on a domain verified in Resend, for example `Palni Website <website@palni.com>` after verifying that domain. |
-| `CONTACT_TO` | Optional override for the enquiry inbox. Defaults to `info@palni.com`. |
-| `HR_TO` | Optional override for the recruiting inbox. Defaults to `jobs@palni.com`. |
+| `SMTP_HOST` | `smtp.mailgun.org` |
+| `SMTP_PORT` | `587` |
+| `SMTP_SECURE` | `false` for port 587. The connection requires STARTTLS before authentication. |
+| `SMTP_USER` | `noreply@mg.palni.com`, which is also the sender address. |
+| `SMTP_PASS` | Mailgun SMTP password for the sending user. |
+| `ENGAGEMENT_GUIDE_PDF_URL` | Optional HTTPS URL for the approved guide PDF. The server attempts to email the PDF to the requester after submitting the sales notification. |
 
-Use Vercel Dev to run the function locally. For preview testing, set both recipient overrides to test inboxes. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
+Use Vercel Dev to run the function locally. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
 
 ## Verify routes and content isolation
 

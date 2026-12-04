@@ -1,8 +1,10 @@
 import { Buffer } from 'node:buffer'
 import { createHash } from 'node:crypto'
 import process from 'node:process'
+import nodemailer from 'nodemailer'
 import { attachmentLimitMessage, submissionLimits as limits } from '../src/content/submissionLimits.js'
 import { findJob } from '../src/content/jobs.js'
+import { engagementInterests } from '../src/content/engagementGuide.js'
 
 const reply = (status, body) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } })
 const unavailable = 'We could not send your submission. Please try again.'
@@ -40,7 +42,7 @@ async function readAttachments(form) {
     if (!validPdf && !validDoc && !validDocx) throw new Error('Attachments must be PDF, DOC, or DOCX files.')
     const basename = file.name.slice(0, -(extension.length + 1)).normalize('NFKC')
       .replace(/[^a-z0-9_-]+/gi, '-').slice(0, 90) || 'document'
-    return { filename: `${basename}.${extension}`, content: bytes.toString('base64') }
+    return { filename: `${basename}.${extension}`, content: bytes }
   }))
 }
 
@@ -59,8 +61,8 @@ async function buildEmail(form) {
     const service = readText(form, 'service', 'Service area', 60)
     const priority = readText(form, 'priority', 'Business priority', 60)
     return {
-      to: [process.env.CONTACT_TO || 'bhaskar.m@palni.com'],
-      reply_to: email,
+      to: ['info@palni.com'],
+      replyTo: { address: email },
       subject: 'New enquiry from the Palni website',
       text: [...lines, `Company: ${company}`, `Service area: ${service || 'Not selected'}`,
         `Business priority: ${priority || 'Not selected'}`, `SMS opt-in: ${form.get('sms') === 'on' ? 'Yes' : 'No'}`,
@@ -75,12 +77,47 @@ async function buildEmail(form) {
   const attachments = await readAttachments(form)
   if (job) lines.push(`Posting: ${job.slug}`, `Location: ${[job.location, job.category].filter(Boolean).join(', ')}`)
   return {
-    to: [process.env.HR_TO || 'jobs@palni.com'],
-    reply_to: email,
+    to: ['jobs@palni.com'],
+    replyTo: { address: email },
     subject: 'New job application from the Palni website',
     text: [...lines, `Role: ${role}`, `Resume: ${attachments[0].filename}`, '', 'Cover letter', message || 'Not provided'].join('\n'),
     attachments,
   }
+}
+
+function buildGuideEmails(form) {
+  const firstName = readText(form, 'first_name', 'First name', limits.name, true)
+  const lastName = readText(form, 'last_name', 'Last name', limits.name, true)
+  const email = readText(form, 'work_email', 'Work email', limits.email, true)
+  if (!emailPattern.test(email)) throw new Error('Enter a valid work email address.')
+  const company = readText(form, 'company', 'Company name', limits.company, true)
+  const phone = readText(form, 'phone_number', 'Phone number', limits.phone, true)
+  const interest = readText(form, 'area_of_interest', 'Area of interest', 60, true)
+  if (!engagementInterests.includes(interest)) throw new Error('Choose an area of interest from the list.')
+
+  const emails = [
+    {
+      to: ['sales@palni.com'],
+      replyTo: { address: email },
+      subject: 'New Engagement Models Guide request',
+      text: [
+        `First name: ${firstName}`, `Last name: ${lastName}`, `Work email: ${email}`,
+        `Company: ${company}`, `Phone: ${phone}`, `Area of interest: ${interest}`,
+      ].join('\n'),
+    },
+  ]
+
+  const pdfUrl = process.env.ENGAGEMENT_GUIDE_PDF_URL ?? ''
+  const pdf = URL.canParse(pdfUrl) ? new URL(pdfUrl) : null
+  if (pdf?.protocol === 'https:') {
+    emails.push({
+      to: [{ address: email }],
+      subject: 'Your Palni Engagement Models Guide',
+      text: 'Thank you for requesting the Palni Engagement Models Guide. Your PDF is attached.',
+      attachments: [{ href: pdf.href, filename: 'Palni-Engagement-Models-Guide.pdf' }],
+    })
+  }
+  return emails
 }
 
 export default {
@@ -110,38 +147,55 @@ export default {
       return reply(400, { error: 'Refresh the page and submit the form again.' })
     }
 
-    let email
+    let emails
     try {
-      email = await buildEmail(form)
+      emails = form.get('kind') === 'engagement-guide' ? buildGuideEmails(form) : [await buildEmail(form)]
     } catch (error) {
       return reply(400, { error: error.message })
     }
-
-    const apiKey = process.env.RESEND_API_KEY
-    const from = process.env.MAIL_FROM
-    if (!apiKey || !from) {
-      console.error('Website email sender is not configured.')
+    const { SMTP_HOST: host, SMTP_PORT, SMTP_SECURE, SMTP_USER: user, SMTP_PASS: pass } = process.env
+    const secure = SMTP_SECURE === 'true'
+    const port = Number(SMTP_PORT || (secure ? 465 : 587))
+    if (!host || !emailPattern.test(user || '') || !pass || !Number.isInteger(port) || port < 1 || port > 65535) {
+      console.error('Website SMTP sender is not configured.')
       return reply(503, { error: unavailable })
     }
 
-    const body = JSON.stringify({ from, ...email })
-    const fingerprint = createHash('sha256').update(body).digest('hex')
-    try {
-      const response = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${apiKey}`,
-          'Content-Type': 'application/json',
-          'Idempotency-Key': `website/${submissionId}/${fingerprint}`,
-        },
-        body,
-        signal: AbortSignal.timeout(12_000),
+    const mailer = nodemailer.createTransport({
+      host,
+      port,
+      secure,
+      requireTLS: !secure,
+      auth: { user, pass },
+      connectionTimeout: 8_000,
+      greetingTimeout: 8_000,
+      socketTimeout: 12_000,
+      disableFileAccess: true,
+    })
+    const [notification, guide] = emails
+    const send = email => {
+      const fingerprint = createHash('sha256').update(JSON.stringify(email)).digest('hex')
+      return mailer.sendMail({
+        from: { name: 'Palni Website', address: user },
+        messageId: `<website.${submissionId}.${fingerprint}@${user.split('@')[1]}>`,
+        ...email,
       })
-      if (response.ok && (await response.json()).id) return reply(200, { ok: true })
-      console.error('Website email provider rejected the request.', response.status)
-    } catch {
-      console.error('Website email provider could not confirm the request.')
     }
-    return reply(502, { error: unavailable })
+
+    try {
+      await send(notification)
+    } catch {
+      console.error('Website SMTP server could not accept the form notification.')
+      return reply(502, { error: unavailable })
+    }
+
+    if (guide) {
+      try {
+        await send(guide)
+      } catch {
+        console.error('Website could not send the Engagement Models Guide PDF.')
+      }
+    }
+    return reply(200, { ok: true })
   },
 }

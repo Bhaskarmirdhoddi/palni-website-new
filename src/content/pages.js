@@ -90,6 +90,14 @@ export const pages = [
     svc: "brand",
   },
   {
+    key: "engagement-models",
+    path: "/engagement-models",
+    htmlPath: "/engagement-models.html",
+    title: "Engagement Models | Palni",
+    description: "Compare Palni’s dedicated teams, managed outcomes, and staff augmentation models and request the Engagement Models Guide.",
+    svc: "brand",
+  },
+  {
     key: "offices",
     path: "/offices",
     htmlPath: "/offices.html",

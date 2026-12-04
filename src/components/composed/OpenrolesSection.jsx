@@ -2,14 +2,15 @@
 import { Link } from 'react-router-dom'
 import { jobPath, jobPostingDate, jobs } from '../../content/jobs'
 
-const countries = ['All', ...new Set(jobs.map(job => job.category))]
+const allRoles = 'All roles'
+const categories = [...new Set(jobs.map(job => job.department))].sort()
 const pageSize = 6
 const searchText = job => [
-  job.title, job.category, job.location, job.type, job.description, job.responsibilities, job.qualifications,
+  job.title, job.department, job.category, job.location, job.type, job.description, job.responsibilities, job.qualifications,
 ].join(' ').replace(/<[^>]+>/g, ' ').toLowerCase()
 
 export default function OpenrolesSection({ content }) {
-  const [country, setCountry] = useState('All')
+  const [category, setCategory] = useState(allRoles)
   const [query, setQuery] = useState('')
   const [expanded, setExpanded] = useState(jobs[0]?.slug)
   const [shown, setShown] = useState(pageSize)
@@ -18,7 +19,7 @@ export default function OpenrolesSection({ content }) {
     const text = searchText(job)
     return terms.every(term => text.includes(term))
   })
-  const visible = country === 'All' ? matches : matches.filter(job => job.category === country)
+  const visible = category === allRoles ? matches : matches.filter(job => job.department === category)
   const displayed = visible.slice(0, shown)
 
   return (
@@ -31,14 +32,14 @@ export default function OpenrolesSection({ content }) {
           <p {...content.pProps}>{content.description}</p>
         </div>
         <div className="roles-bar">
-          <div className="filters" role="group" aria-label="Filter roles by country">
-            {countries.map(name => (
-              <button className="c-brand" key={name} type="button" aria-pressed={name === country} onClick={() => {
-                if (name === country) return
-                setCountry(name)
+          <div className="filters" role="group" aria-label="Filter roles by category">
+            {[allRoles, ...categories].map(name => (
+              <button className="c-brand" key={name} type="button" aria-pressed={name === category} onClick={() => {
+                if (name === category) return
+                setCategory(name)
                 setShown(pageSize)
               }}>
-                {name} <span className="n">{name === 'All' ? matches.length : matches.filter(job => job.category === name).length}</span>
+                {name} <span className="n">{name === allRoles ? matches.length : matches.filter(job => job.department === name).length}</span>
               </button>
             ))}
           </div>

@@ -78,17 +78,6 @@ export default function MegaMenuVariant3({ content }) {
                 {content.liSpace2}
               </li>
               {content.ulSpace2}
-              <li {...content.liProps2}>
-                {content.liSpace3}
-                <a {...content.aProps3}>
-                  {content.aSpace6}
-                  {content.linkLabel2}
-                  {content.aSpace7}
-                  <InlineArrow />
-                </a>
-                {content.liSpace4}
-              </li>
-              {content.ulSpace3}
               <li {...content.liProps3}>
                 {content.liSpace5}
                 <a {...content.aProps4}>

@@ -428,11 +428,6 @@ const defaults = {
             "href": "/about#story"
           },
           "linkLabel": "Our Story",
-          "liProps2": {},
-          "aProps3": {
-            "href": "/about#leadership"
-          },
-          "linkLabel2": "Leadership",
           "liProps3": {},
           "aProps4": {
             "href": "/about#principles"
@@ -976,11 +971,6 @@ const defaults = {
           "href": "/about"
         },
         "linkLabel": "About Palni",
-        "liProps2": {},
-        "aProps2": {
-          "href": "/about#leadership"
-        },
-        "linkLabel2": "Leadership",
         "liProps3": {},
         "aProps3": {
           "href": "/careers"
@@ -1535,12 +1525,6 @@ const defaults = {
           },
           "linkLabel": "Our Story",
           "ulSpace2": "\n                ",
-          "liProps2": {},
-          "aProps3": {
-            "href": "/about#leadership"
-          },
-          "linkLabel2": "Leadership",
-          "ulSpace3": "\n                ",
           "liProps3": {},
           "aProps4": {
             "href": "/about#principles"
@@ -2148,12 +2132,6 @@ const defaults = {
         },
         "linkLabel": "About Palni",
         "ulSpace2": "\n          ",
-        "liProps2": {},
-        "aProps2": {
-          "href": "/about#leadership"
-        },
-        "linkLabel2": "Leadership",
-        "ulSpace3": "\n          ",
         "liProps3": {},
         "aProps3": {
           "href": "/careers"
@@ -2261,6 +2239,19 @@ const defaults = {
 }
 
 const pageOverrides = {
+  "engagement-models": {
+    "base": "compact",
+    "overrides": {
+      "siteHeader": {
+        "desktopNavigation": {
+          "megaMenuVariant3": {
+            "divProps": { "className": "item mega-item" },
+            "aProps": { "aria-current": null }
+          }
+        }
+      }
+    }
+  },
   "about": {
     "base": "compact",
     "overrides": {}

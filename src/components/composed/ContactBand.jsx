@@ -2,6 +2,22 @@
 
 
 export default function ContactBand({ content }) {
+  const primaryAction = (
+    <a {...content.aProps}>
+      {content.aSpace}
+      {content.linkLabel}
+      {content.aSpace2}
+      <svg {...content.svgProps}>
+        {content.svgSpace}
+        <path {...content.pathProps}>
+          {content.pathSpace}
+        </path>
+        {content.svgSpace2}
+      </svg>
+      {content.aSpace3}
+    </a>
+  )
+
   return (
     <div {...content.divProps}>
       {content.divSpace}
@@ -25,19 +41,12 @@ export default function ContactBand({ content }) {
         {content.divSpace5}
       </div>
       {content.divSpace6}
-      <a {...content.aProps}>
-        {content.aSpace}
-        {content.linkLabel}
-        {content.aSpace2}
-        <svg {...content.svgProps}>
-          {content.svgSpace}
-          <path {...content.pathProps}>
-            {content.pathSpace}
-          </path>
-          {content.svgSpace2}
-        </svg>
-        {content.aSpace3}
-      </a>
+      {content.aProps2 ? (
+        <div className="btns">
+          {primaryAction}
+          <a {...content.aProps2}>{content.linkLabel2}</a>
+        </div>
+      ) : primaryAction}
       {content.divSpace7}
     </div>
   )

@@ -650,6 +650,11 @@ export default {
           "href": "/contact-us"
         },
         "linkLabel": "Start with a Discovery ",
+        "aProps2": {
+          "className": "btn btn-ghost",
+          "href": "/engagement-models"
+        },
+        "linkLabel2": "Explore Engagement Models",
         "svgProps": {
           "viewBox": "0 0 14 14",
           "aria-hidden": "true"
