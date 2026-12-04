@@ -552,31 +552,31 @@ export default {
       ],
     },
   },
-  {
-    type: 'CareersSocialSection',
-    key: 'stay-connected',
-    content: {
-      eyebrow: 'STAY CONNECTED',
-      heading: 'Join Our Community',
-      description: "Stay connected with Palni and be part of a growing community of technology professionals, innovators, and problem-solvers. Follow our journey, explore new opportunities, and discover what we're building together.",
-      channels: [
-        {
-          name: 'LinkedIn',
-          description: 'Connect with Palni for company updates, professional insights, career opportunities, and workplace news.',
-          icon: linkedinIcon.d,
-          href: linkedinLink.href,
-          label: 'Follow Us on LinkedIn',
-        },
-        {
-          name: 'YouTube',
-          description: 'Watch technology tutorials, company updates, and videos from Palni events.',
-          icon: 'M6 5h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z M10 9l5 3-5 3z',
-          href: 'https://www.youtube.com/channel/UCldHNmYeCFmQ51z6ZSeQ3oA',
-          label: 'Explore Our Videos',
-        },
-      ],
-    },
-  },
+  // {
+  //   type: 'CareersSocialSection',
+  //   key: 'stay-connected',
+  //   content: {
+  //     eyebrow: 'STAY CONNECTED',
+  //     heading: 'Join Our Community',
+  //     description: "Stay connected with Palni and be part of a growing community of technology professionals, innovators, and problem-solvers. Follow our journey, explore new opportunities, and discover what we're building together.",
+  //     channels: [
+  //       {
+  //         name: 'LinkedIn',
+  //         description: 'Connect with Palni for company updates, professional insights, career opportunities, and workplace news.',
+  //         icon: linkedinIcon.d,
+  //         href: linkedinLink.href,
+  //         label: 'Follow Us on LinkedIn',
+  //       },
+  //       {
+  //         name: 'YouTube',
+  //         description: 'Watch technology tutorials, company updates, and videos from Palni events.',
+  //         icon: 'M6 5h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z M10 9l5 3-5 3z',
+  //         href: 'https://www.youtube.com/channel/UCldHNmYeCFmQ51z6ZSeQ3oA',
+  //         label: 'Explore Our Videos',
+  //       },
+  //     ],
+  //   },
+  // },
   {
     "type": "LifeSection",
     "key": "life",

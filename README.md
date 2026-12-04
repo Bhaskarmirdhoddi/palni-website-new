@@ -22,6 +22,8 @@ Run npm install when dependencies are needed, npm run dev for a local preview, a
 
 The contact, careers, and Engagement Models Guide forms post to the Vercel function at `/api/submissions`, which sends through [Mailgun SMTP](https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/send-smtp).
 
+All outgoing form emails currently go to `bhaskar.m@palni.com` for testing, including the optional guide PDF. Clear `testRecipient` in `api/submissions.js` and redeploy to restore the recipients below and guide delivery to the requester.
+
 | Form | Recipient |
 | --- | --- |
 | Contact | `bhaskar.m@palni.com` |
@@ -40,6 +42,8 @@ Set these server-side variables in the Vercel project before deploying. For Verc
 | `ENGAGEMENT_GUIDE_PDF_URL` | Optional HTTPS URL for the approved guide PDF. The server attempts to email the PDF to the requester after submitting the sales notification. |
 
 Use Vercel Dev to run the function locally. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
+
+If a submitted contact form shows **Enquiry Sent** but the email is missing, check Mailgun Logs for the configured recipient and the subject **New enquiry from the Palni website**. Vercel function logs record the SMTP message ID for accepted submissions so you can match the event in Mailgun. An **Accepted** event means the message is queued. A **Delivered** event means the receiving mail server accepted it. Use the delivery status on failed events to identify rejection or suppression, and check the recipient’s mail trace or quarantine if Mailgun shows **Delivered**.
 
 ## Verify routes and content isolation
 

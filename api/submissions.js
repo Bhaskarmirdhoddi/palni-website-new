@@ -8,6 +8,7 @@ import { engagementInterests } from '../src/content/engagementGuide.js'
 
 const reply = (status, body) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } })
 const unavailable = 'We could not send your submission. Please try again.'
+const testRecipient = 'bhaskar.m@palni.com'
 const emailPattern = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/
 const uuidPattern = /^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i
 
@@ -147,9 +148,10 @@ export default {
       return reply(400, { error: 'Refresh the page and submit the form again.' })
     }
 
+    const kind = form.get('kind')
     let emails
     try {
-      emails = form.get('kind') === 'engagement-guide' ? buildGuideEmails(form) : [await buildEmail(form)]
+      emails = kind === 'engagement-guide' ? buildGuideEmails(form) : [await buildEmail(form)]
     } catch (error) {
       return reply(400, { error: error.message })
     }
@@ -179,13 +181,17 @@ export default {
         from: { name: 'Palni Website', address: user },
         messageId: `<website.${submissionId}.${fingerprint}@${user.split('@')[1]}>`,
         ...email,
+        to: testRecipient ? [testRecipient] : email.to,
       })
     }
 
     try {
-      await send(notification)
-    } catch {
-      console.error('Website SMTP server could not accept the form notification.')
+      const { messageId } = await send(notification)
+      console.info('Website SMTP accepted the form notification.', { kind, submissionId, messageId })
+    } catch (error) {
+      console.error('Website SMTP server could not accept the form notification.', {
+        kind, submissionId, code: error?.code, responseCode: error?.responseCode,
+      })
       return reply(502, { error: unavailable })
     }
 
