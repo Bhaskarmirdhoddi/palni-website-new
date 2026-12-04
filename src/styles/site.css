@@ -268,7 +268,9 @@ img {
   left: max(16px, env(safe-area-inset-left, 0px));
   top: max(12px, env(safe-area-inset-top, 0px));
 }
-
+.pt-0 {
+  padding-top: 0 !important;
+}
 /* ---------- atmosphere ---------- */
 .bg {
   position: fixed;
@@ -5462,6 +5464,112 @@ fieldset {
 @media (max-width: 760px) {
   .photo.has-img {
     aspect-ratio: 4 / 5;
+  }
+}
+
+.careers-section-heading {
+  display: grid;
+  gap: var(--s3);
+  margin-bottom: var(--s7);
+}
+
+.careers-section-heading .lead {
+  max-width: 62ch;
+}
+
+.careers-community-gallery h3 {
+  max-width: 10ch;
+  color: #EEF2FA;
+  font-size: var(--fs-h1);
+  line-height: 1.05;
+}
+
+.careers-community-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.careers-community-column {
+  display: grid;
+  align-content: start;
+  gap: var(--s4);
+}
+
+.careers-community-stack.quad {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.careers-community-column:has(.careers-values-stack) {
+  grid-template-rows: auto 1fr;
+}
+
+.careers-values-stack {
+  grid-auto-rows: 1fr;
+}
+
+.careers-community-quote {
+  display: grid;
+  gap: var(--s4);
+  margin: 0;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-tile);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 14%, var(--ink-1)), var(--ink-1));
+}
+
+.careers-community-quote blockquote {
+  margin: 0;
+  font: 500 clamp(1.2rem, 2.2vw, 1.75rem)/1.45 var(--display);
+}
+
+.careers-community-quote figcaption {
+  color: var(--mist);
+  font-weight: 600;
+}
+
+.careers-values-stack.quad > div {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  column-gap: var(--s4);
+  row-gap: var(--s2);
+  padding: var(--s5);
+}
+
+.careers-values-stack .icb {
+  grid-row: span 2;
+}
+
+@media (max-width: 760px) {
+  .careers-community-columns {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--s7);
+  }
+
+  .photo.has-img.careers-community-gallery {
+    display: block;
+    aspect-ratio: auto;
+    padding: 0;
+  }
+
+  .careers-community-gallery .ph-img {
+    position: static;
+    display: block;
+    height: auto;
+  }
+
+  .careers-community-gallery .ph-scrim {
+    display: none;
+  }
+
+  .careers-community-gallery .ph-body {
+    padding: var(--s5);
+  }
+
+  .careers-community-gallery h3 {
+    max-width: none;
+    font-size: var(--fs-h2);
   }
 }
 

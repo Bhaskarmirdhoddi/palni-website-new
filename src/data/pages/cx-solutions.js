@@ -1124,7 +1124,7 @@ export default {
       "content": {
         "sectionProps": {
           "data-tone": "brand",
-          "className": "cta",
+          "className": "cta pt-0",
           "id": "final",
           "aria-labelledby": "h-final"
         },

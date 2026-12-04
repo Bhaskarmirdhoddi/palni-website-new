@@ -2,6 +2,26 @@ import { iconPaths } from '../iconPaths'
 
 import { chromeByPage } from './navigation'
 
+const { aProps2: linkedinLink, pathProps: linkedinIcon } = chromeByPage.careers.siteFooter
+
+const valuesHeading = 'What Drives Us'
+const values = [
+  { heading: 'Think Bigger. Grow Further.', icon: iconPaths.mountain, description: 'We set ambitious goals and provide the support, mentorship, and opportunities to achieve them. Success here is driven by growth, not pressure.' },
+  { heading: 'Own the Outcome.', icon: iconPaths.checklist, description: 'Our teams are empowered to solve problems end-to-end, make meaningful decisions, and see their ideas through from concept to impact.' },
+  { heading: 'Stay Curious. Keep Learning.', icon: iconPaths.book, description: "We value continuous learning, open knowledge sharing, and constructive feedback. Questions are encouraged, and growth is a shared responsibility." },
+  { heading: 'Make Work That Matters.', icon: iconPaths.rocket, description: 'The solutions we build create real value for real customers. We focus on outcomes, measure success by impact, and celebrate results that make a difference.' },
+].map(({ heading, icon, description }) => ({
+  key: heading,
+  space: '',
+  content: {
+    spanProps: { className: 'icb' },
+    svgProps: { className: 'ic', viewBox: '0 0 24 24', 'aria-hidden': true, focusable: false },
+    pathProps: { d: icon },
+    cardTitle: heading,
+    description,
+  },
+}))
+
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
 export default {
   layout: "PageLayout",
@@ -85,10 +105,9 @@ export default {
       // "bProps": {},
       // "label": "7",
       // "linkLabel": " open roles",
-      // "h1Props": {
-      //   "id": "h1",
-      //   "className": "home"
-      // },
+      "h1Props": {
+        "id": "h1"
+      },
       "spanProps": {
         "className": "w"
       },
@@ -127,23 +146,14 @@ export default {
         "className": "caret",
         "aria-hidden": "true"
       },
-      "pProps": {
-        "className": "lead"
-      },
-      "description": "Grow Beyond Your Role. Learn Continuously. Lead with Confidence",
       "divProps2": {
         "className": "btns"
       },
       "aProps2": {
         "className": "btn btn-primary",
-        "href": "#openroles"
+        "href": "#how"
       },
-      "linkLabel2": "Build with passion",
-      "aProps3": {
-        "className": "btn btn-ghost",
-        "href": "#life"
-      },
-      "linkLabel3": "Innovate with Intent"
+      "linkLabel2": "Why Palni"
     }
   },
   {
@@ -229,108 +239,15 @@ export default {
       "h2Props": {
         "id": "h-how"
       },
-      "heading": "What Drives Us",
+      "heading": valuesHeading,
       "pProps": {
         "className": "lead"
       },
-      "description": "Real challenges. Greater ownership. Stronger collaboration. We create the space for curious minds to learn, innovate and make an impact — together.",
+      "description": "Real challenges. Greater ownership. Stronger collaboration. Join a team where curiosity drives learning, innovation shapes the future, and every contribution creates impact.",
       "divProps4": {
         "className": "quad"
       },
-      "featureCardItems": [
-        {
-          "key": "FeatureCard-d7ee492f",
-          "space": "",
-          "content": {
-            "divProps": {},
-            "spanProps": {
-              "className": "icb"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": iconPaths.mountain
-            },
-            "h3Props": {},
-            "cardTitle": "Ambition",
-            "pProps": {},
-            "description": "We set ambitious goals and give people the support to reach them, not just the pressure."
-          }
-        },
-        {
-          "key": "FeatureCard-1c01f561",
-          "space": "",
-          "content": {
-            "divProps": {},
-            "spanProps": {
-              "className": "icb"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": iconPaths.checklist
-            },
-            "h3Props": {},
-            "cardTitle": "Ownership",
-            "pProps": {},
-            "description": "Small teams own problems end to end. Fewer handoffs, clearer decisions, faster answers."
-          }
-        },
-        {
-          "key": "FeatureCard-dbe96d39",
-          "space": "",
-          "content": {
-            "divProps": {},
-            "spanProps": {
-              "className": "icb"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": iconPaths.book
-            },
-            "h3Props": {},
-            "cardTitle": "Curiosity",
-            "pProps": {},
-            "description": "We share what we know, ask when we don't, and treat feedback as a gift."
-          }
-        },
-        {
-          "key": "FeatureCard-81a76c9c",
-          "space": "",
-          "content": {
-            "divProps": {},
-            "spanProps": {
-              "className": "icb"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": iconPaths.rocket
-            },
-            "h3Props": {},
-            "cardTitle": "Impact",
-            "pProps": {},
-            "description": "What we build goes to real users. We measure ourselves by what works, not what we planned."
-          }
-        }
-      ]
+      "featureCardItems": values
     }
   },
   {
@@ -338,52 +255,45 @@ export default {
     "key": "space-6",
     "content": "\n"
   },
-  // {
-  //   "type": "TeamSection",
-  //   "key": "team",
-  //   "content": {
-  //     "sectionProps": {
-  //       "data-tone": "brand",
-  //       "className": "sec",
-  //       "id": "team",
-  //       "aria-labelledby": "h-team"
-  //     },
-  //     "divProps": {
-  //       "className": "wrap"
-  //     },
-  //     "divProps2": {
-  //       "className": "photo has-img"
-  //     },
-  //     "imgProps": {
-  //       "className": "ph-img",
-  //       "src": "/assets/img/palni-culture.webp",
-  //       "alt": "Palni teams at the annual festive day, Sankranti and team events",
-  //       "width": "1440",
-  //       "height": "600",
-  //       "loading": "lazy",
-  //       "decoding": "async"
-  //     },
-  //     "divProps3": {
-  //       "className": "ph-scrim"
-  //     },
-  //     "divSpace5": "\n",
-  //     "divProps4": {
-  //       "className": "ph-body"
-  //     },
-  //     "h2Props": {
-  //       "id": "h-team"
-  //     },
-  //     "heading": "Aim High. Together.",
-  //     "divProps5": {
-  //       "className": "btns"
-  //     },
-  //     "aProps": {
-  //       "className": "btn btn-primary",
-  //       "href": "/about#leadership"
-  //     },
-  //     "linkLabel": "Meet the Team"
-  //   }
-  // },
+  {
+    type: 'CareersCommunityGallery',
+    key: 'community',
+    content: {
+      heading: 'Join our community',
+      description: 'Our teams are empowered to solve problems end-to-end, make meaningful decisions, and see their ideas through from concept to impact.',
+      imageProps: {
+        src: '/assets/img/palni-culture.webp',
+        alt: 'Palni teammates celebrating Sankranti and the annual festive day',
+        width: 1440,
+        height: 600,
+      },
+      galleryHeading: 'Aim High. Together.',
+      teamUrl: '/about#people',
+      teamLabel: 'Meet the Team',
+    },
+  },
+  {
+    type: 'CareersCommunityVoices',
+    key: 'testimonials',
+    content: {
+      heading: 'Testimonials',
+      quote: 'We value continuous learning, open knowledge sharing, and constructive feedback. Questions are encouraged, and growth is a shared responsibility.',
+      attribution: 'Palni',
+      communityCards: [
+        {
+          heading: 'Clients Presence',
+          description: 'See what our teams build with clients across industries.',
+          link: { href: '/use-cases', label: 'Explore client work' },
+        },
+        {
+          heading: 'Alumni',
+          description: 'Former teammates are part of the Palni community, wherever their careers take them.',
+        },
+      ],
+      valuesHeading,
+      values,
+    },
+  },
   {
     "type": "text",
     "key": "space-10",
@@ -589,17 +499,83 @@ export default {
       "h2Props": {
         "id": "h-openroles"
       },
-      "heading": "Find Your Seat. ",
-      "pProps": {
-        "className": "lead"
-      },
-      "description": "Search our openings or filter by job category. Select a role to see the details."
+      "heading": "Explore Opportunities"
     }
   },
   {
     "type": "text",
     "key": "space-13",
     "content": "\n"
+  },
+  {
+    type: 'CareersRecognitionSection',
+    key: 'recognition',
+    content: {
+      eyebrow: 'OUR ACHIEVEMENTS',
+      heading: 'Awards & Recognitions',
+      description: 'Recognition that reflects our commitment to innovation, excellence, and delivering meaningful outcomes for our clients and communities.',
+      items: [
+        {
+          heading: 'Agentic AI industry recognition',
+          organization: 'CIO Insider',
+          year: 2025,
+          description: 'Featured among the 10 Most Recommended Agentic AI Solution Providers.',
+          icon: iconPaths.mountain,
+          source: {
+            href: 'https://www.cioinsiderindia.com/magazine/agentic-ai-solution-providers-june-2025/docs/Agentic%20AI%20Solution%20Providers%20ONLINE%20UPDATE%20%281%29_26.pdf',
+            label: 'View CIO Insider feature',
+          },
+        },
+        {
+          heading: 'ISO 27001 certification',
+          description: 'Palni holds certification for its information security management system.',
+          logo: {
+            src: '/assets/img/logos/palni-iso-27001.png',
+            alt: 'ISO 27001:2022 Certified Company badge',
+            width: 48,
+            height: 48,
+          },
+          source: { href: 'https://palni.com/#:~:text=Palni%20Is%20Now%20ISO', label: 'View ISO 27001 announcement' },
+        },
+        {
+          heading: 'SOC 2 compliance',
+          organization: 'AICPA framework',
+          description: 'Palni has announced SOC 2 compliance.',
+          logo: {
+            src: '/assets/img/logos/palni-soc-2.png',
+            alt: 'AICPA SOC 2 badge',
+            width: 49,
+            height: 48,
+          },
+          source: { href: 'https://palni.com/#:~:text=Palni%20Is%20Now%20ISO', label: 'View SOC 2 announcement' },
+        },
+      ],
+    },
+  },
+  {
+    type: 'CareersSocialSection',
+    key: 'stay-connected',
+    content: {
+      eyebrow: 'STAY CONNECTED',
+      heading: 'Join Our Community',
+      description: "Stay connected with Palni and be part of a growing community of technology professionals, innovators, and problem-solvers. Follow our journey, explore new opportunities, and discover what we're building together.",
+      channels: [
+        {
+          name: 'LinkedIn',
+          description: 'Connect with Palni for company updates, professional insights, career opportunities, and workplace news.',
+          icon: linkedinIcon.d,
+          href: linkedinLink.href,
+          label: 'Follow Us on LinkedIn',
+        },
+        {
+          name: 'YouTube',
+          description: 'Watch technology tutorials, company updates, and videos from Palni events.',
+          icon: 'M6 5h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z M10 9l5 3-5 3z',
+          href: 'https://www.youtube.com/channel/UCldHNmYeCFmQ51z6ZSeQ3oA',
+          label: 'Explore Our Videos',
+        },
+      ],
+    },
   },
   {
     "type": "LifeSection",
@@ -833,13 +809,9 @@ export default {
       "h2Props": {
         "id": "h-hire"
       },
-      "heading": "Five Steps. No Surprises.",
-      "pProps": {
-        "className": "lead"
-      },
-      "description": "Here is exactly what happens after you apply.",
+      "heading": "Interview Flow",
       "olProps": {
-        "className": "steps five"
+        "className": "steps"
       },
       "liProps": {
         "className": "step"
@@ -936,36 +908,11 @@ export default {
       "pathProps4": {
         "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
       },
-      "label8": "~45 min",
+      "label8": "[Timeline]",
       "h3Props4": {},
-      "cardTitle4": "Meet your manager",
+      "cardTitle4": "Offer and welcome",
       "pProps5": {},
-      "description5": "Talk goals, team and ways of working with the person you would report to.",
-      "liProps5": {
-        "className": "step"
-      },
-      "spanProps9": {
-        "className": "n",
-        "aria-hidden": "true"
-      },
-      "label9": "5",
-      "spanProps10": {
-        "className": "time"
-      },
-      "svgProps5": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps5": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-      },
-      "label10": "[Timeline]",
-      "h3Props5": {},
-      "cardTitle5": "Offer and welcome",
-      "pProps6": {},
-      "description6": "A clear decision, an offer, and an onboarding plan for your first weeks."
+      "description5": "A clear decision, an offer, and an onboarding plan for your first weeks."
     }
   },
   {

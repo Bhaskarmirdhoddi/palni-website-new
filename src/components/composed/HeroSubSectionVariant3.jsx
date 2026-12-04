@@ -13,17 +13,6 @@ export default function HeroSubSectionVariant3({ content }) {
         {content.divSpace}
         <BreadcrumbsVariant2 content={content.breadcrumbsVariant2} />
         {content.divSpace2}
-        <a {...content.aProps}>
-          {content.aSpace}
-          <b {...content.bProps}>
-            {content.bSpace}
-            {content.label}
-            {content.bSpace2}
-          </b>
-          {content.aSpace2}
-          {content.linkLabel}
-          {content.aSpace3}
-        </a>
         {content.divSpace3}
         <h1 {...content.h1Props}>
           {content.h1Space}
@@ -71,11 +60,6 @@ export default function HeroSubSectionVariant3({ content }) {
           {content.h1Space7}
         </h1>
         {content.divSpace4}
-        <p {...content.pProps}>
-          {content.pSpace}
-          {content.description}
-          {content.pSpace2}
-        </p>
         {content.divSpace5}
         <div {...content.divProps2}>
           {content.divSpace6}
@@ -85,11 +69,6 @@ export default function HeroSubSectionVariant3({ content }) {
             {content.aSpace5}
           </a>
           {content.divSpace7}
-          <a {...content.aProps3}>
-            {content.aSpace6}
-            {content.linkLabel3}
-            {content.aSpace7}
-          </a>
           {content.divSpace8}
         </div>
         {content.divSpace9}

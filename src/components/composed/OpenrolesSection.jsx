@@ -29,7 +29,6 @@ export default function OpenrolesSection({ content }) {
           <div {...content.divProps3}>
             <h2 {...content.h2Props}>{content.heading}</h2>
           </div>
-          <p {...content.pProps}>{content.description}</p>
         </div>
         <div className="roles-bar">
           <div className="filters" role="group" aria-label="Filter roles by category">
@@ -76,7 +75,7 @@ export default function OpenrolesSection({ content }) {
                   <p>{job.summary}</p>
                   <div className="btns">
                     <Link className="btn btn-primary btn-sm" to={jobPath(job) + '#application'}>Apply for This Role</Link>
-                    <Link className="btn btn-ghost btn-sm" to={jobPath(job)}>Read Full Description</Link>
+                    <Link className="btn btn-ghost btn-sm" to={jobPath(job)}>Read full job description</Link>
                   </div>
                 </div>
               </div>

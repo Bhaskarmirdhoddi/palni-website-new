@@ -19,11 +19,6 @@ export default function HireSection({ content }) {
             {content.divSpace4}
           </div>
           {content.divSpace5}
-          <p {...content.pProps}>
-            {content.pSpace}
-            {content.description}
-            {content.pSpace2}
-          </p>
           {content.divSpace6}
         </div>
         {content.divSpace7}
@@ -173,42 +168,6 @@ export default function HireSection({ content }) {
             {content.liSpace20}
           </li>
           {content.olSpace5}
-          <li {...content.liProps5}>
-            {content.liSpace21}
-            <span {...content.spanProps9}>
-              {content.spanSpace21}
-              {content.label9}
-              {content.spanSpace22}
-            </span>
-            {content.liSpace22}
-            <span {...content.spanProps10}>
-              {content.spanSpace23}
-              <svg {...content.svgProps5}>
-                {content.svgSpace9}
-                <path {...content.pathProps5}>
-                  {content.pathSpace5}
-                </path>
-                {content.svgSpace10}
-              </svg>
-              {content.spanSpace24}
-              {content.label10}
-              {content.spanSpace25}
-            </span>
-            {content.liSpace23}
-            <h3 {...content.h3Props5}>
-              {content.h3Space9}
-              {content.cardTitle5}
-              {content.h3Space10}
-            </h3>
-            {content.liSpace24}
-            <p {...content.pProps6}>
-              {content.pSpace11}
-              {content.description6}
-              {content.pSpace12}
-            </p>
-            {content.liSpace25}
-          </li>
-          {content.olSpace6}
         </ol>
         {content.divSpace8}
       </div>
