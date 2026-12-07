@@ -1268,6 +1268,68 @@ main {
   }
 }
 
+/* ISO certification announcement */
+.hero.sub.iso-hero h1 {
+  max-width: 24ch;
+}
+
+.sec.iso-content {
+  padding-block: 0 var(--sec-y);
+}
+
+.iso-credentials .tile {
+  scroll-margin-top: calc(var(--hdr-h) + var(--s5));
+}
+
+.iso-credentials h2 {
+  font-size: var(--fs-h3);
+  text-wrap: wrap;
+}
+
+.iso-credential-mark {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+}
+
+.iso-credential-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--r-ctl);
+}
+
+.iso-credential-mark .icb {
+  width: 100%;
+  height: 100%;
+}
+
+.iso-credentials .iso-credential-status {
+  margin-top: var(--s1);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.iso-details {
+  display: grid;
+  gap: var(--s4);
+  max-width: 68ch;
+  margin: var(--s8) auto 0;
+}
+
+.iso-details > p {
+  color: var(--mist);
+}
+
+.iso-quote {
+  margin: var(--s2) 0;
+  padding: var(--s5);
+  border-inline-start: 3px solid var(--accent);
+  background: var(--glass);
+  font-size: var(--fs-lead);
+}
+
 /* ---------- quad grid ---------- */
 .quad {
   display: grid;
@@ -4891,9 +4953,9 @@ fieldset {
 
 /* ================= Image sections (3 Nov 2026) ================= */
 /* client logos */
-.sec.tight.trust-sec {
+/* .sec.tight.trust-sec {
   padding-top: var(--s6);
-}
+} */
 #why {
   padding-bottom: var(--sec-y);
 }
@@ -4952,16 +5014,6 @@ fieldset {
   animation-play-state: paused;
 }
 
-.trust-sec.is-paused .lm-track {
-  animation-play-state: paused;
-}
-
-.trust-controls {
-  display: flex;
-  justify-content: center;
-  margin-top: var(--s3);
-}
-
 [data-rotation-toggle] .ic path:last-child,
 [data-rotation-toggle][aria-pressed="true"] .ic path:first-child {
   display: none;
@@ -4978,7 +5030,6 @@ fieldset {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .trust-controls,
   .sl-ctrl [data-rotation-toggle] {
     display: none;
   }
@@ -5539,6 +5590,162 @@ fieldset {
 
 .careers-values-stack .icb {
   grid-row: span 2;
+}
+
+.sec.careers-recognition {
+  padding-block: clamp(3.5rem, 6.25vw, 6.75rem) var(--sec-y);
+  background: var(--ink-0);
+  scroll-margin-top: var(--hdr-h);
+}
+
+.careers-recognition-layout {
+  --wrap: 108rem;
+  display: grid;
+  grid-template-columns: minmax(0, 2.9fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 3vw, 3.25rem);
+  padding-inline: max(4vw, env(safe-area-inset-left, 0px)) max(4vw, env(safe-area-inset-right, 0px));
+}
+
+.careers-recognition-intro h2 {
+  font-size: clamp(2.375rem, 4.25vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  text-wrap: wrap;
+}
+
+.careers-recognition-intro .lead {
+  margin-top: clamp(1rem, 2vw, 2rem);
+  font-size: clamp(1.125rem, 1.55vw, 1.625rem);
+  line-height: 1.5;
+  text-wrap: wrap;
+}
+
+.careers-recognition-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.careers-recognition-row {
+  display: grid;
+  grid-template-columns: clamp(4rem, 7.5vw, 8rem) minmax(0, 1fr) clamp(11.5rem, 16.5vw, 17.5rem);
+  align-items: center;
+  gap: clamp(1rem, 3.5vw, 3.75rem);
+  padding-block: clamp(1.5rem, 2vw, 2.25rem);
+  padding-inline-start: clamp(.5rem, 1vw, 1.125rem);
+}
+
+.careers-recognition-row:first-child {
+  padding-top: 0;
+}
+
+.careers-recognition-row:last-child {
+  padding-bottom: 0;
+}
+
+.careers-recognition-row + .careers-recognition-row {
+  border-top: 1px solid var(--line-strong);
+}
+
+.careers-recognition-badge {
+  display: grid;
+  place-items: center;
+}
+
+.careers-recognition-badge img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-ctl);
+}
+
+.careers-recognition-badge .careers-recognition-badge-round {
+  border-radius: 50%;
+}
+
+.careers-recognition-badge .icb {
+  width: 87.5%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 28%;
+}
+
+.careers-recognition-badge .icb .ic {
+  width: 55%;
+  height: 55%;
+}
+
+.careers-recognition-details {
+  font-size: clamp(var(--fs-body), 1.4vw, 1.5rem);
+  line-height: 1.35;
+}
+
+.careers-recognition-details h3 {
+  margin-bottom: .25em;
+  font-size: clamp(var(--fs-h3), 2vw, 2.125rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: wrap;
+}
+
+.careers-recognition-details p {
+  color: var(--mist);
+}
+
+.careers-recognition-details p + p {
+  margin-top: .25em;
+}
+
+.careers-recognition-link {
+  display: inline-flex;
+  align-items: center;
+  justify-self: center;
+  gap: var(--s2);
+  padding-block: var(--s2);
+  color: var(--pearl);
+  font-size: clamp(var(--fs-small), 1.4vw, 1.5rem);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.careers-recognition-link .ic {
+  width: 1.15em;
+  height: 1.15em;
+  color: var(--accent);
+  flex: none;
+}
+
+.careers-recognition-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .careers-recognition-row {
+    grid-template-columns: clamp(4rem, 9vw, 6rem) minmax(0, 1fr);
+    column-gap: var(--s5);
+    row-gap: var(--s1);
+  }
+
+  .careers-recognition-badge {
+    align-self: start;
+    grid-row: span 2;
+  }
+
+  .careers-recognition-link {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 900px) {
+  .careers-recognition-layout {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--s6);
+  }
+
+  .careers-recognition-row {
+    padding-inline-start: 0;
+  }
 }
 
 @media (max-width: 760px) {

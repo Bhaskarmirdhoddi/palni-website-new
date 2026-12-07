@@ -106,6 +106,14 @@ export const pages = [
     svc: "brand",
   },
   {
+    key: "iso-certified",
+    path: "/iso-certified",
+    htmlPath: "/iso-certified.html",
+    title: "ISO 27001, ISO 42001 and SOC 2 Type II | Palni",
+    description: "Read about Palni’s ISO/IEC 27001 and ISO/IEC 42001 certifications and its independent SOC 2 Type II audit.",
+    svc: "brand",
+  },
+  {
     key: "privacy-policy",
     path: "/privacy-policy",
     htmlPath: "/privacy-policy.html",

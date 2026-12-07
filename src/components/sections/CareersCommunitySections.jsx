@@ -1,4 +1,5 @@
 import FeatureCard from '../composed/FeatureCard'
+import { iconPaths } from '../../data/iconPaths'
 
 function CareersSectionHeading({ id, content }) {
   return (
@@ -76,20 +77,38 @@ export function CareersCommunityVoices({ content }) {
 
 export function CareersRecognitionSection({ content }) {
   return (
-    <section className="sec" id="recognition" data-tone="night" aria-labelledby="h-recognition">
-      <div className="wrap">
-        <CareersSectionHeading id="h-recognition" content={content} />
-        <div className="quad three">
-          {content.items.map(({ heading, description, logo, icon, organization, year, source }) => (
-            <div key={heading}>
-              {logo ? <img {...logo} loading="lazy" decoding="async" /> : <CareersCardIcon path={icon} />}
-              <h3>{heading}</h3>
-              {organization && <p><strong>{organization}{year && ` · ${year}`}</strong></p>}
-              <p>{description}</p>
-              <a className="link" href={source.href} target="_blank" rel="noopener noreferrer">{source.label}</a>
-            </div>
-          ))}
+    <section className="sec careers-recognition" id="recognition" data-tone="night" aria-labelledby="h-recognition">
+      <div className="wrap careers-recognition-layout">
+        <div className="careers-recognition-intro">
+          <h2 id="h-recognition">{content.heading}</h2>
+          <p className="lead">{content.description}</p>
         </div>
+        <ul className="careers-recognition-list" role="list">
+          {content.items.map(({ heading, description, logo, icon, organization, year, source }) => (
+            <li className="careers-recognition-row" key={heading}>
+              <div className="careers-recognition-badge">
+                {logo ? <img {...logo} loading="lazy" decoding="async" /> : <CareersCardIcon path={icon} />}
+              </div>
+              <div className="careers-recognition-details">
+                <h3>{heading}</h3>
+                {organization && <p><strong>{organization}{year && ` · ${year}`}</strong></p>}
+                <p>{description}</p>
+              </div>
+              <a
+                className="careers-recognition-link"
+                href={source.href}
+                aria-label={`${source.label} for ${heading}`}
+                target={source.newTab ? '_blank' : undefined}
+                rel={source.newTab ? 'noopener noreferrer' : undefined}
+              >
+                {source.label}
+                <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d={iconPaths.arrowRight} />
+                </svg>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

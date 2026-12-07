@@ -1,8 +1,7 @@
 import { iconPaths } from '../iconPaths'
 
+import { clientLogos } from './clientLogos'
 import { chromeByPage } from './navigation'
-
-const { aProps2: linkedinLink, pathProps: linkedinIcon } = chromeByPage.careers.siteFooter
 
 const valuesHeading = 'What Drives Us'
 const values = [
@@ -151,7 +150,7 @@ export default {
       },
       "aProps2": {
         "className": "btn btn-primary",
-        "href": "#how"
+        "href": "/"
       },
       "linkLabel2": "Why Palni"
     }
@@ -256,6 +255,16 @@ export default {
     "content": "\n"
   },
   {
+    type: 'TrustSection',
+    key: 'clients-presence',
+    content: {
+      id: 'clients-presence',
+      heading: 'Clients Presence',
+      description: 'See what our teams build with clients across industries.',
+      logos: clientLogos,
+    },
+  },
+  {
     type: 'CareersCommunityGallery',
     key: 'community',
     content: {
@@ -280,11 +289,6 @@ export default {
       quote: 'We value continuous learning, open knowledge sharing, and constructive feedback. Questions are encouraged, and growth is a shared responsibility.',
       attribution: 'Palni',
       communityCards: [
-        {
-          heading: 'Clients Presence',
-          description: 'See what our teams build with clients across industries.',
-          link: { href: '/use-cases', label: 'Explore client work' },
-        },
         {
           heading: 'Alumni',
           description: 'Former teammates are part of the Palni community, wherever their careers take them.',
@@ -511,34 +515,36 @@ export default {
     type: 'CareersRecognitionSection',
     key: 'recognition',
     content: {
-      eyebrow: 'OUR ACHIEVEMENTS',
       heading: 'Awards & Recognitions',
-      description: 'Recognition that reflects our commitment to innovation, excellence, and delivering meaningful outcomes for our clients and communities.',
+      description: 'Industry recognition and milestones in information security.',
       items: [
         {
-          heading: 'Agentic AI industry recognition',
+          heading: 'CIO Insider Recognition',
           organization: 'CIO Insider',
           year: 2025,
           description: 'Featured among the 10 Most Recommended Agentic AI Solution Providers.',
           icon: iconPaths.mountain,
           source: {
             href: 'https://www.cioinsiderindia.com/magazine/agentic-ai-solution-providers-june-2025/docs/Agentic%20AI%20Solution%20Providers%20ONLINE%20UPDATE%20%281%29_26.pdf',
-            label: 'View CIO Insider feature',
+            label: 'View feature',
+            newTab: true,
           },
         },
         {
-          heading: 'ISO 27001 certification',
-          description: 'Palni holds certification for its information security management system.',
+          heading: 'ISO 27001 Certification',
+          organization: 'Palni India Pvt. Ltd.',
+          description: 'Certified for its information security management system.',
           logo: {
             src: '/assets/img/logos/palni-iso-27001.png',
             alt: 'ISO 27001:2022 Certified Company badge',
+            className: 'careers-recognition-badge-round',
             width: 48,
             height: 48,
           },
-          source: { href: 'https://palni.com/#:~:text=Palni%20Is%20Now%20ISO', label: 'View ISO 27001 announcement' },
+          source: { href: '/iso-certified#iso-27001', label: 'Read announcement' },
         },
         {
-          heading: 'SOC 2 compliance',
+          heading: 'SOC 2 Compliance',
           organization: 'AICPA framework',
           description: 'Palni has announced SOC 2 compliance.',
           logo: {
@@ -547,7 +553,7 @@ export default {
             width: 49,
             height: 48,
           },
-          source: { href: 'https://palni.com/#:~:text=Palni%20Is%20Now%20ISO', label: 'View SOC 2 announcement' },
+          source: { href: '/iso-certified#soc-2', label: 'Read announcement' },
         },
       ],
     },
@@ -563,8 +569,8 @@ export default {
   //       {
   //         name: 'LinkedIn',
   //         description: 'Connect with Palni for company updates, professional insights, career opportunities, and workplace news.',
-  //         icon: linkedinIcon.d,
-  //         href: linkedinLink.href,
+  //         icon: chromeByPage.careers.siteFooter.pathProps.d,
+  //         href: chromeByPage.careers.siteFooter.aProps2.href,
   //         label: 'Follow Us on LinkedIn',
   //       },
   //       {

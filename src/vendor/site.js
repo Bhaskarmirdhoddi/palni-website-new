@@ -365,12 +365,6 @@ export function initSite() {
 /* ---------------- outcome slider ---------------- */
 (function () {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const logos = document.querySelector('.trust-sec');
-  const logoToggle = logos?.querySelector('[data-rotation-toggle]');
-  logoToggle?.addEventListener('click', () => {
-    const paused = logos.classList.toggle('is-paused');
-    logoToggle.setAttribute('aria-pressed', String(paused));
-  });
   document.querySelectorAll('.slider').forEach(sl => {
     const slides = [...sl.querySelectorAll('.slide')], dots = [...sl.querySelectorAll('.sl-dot')];
     if (slides.length < 2) return;

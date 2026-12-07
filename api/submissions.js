@@ -59,14 +59,11 @@ async function buildEmail(form) {
 
   if (kind === 'contact') {
     const company = readText(form, 'company', 'Company', limits.company, true)
-    const service = readText(form, 'service', 'Service area', 60)
-    const priority = readText(form, 'priority', 'Business priority', 60)
     return {
       to: ['info@palni.com'],
       replyTo: { address: email },
       subject: 'New enquiry from the Palni website',
-      text: [...lines, `Company: ${company}`, `Service area: ${service || 'Not selected'}`,
-        `Business priority: ${priority || 'Not selected'}`, `SMS opt-in: ${form.get('sms') === 'on' ? 'Yes' : 'No'}`,
+      text: [...lines, `Company: ${company}`, `SMS opt-in: ${form.get('sms') === 'on' ? 'Yes' : 'No'}`,
         '', 'Message', message || 'Not provided'].join('\n'),
     }
   }
