@@ -264,23 +264,23 @@ export default {
       logos: clientLogos,
     },
   },
-  {
-    type: 'CareersCommunityGallery',
-    key: 'community',
-    content: {
-      heading: 'Join our community',
-      description: 'Our teams are empowered to solve problems end-to-end, make meaningful decisions, and see their ideas through from concept to impact.',
-      imageProps: {
-        src: '/assets/img/palni-culture.webp',
-        alt: 'Palni teammates celebrating Sankranti and the annual festive day',
-        width: 1440,
-        height: 600,
-      },
-      galleryHeading: 'Aim High. Together.',
-      teamUrl: '/about#people',
-      teamLabel: 'Meet the Team',
-    },
-  },
+  // {
+  //   type: 'CareersCommunityGallery',
+  //   key: 'community',
+  //   content: {
+  //     heading: 'Join our community',
+  //     description: 'Our teams are empowered to solve problems end-to-end, make meaningful decisions, and see their ideas through from concept to impact.',
+  //     imageProps: {
+  //       src: '/assets/img/palni-culture.webp',
+  //       alt: 'Palni teammates celebrating Sankranti and the annual festive day',
+  //       width: 1440,
+  //       height: 600,
+  //     },
+  //     galleryHeading: 'Aim High. Together.',
+  //     teamUrl: '/about#people',
+  //     teamLabel: 'Meet the Team',
+  //   },
+  // },
   {
     type: 'CareersCommunityVoices',
     key: 'testimonials',
@@ -558,31 +558,34 @@ export default {
       ],
     },
   },
-  // {
-  //   type: 'CareersSocialSection',
-  //   key: 'stay-connected',
-  //   content: {
-  //     eyebrow: 'STAY CONNECTED',
-  //     heading: 'Join Our Community',
-  //     description: "Stay connected with Palni and be part of a growing community of technology professionals, innovators, and problem-solvers. Follow our journey, explore new opportunities, and discover what we're building together.",
-  //     channels: [
-  //       {
-  //         name: 'LinkedIn',
-  //         description: 'Connect with Palni for company updates, professional insights, career opportunities, and workplace news.',
-  //         icon: chromeByPage.careers.siteFooter.pathProps.d,
-  //         href: chromeByPage.careers.siteFooter.aProps2.href,
-  //         label: 'Follow Us on LinkedIn',
-  //       },
-  //       {
-  //         name: 'YouTube',
-  //         description: 'Watch technology tutorials, company updates, and videos from Palni events.',
-  //         icon: 'M6 5h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z M10 9l5 3-5 3z',
-  //         href: 'https://www.youtube.com/channel/UCldHNmYeCFmQ51z6ZSeQ3oA',
-  //         label: 'Explore Our Videos',
-  //       },
-  //     ],
-  //   },
-  // },
+  {
+    type: 'CareersSocialSection',
+    key: 'stay-connected',
+    content: {
+      cards: [
+        {
+          id: 'h-stay-connected',
+          heading: 'Stay Connected with Palni',
+          description: 'Worked at Palni? Reconnect with former colleagues and share where your career has taken you.',
+          link: {
+            href: chromeByPage.careers.siteFooter.aProps2.href,
+            label: 'Meet our Palni Alumni',
+            newTab: true,
+          },
+        },
+        {
+          id: 'h-life-at-palni',
+          heading: 'Life at Palni',
+          description: 'Meet our people and see what working at Palni looks like.',
+          image: '/assets/img/palni-culture.webp',
+          link: {
+            href: 'mailto:hrteam@palni.com',
+            label: 'Share your team stories',
+          },
+        },
+      ],
+    },
+  },
   {
     "type": "LifeSection",
     "key": "life",

@@ -4,6 +4,12 @@ import FResNavigation from './FResNavigation'
 import FCoNavigation from './FCoNavigation'
 import LegalNavigation from './LegalNavigation'
 
+const credentialLogos = [
+  { src: '/assets/img/logos/palni-iso-27001.png', alt: 'ISO/IEC 27001:2022 certified', width: 283, height: 282 },
+  { src: '/assets/img/logos/palni-iso-42001.png', alt: 'ISO/IEC 42001', width: 283, height: 282 },
+  { src: '/assets/img/logos/palni-soc-2.png', alt: 'AICPA SOC 2', width: 452, height: 444 },
+]
+
 export default function SiteFooter({ content }) {
   return (
     <footer {...content.footerProps}>
@@ -28,6 +34,11 @@ export default function SiteFooter({ content }) {
               {content.pSpace2}
             </p>
             {content.divSpace5}
+            <div className="footer-credentials">
+              {credentialLogos.map(logo => (
+                <img key={logo.src} {...logo} loading="lazy" decoding="async" />
+              ))}
+            </div>
             <div {...content.divProps4}>
               {content.divSpace6}
               <a {...content.aProps2}>

@@ -1,4 +1,4 @@
-import { salesEnquiry } from './contactTeams'
+import { contactTeam, salesEnquiry } from './contactTeams'
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -146,8 +146,17 @@ export default {
     key: 'form',
     content: {
       heading: 'Get in Touch',
-      description: 'Tell us about your project using the form, or email our sales team directly.',
-      salesEnquiry,
+      description: 'Tell us about your project using the form.',
+      image: {
+        src: '/assets/img/tech-park-overview.png',
+        alt: 'Palni office building at the tech park',
+        width: 589,
+        height: 555,
+      },
+      contactTeam: {
+        ...contactTeam,
+        teams: contactTeam.teams.filter(team => team !== salesEnquiry),
+      },
       smsConsent: "By providing your phone number, you agree to receive text messages from Palni. Message and data rates may apply. Message frequency varies. To stop receiving messages, reply 'STOP' at any time. For more information, reply 'HELP'.",
       legalLinks: [
         { href: '/privacy-policy', label: 'Privacy Policy' },

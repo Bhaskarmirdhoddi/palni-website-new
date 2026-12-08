@@ -1,5 +1,5 @@
 import CompactContactForm from './CompactContactForm'
-import ContactTeam from './ContactTeam'
+import { ContactTeamSection } from './ContactTeam'
 
 export default function FormSection({ content }) {
   return (
@@ -11,10 +11,9 @@ export default function FormSection({ content }) {
         </div>
         <div className="contact-grid">
           <CompactContactForm content={content} />
-          <aside aria-label="Sales contact">
-            <ContactTeam teams={[content.salesEnquiry]} />
-          </aside>
+          <img className="contact-office-photo" {...content.image} loading="lazy" decoding="async" />
         </div>
+        <ContactTeamSection content={content.contactTeam} />
       </div>
     </section>
   )

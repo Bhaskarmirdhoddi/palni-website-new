@@ -1,4 +1,4 @@
-import { contactTeams } from './contactTeams'
+import { contactTeam } from './contactTeams'
 import { chromeByPage } from './navigation'
 
 export default {
@@ -58,14 +58,7 @@ export default {
         "pathProps": {
           "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18"
         },
-        "cardTitle": "United States ",
-        "spanProps": {
-          "className": "muted",
-          "style": {
-            "font": "500 var(--fs-small) var(--text)"
-          }
-        },
-        "label": "2 offices",
+        "cardTitle": "United States",
         "spanProps2": {
           "className": "time"
         },
@@ -195,14 +188,7 @@ export default {
         "pathProps3": {
           "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18"
         },
-        "cardTitle2": "India ",
-        "spanProps3": {
-          "className": "muted",
-          "style": {
-            "font": "500 var(--fs-small) var(--text)"
-          }
-        },
-        "label3": "6 offices",
+        "cardTitle2": "India",
         "spanProps4": {
           "className": "time"
         },
@@ -507,12 +493,7 @@ export default {
             }
           }
         ],
-        contactTeam: {
-          heading: 'Talk to the Right Team',
-          description: 'For direct assistance, call Palni or email the team that can help.',
-          phone: { href: 'tel:+12145010690', label: '214 501 0690' },
-          teams: contactTeams,
-        },
+        contactTeam,
       }
     },
   ],

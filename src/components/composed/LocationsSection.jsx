@@ -45,12 +45,6 @@ export default function LocationsSection({ content }) {
               </svg>
               {content.h3Space2}
               {content.cardTitle}
-              {content.h3Space3}
-              <span {...content.spanProps}>
-                {content.spanSpace}
-                {content.label}
-                {content.spanSpace2}
-              </span>
               {content.h3Space4}
               <span {...content.spanProps2}>
                 {content.spanSpace3}
@@ -96,12 +90,6 @@ export default function LocationsSection({ content }) {
               </svg>
               {content.h3Space7}
               {content.cardTitle2}
-              {content.h3Space8}
-              <span {...content.spanProps3}>
-                {content.spanSpace7}
-                {content.label3}
-                {content.spanSpace8}
-              </span>
               {content.h3Space9}
               <span {...content.spanProps4}>
                 {content.spanSpace9}

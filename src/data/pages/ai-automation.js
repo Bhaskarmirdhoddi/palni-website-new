@@ -97,7 +97,7 @@ export default {
           "--i": "0"
         }
       },
-      "label": "Transform",
+      "label": "AI & Automation",
       "h1Space2": " ",
       "spanProps3": {
         "className": "w"
@@ -107,7 +107,7 @@ export default {
           "--i": "1"
         }
       },
-      "label2": "Enterprise",
+      "label2": "Built",
       "h1Space3": " ",
       "spanProps5": {
         "className": "w"
@@ -117,7 +117,7 @@ export default {
           "--i": "2"
         }
       },
-      "label3": "Operations",
+      "label3": "to",
       "h1Space4": " ",
       "spanProps7": {
         "className": "w"
@@ -127,7 +127,7 @@ export default {
           "--i": "3"
         }
       },
-      "label4": "with",
+      "label4": "Run ",
       "h1Space5": " ",
       "spanProps9": {
         "className": "w"
@@ -137,7 +137,7 @@ export default {
           "--i": "4"
         }
       },
-      "label5": "AI",
+      "label5": "in",
       "h1Space6": " ",
       "spanProps11": {
         "className": "w"
@@ -147,7 +147,7 @@ export default {
           "--i": "5"
         }
       },
-      "label6": "&",
+      "label6": "Production",
       "h1Space7": " ",
       "spanProps13": {
         "className": "w"
@@ -157,11 +157,7 @@ export default {
           "--i": "6"
         }
       },
-      "label7": "Automation",
-      "pProps": {
-        "className": "lead"
-      },
-      "description": "Automate workflows, connect systems and embed AI into business processes to move faster and reduce manual effort across the enterprise.",
+      "description": "We connect your systems, automate multi-step processes and add AI agents, voice and knowledge answers that keep running in daily operations.",
       "divProps2": {
         "className": "btns"
       },
@@ -201,12 +197,12 @@ export default {
       "h2Props": {
         "id": "h-intro"
       },
-      "heading": "Agentic AI",
+      "heading": "Beyond the Pilot",
       "divProps3": {
         "className": "body"
       },
       "pProps": {},
-      "description": "AI agents that interpret inputs, make decisions and trigger real business actions, grounded in your data and processes. We help organisations embed intelligent automation into everyday workflows, so work moves with more speed and accuracy."
+      "description": "Most Enterprise AI stalls at the demo. We pick one process, connect it to your systems and data, and build in approvals, exception handling, and named owners, so it keeps running after launch."
     }
   },
   {
@@ -240,7 +236,7 @@ export default {
       "pProps": {
         "className": "lead"
       },
-      "description": "The priority areas where AI and automation drive measurable operational impact.",
+      "description": "Four ways AI and automation take routine work off your teams.",
       "divProps4": {
         "className": "ledger"
       },
@@ -264,7 +260,7 @@ export default {
       },
       "cardTitle": "Intelligent Workflow Automation",
       "pProps2": {},
-      "description2": "Automate multi-step business processes across systems with AI-driven execution so work moves without unnecessary handoffs.",
+      "description2": "Work that moves between teams and systems on its own, such as approvals and data entry.",
       "divProps6": {
         "className": "aside"
       },
@@ -286,9 +282,9 @@ export default {
       "h3Props2": {
         "className": "h3d"
       },
-      "cardTitle2": "Agentic AI and Decision Automation",
+      "cardTitle2": "AI Agents That Take Action",
       "pProps3": {},
-      "description3": "AI agents that interpret inputs, make decisions, and trigger real business actions on trusted enterprise context.",
+      "description3": "An AI agent reads a request, decides and acts, such as creating a quote from an Excel or PDF.",
       "divProps8": {
         "className": "aside"
       },
@@ -312,7 +308,7 @@ export default {
       },
       "cardTitle3": "Voice AI",
       "pProps4": {},
-      "description4": "Voice agents that understand, route, and act — capturing requests and translating them into structured workflows.",
+      "description4": "Say a request out loud and it becomes a ticket in the right system, with no form. Words",
       "divProps10": {
         "className": "aside"
       },
@@ -336,7 +332,7 @@ export default {
       },
       "cardTitle4": "Knowledge AI",
       "pProps5": {},
-      "description5": "Turn enterprise knowledge into instant answers so teams and customers find accurate information without delay.",
+      "description5": "Ask a question and get an answer drawn from your own documents and knowledge bases.",
       "divProps12": {
         "className": "aside"
       }
@@ -373,7 +369,7 @@ export default {
       "pProps": {
         "className": "lead"
       },
-      "description": "From workflow automation to agents, voice, knowledge, and data intelligence — AI engineered into real enterprise processes, not a sidecar demo. Each capability is designed to act on trusted data, with ownership and guardrails so it can run in production.",
+      "description": "From workflow automation to agents, voice, knowledge, and data intelligence — AI engineered into real enterprise processes, not a sidecar demo. Each capability is designed to act on trusted data, with named owners and approval steps built in.",
       "divProps4": {
         "className": "tiles"
       },
@@ -441,7 +437,7 @@ export default {
               "items": [
                 "CRM and ERP",
                 "APIs",
-                "Orchestration"
+                "Unified Workflows"
               ]
             }
           }
@@ -469,7 +465,7 @@ export default {
             "h3Props": {
               "className": "h4d"
             },
-            "description": "AI agents that interpret inputs, make decisions, and trigger real business actions. We ground them in your data and processes, with guardrails so they can run as part of the operation.",
+            "description": "AI agents that interpret inputs, make decisions, and trigger real business actions. We ground them in your data and processes, and set what each agent may do before it goes live.",
             "details": {
               "headline": "Agents that decide and act",
               "items": [
@@ -503,7 +499,7 @@ export default {
             "h3Props": {
               "className": "h4d"
             },
-            "description": "Voice agents that understand, route, and act — translating speech into structured workflows. We capture the request accurately and land it in the system of record without extra forms.",
+            "description": "Voice agents that understand, route, and act, translating speech into structured workflows. VoiceCueAI does this inside ServiceNow, landing each request in the system of record without extra forms.",
             "details": {
               "headline": "Requests captured by conversation",
               "items": [
@@ -619,7 +615,7 @@ export default {
         },
         "heading": "Let's Talk AI and Automation",
         "pProps": {},
-        "description": "We will find one process where AI can take real work off the team, with the data and guardrails to run it.",
+        "description": "Tell us where work gets stuck. We will show you which processes are ready for AI and which are not yet.",
         "aProps": {
           "className": "btn btn-primary",
           "href": "/contact-us"
@@ -863,7 +859,7 @@ export default {
         "h3Props": {},
         "cardTitle": "Align",
         "pProps": {},
-        "description": "We find high impact automation opportunities, workflow bottlenecks and data readiness to set a clear AI path.",
+        "description": "We rank automation opportunities, map workflow bottlenecks and check data readiness, ending with a 90 day automation path.",
         "liProps2": {
           "className": "step"
         },
@@ -875,7 +871,7 @@ export default {
         "h3Props2": {},
         "cardTitle2": "Execute",
         "pProps2": {},
-        "description2": "One team builds production ready agents, integrations and governed automation, from architecture to rollout.",
+        "description2": "One team builds the agents, integrations and approval steps, from architecture to rollout, with governance notes.",
         "liProps3": {
           "className": "step"
         },
@@ -887,7 +883,7 @@ export default {
         "h3Props3": {},
         "cardTitle3": "Scale",
         "pProps3": {},
-        "description3": "We improve model performance, automation coverage and efficiency as usage grows across the enterprise."
+        "description3": "We expand through the pilot's expansion backlog, tracking accuracy and automation coverage as usage grows."
       }
     }
   },
@@ -964,7 +960,7 @@ export default {
             },
             "cardTitle": "Auto-Reconciliation Rate",
             "pProps": {},
-            "description": "Built AI powered invoice reconciliation using OCR and NLP across structured and unstructured formats.",
+            "description": "Built AI-powered invoice reconciliation using OCR and NLP across structured and unstructured formats.",
             "divSpace5": "\n",
             "spanProps3": {
               "className": "sl-tag"
@@ -1195,7 +1191,7 @@ export default {
             "h3Props": {},
             "cardTitle": "Enterprise Experience",
             "pProps": {},
-            "description": "Proven delivery across complex Salesforce, ServiceNow and data environments, with security and governance built in."
+            "description": "Delivery across Salesforce, ServiceNow and Databricks, with published use cases showing the challenge, the work and the outcome."
           }
         },
         {

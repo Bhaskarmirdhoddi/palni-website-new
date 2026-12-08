@@ -646,6 +646,11 @@ export default {
           "href": "/contact-us#databricks"
         },
         "linkLabel": "Talk to a Databricks Expert ",
+        "aProps2": {
+          "className": "btn btn-ghost",
+          "href": "/engagement-models"
+        },
+        "linkLabel2": "Explore Engagement Models",
         "svgProps": {
           "viewBox": "0 0 14 14",
           "aria-hidden": "true"

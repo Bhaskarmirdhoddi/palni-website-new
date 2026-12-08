@@ -1,18 +1,6 @@
 import FeatureCard from '../composed/FeatureCard'
 import { iconPaths } from '../../data/iconPaths'
 
-function CareersSectionHeading({ id, content }) {
-  return (
-    <div className="sec-head">
-      <div className="t">
-        <p><span className="chip">{content.eyebrow}</span></p>
-        <h2 id={id}>{content.heading}</h2>
-      </div>
-      <p className="lead">{content.description}</p>
-    </div>
-  )
-}
-
 function CareersCardIcon({ path }) {
   return (
     <span className="icb" aria-hidden="true">
@@ -116,21 +104,35 @@ export function CareersRecognitionSection({ content }) {
 
 export function CareersSocialSection({ content }) {
   return (
-    <section className="sec" id="stay-connected" data-tone="brand" aria-labelledby="h-stay-connected">
-      <div className="wrap">
-        <CareersSectionHeading id="h-stay-connected" content={content} />
-        <div className="tiles two">
-          {content.channels.map(({ name, description, icon, href, label }) => (
-            <div className="tile" key={name}>
-              <CareersCardIcon path={icon} />
-              <h3>{name}</h3>
-              <p>{description}</p>
-              <div className="btns">
-                <a className="btn btn-ghost btn-sm" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
-              </div>
+    <section className="sec" id="stay-connected" data-tone="night" aria-labelledby="h-stay-connected">
+      <div className="wrap careers-social-grid">
+        {content.cards.map(({ id, heading, description, image, link }) => (
+          <article className="imgband careers-social-card" key={id} aria-labelledby={id}>
+            {image ? (
+              <>
+                <img className="ib-bg" src={image} alt="" loading="lazy" decoding="async" />
+                <div className="ib-scrim" />
+              </>
+            ) : (
+              <canvas className="careers-social-field" data-field="confluence" data-colors="sf,brand,sf" data-density="0.6" aria-hidden="true" />
+            )}
+            <div className="careers-social-body">
+              <h2 id={id}>{heading}</h2>
+              <p className="lead">{description}</p>
+              <a
+                className="btn btn-primary"
+                href={link.href}
+                target={link.newTab ? '_blank' : undefined}
+                rel={link.newTab ? 'noopener noreferrer' : undefined}
+              >
+                {link.label}
+                <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d={iconPaths.arrowRight} />
+                </svg>
+              </a>
             </div>
-          ))}
-        </div>
+          </article>
+        ))}
       </div>
     </section>
   )
