@@ -589,9 +589,6 @@ export default {
         "cardTitle": "Discovery and Roadmaps",
         "pProps2": {},
         "description2": "Clarify business priorities, platform needs and the steps required to move forward.",
-        "divProps6": {
-          "className": "aside"
-        },
         "divProps7": {
           "className": "row"
         },
@@ -613,9 +610,6 @@ export default {
         "cardTitle2": "Proof of Value",
         "pProps3": {},
         "description3": "Test an agreed approach against a defined problem before committing to wider implementation.",
-        "divProps8": {
-          "className": "aside"
-        },
         "divProps9": {
           "className": "row"
         },
@@ -636,10 +630,7 @@ export default {
         },
         "cardTitle3": "Focused Accelerators",
         "pProps4": {},
-        "description4": "Use relevant reusable components and frameworks where they support the delivery need.",
-        "divProps10": {
-          "className": "aside"
-        }
+        "description4": "Use relevant reusable components and frameworks where they support the delivery need."
       }
     },
     {

@@ -225,9 +225,6 @@ export default {
       "cardTitle": "Revenue Cloud & CPQ",
       "pProps2": {},
       "description2": "Simplify complex quoting, pricing and approvals. Connect the steps that move a deal from quote to cash.",
-      "divProps6": {
-        "className": "aside"
-      },
       "divProps7": {
         "className": "row"
       },
@@ -249,9 +246,6 @@ export default {
       "cardTitle2": "Agentforce & AI",
       "pProps3": {},
       "description3": "Bring AI supported tasks and guided workflows into sales and service processes where they help teams act with better context.",
-      "divProps8": {
-        "className": "aside"
-      },
       "divProps9": {
         "className": "row"
       },
@@ -272,10 +266,7 @@ export default {
       },
       "cardTitle3": "Sales & Pipeline Visibility",
       "pProps4": {},
-      "description4": "Improve opportunity tracking, forecasting and deal health with clearer information across the sales process.",
-      "divProps10": {
-        "className": "aside"
-      }
+      "description4": "Improve opportunity tracking, forecasting and deal health with clearer information across the sales process."
     }
   },
   {
@@ -436,7 +427,7 @@ export default {
       "h2Props": {
         "id": "h-clouds"
       },
-      "heading": "Capabilities Across Sales, Service, Revenue and Industry Needs",
+      "heading": "Capabilities across Sales, Service, Revenue and Industry Clouds",
       "pProps": {
         "className": "lead"
       },
@@ -654,19 +645,7 @@ export default {
           "className": "btn btn-ghost",
           "href": "/engagement-models"
         },
-        "linkLabel2": "Explore Engagement Models",
-        "svgProps": {
-          "viewBox": "0 0 14 14",
-          "aria-hidden": "true"
-        },
-        "pathProps": {
-          "d": iconPaths.buttonArrow,
-          "fill": "none",
-          "stroke": "currentColor",
-          "strokeWidth": "1.4",
-          "strokeLinecap": "round",
-          "strokeLinejoin": "round"
-        }
+        "linkLabel2": "Explore Engagement Models"
       }
     }
   },
@@ -697,7 +676,8 @@ export default {
       "h2Props": {
         "id": "h-supporting"
       },
-      "heading": "Supporting Capabilities Around the Salesforce Platform",
+      "heading": "Supporting Capabilities",
+      "headingLine2": "Around the Salesforce Platform",
       "pProps": {
         "className": "lead"
       },

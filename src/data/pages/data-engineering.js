@@ -275,9 +275,6 @@ export default {
       "cardTitle": "Modern Data Platforms",
       "pProps2": {},
       "description2": "Lakehouse architectures to unify data, analytics, and AI so teams work from one trusted foundation instead of disconnected stores.",
-      "divProps6": {
-        "className": "aside"
-      },
       "divProps7": {
         "className": "row"
       },
@@ -299,9 +296,6 @@ export default {
       "cardTitle2": "Data Warehousing and Analytics",
       "pProps3": {},
       "description3": "Centralized data, transformation, and analytics for reporting and business insights that leadership can act on.",
-      "divProps8": {
-        "className": "aside"
-      },
       "divProps9": {
         "className": "row"
       },
@@ -323,9 +317,6 @@ export default {
       "cardTitle3": "Data for AI Agents",
       "pProps4": {},
       "description4": "Governed data with lineage and access control that AI agents can query safely.",
-      "divProps10": {
-        "className": "aside"
-      },
       "divProps11": {
         "className": "row"
       },
@@ -346,10 +337,7 @@ export default {
       },
       "cardTitle4": "Governance and Quality",
       "pProps5": {},
-      "description5": "Access control, lineage, and quality built into the platform so data stays trusted as it scales across teams and use cases.",
-      "divProps12": {
-        "className": "aside"
-      }
+      "description5": "Access control, lineage, and quality built into the platform so data stays trusted as it scales across teams and use cases."
     }
   },
   {
@@ -634,19 +622,7 @@ export default {
           "className": "btn btn-primary",
           "href": "/contact-us"
         },
-        "linkLabel": "Start with a Discovery ",
-        "svgProps": {
-          "viewBox": "0 0 14 14",
-          "aria-hidden": "true"
-        },
-        "pathProps": {
-          "d": iconPaths.buttonArrow,
-          "fill": "none",
-          "stroke": "currentColor",
-          "strokeWidth": "1.4",
-          "strokeLinecap": "round",
-          "strokeLinejoin": "round"
-        }
+        "linkLabel": "Start with a Discovery "
       }
     }
   },
@@ -691,19 +667,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "2 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -724,19 +687,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "3 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -757,19 +707,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "2 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -790,19 +727,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "3 weeks",
             "h3Props": {
               "className": "h4d"
             },

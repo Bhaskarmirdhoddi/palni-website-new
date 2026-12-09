@@ -55,9 +55,6 @@ export default function FocusSection({ content }) {
               {content.pSpace4}
             </p>
             {content.divSpace12}
-            <div {...content.divProps6}>
-              {content.divSpace13}
-            </div>
             {content.divSpace14}
           </div>
           {content.divSpace15}
@@ -87,9 +84,6 @@ export default function FocusSection({ content }) {
               {content.pSpace6}
             </p>
             {content.divSpace19}
-            <div {...content.divProps8}>
-              {content.divSpace20}
-            </div>
             {content.divSpace21}
           </div>
           {content.divSpace22}
@@ -119,9 +113,6 @@ export default function FocusSection({ content }) {
               {content.pSpace8}
             </p>
             {content.divSpace26}
-            <div {...content.divProps10}>
-              {content.divSpace27}
-            </div>
             {content.divSpace28}
           </div>
           {content.divSpace29}
@@ -151,9 +142,6 @@ export default function FocusSection({ content }) {
               {content.pSpace10}
             </p>
             {content.divSpace33}
-            <div {...content.divProps12}>
-              {content.divSpace34}
-            </div>
             {content.divSpace35}
           </div>
           {content.divSpace36}

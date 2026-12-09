@@ -261,9 +261,6 @@ export default {
       "cardTitle": "Intelligent Workflow Automation",
       "pProps2": {},
       "description2": "Work that moves between teams and systems on its own, such as approvals and data entry.",
-      "divProps6": {
-        "className": "aside"
-      },
       "divProps7": {
         "className": "row"
       },
@@ -285,9 +282,6 @@ export default {
       "cardTitle2": "AI Agents That Take Action",
       "pProps3": {},
       "description3": "An AI agent reads a request, decides and acts, such as creating a quote from an Excel or PDF.",
-      "divProps8": {
-        "className": "aside"
-      },
       "divProps9": {
         "className": "row"
       },
@@ -309,9 +303,6 @@ export default {
       "cardTitle3": "Voice AI",
       "pProps4": {},
       "description4": "Say a request out loud and it becomes a ticket in the right system, with no form. Words",
-      "divProps10": {
-        "className": "aside"
-      },
       "divProps11": {
         "className": "row"
       },
@@ -332,10 +323,7 @@ export default {
       },
       "cardTitle4": "Knowledge AI",
       "pProps5": {},
-      "description5": "Ask a question and get an answer drawn from your own documents and knowledge bases.",
-      "divProps12": {
-        "className": "aside"
-      }
+      "description5": "Ask a question and get an answer drawn from your own documents and knowledge bases."
     }
   },
   {
@@ -620,19 +608,7 @@ export default {
           "className": "btn btn-primary",
           "href": "/contact-us"
         },
-        "linkLabel": "Start with a Discovery ",
-        "svgProps": {
-          "viewBox": "0 0 14 14",
-          "aria-hidden": "true"
-        },
-        "pathProps": {
-          "d": iconPaths.buttonArrow,
-          "fill": "none",
-          "stroke": "currentColor",
-          "strokeWidth": "1.4",
-          "strokeLinecap": "round",
-          "strokeLinejoin": "round"
-        }
+        "linkLabel": "Start with a Discovery "
       }
     }
   },
@@ -677,19 +653,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "2 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -710,19 +673,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "4 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -743,19 +693,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "3 weeks",
             "h3Props": {
               "className": "h4d"
             },
@@ -776,19 +713,6 @@ export default {
           "space": "",
           "content": {
             "articleProps": { "className": "tile offer" },
-            "spanProps": {
-              "className": "pill"
-            },
-            "svgProps": {
-              "className": "ic",
-              "viewBox": "0 0 24 24",
-              "aria-hidden": "true",
-              "focusable": "false"
-            },
-            "pathProps": {
-              "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-            },
-            "label": "4 weeks",
             "h3Props": {
               "className": "h4d"
             },

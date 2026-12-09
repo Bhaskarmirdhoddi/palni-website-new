@@ -7,13 +7,15 @@ export default function ContactBand({ content }) {
       {content.aSpace}
       {content.linkLabel}
       {content.aSpace2}
-      <svg {...content.svgProps}>
-        {content.svgSpace}
-        <path {...content.pathProps}>
-          {content.pathSpace}
-        </path>
-        {content.svgSpace2}
-      </svg>
+      {content.pathProps && (
+        <svg {...content.svgProps}>
+          {content.svgSpace}
+          <path {...content.pathProps}>
+            {content.pathSpace}
+          </path>
+          {content.svgSpace2}
+        </svg>
+      )}
       {content.aSpace3}
     </a>
   )

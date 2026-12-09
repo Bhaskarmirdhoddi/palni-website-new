@@ -15,7 +15,6 @@ const fields = [
 export default function EngagementGuideSection({ content }) {
   const { submit, status, error } = useFormSubmission('engagement-guide')
   const confirmation = useRef(null)
-  const canUseLegacyForm = !['palni.com', 'www.palni.com'].includes(window.location.hostname)
 
   useEffect(() => {
     if (status === 'sent') confirmation.current?.focus()
@@ -54,12 +53,7 @@ export default function EngagementGuideSection({ content }) {
                 </select>
               </div>
               <input name="website" autoComplete="off" tabIndex={-1} hidden />
-              {error && (
-                <div className="field-w full">
-                  <p className="submission-error" role="alert">{error}</p>
-                  {canUseLegacyForm && <p><a href={content.legacyFormUrl}>Use the existing guide request form</a></p>}
-                </div>
-              )}
+              {error && <p className="field-w full submission-error" role="alert">{error}</p>}
               <button className="btn btn-primary" type="submit" disabled={status === 'sending'}>
                 {status === 'sending' ? 'Sending…' : 'Send'}
               </button>

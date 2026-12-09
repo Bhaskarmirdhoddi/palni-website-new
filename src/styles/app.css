@@ -156,17 +156,20 @@ body[data-svc] .sec-head .lead,
 }
 
 @media (min-width: 901px) and (max-width: 1199px) {
-  body[data-svc="databricks"] #journey .sec-head :is(.t, .lead) {
+  body[data-svc="databricks"] #journey .sec-head :is(.t, .lead),
+  body[data-svc="salesforce"] #supporting .sec-head :is(.t, .lead) {
     grid-column: 1 / -1;
   }
 }
 
 @media (min-width: 1200px) {
-  body[data-svc="databricks"] #journey .sec-head .t {
+  body[data-svc="databricks"] #journey .sec-head .t,
+  body[data-svc="salesforce"] #supporting .sec-head .t {
     grid-column: 1 / span 8;
   }
 
-  body[data-svc="databricks"] #journey .sec-head .lead {
+  body[data-svc="databricks"] #journey .sec-head .lead,
+  body[data-svc="salesforce"] #supporting .sec-head .lead {
     grid-column: 9 / -1;
   }
 }
@@ -179,7 +182,7 @@ body[data-svc] .sec-head .lead,
 
 .service-page .sec-head,
 body[data-svc="databricks"] :is(#outcomes, #solutions) .sec-head {
-  align-items: start;
+  align-items: center;
 }
 
 .service-page #intro {

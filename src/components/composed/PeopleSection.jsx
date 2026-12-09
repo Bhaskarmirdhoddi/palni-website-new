@@ -15,6 +15,7 @@ export default function PeopleSection({ content }) {
             <h2 {...content.h2Props}>
               {content.h2Space}
               {content.heading}
+              {content.headingLine2 && <><br />{content.headingLine2}</>}
               {content.h2Space2}
             </h2>
             {content.divSpace4}

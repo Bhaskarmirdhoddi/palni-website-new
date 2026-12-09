@@ -4,19 +4,6 @@
 export default function FeatureCardVariant3({ content }) {
   return (
     <article {...content.articleProps}>
-      <span {...content.spanProps}>
-        {content.spanSpace}
-        <svg {...content.svgProps}>
-          {content.svgSpace}
-          <path {...content.pathProps}>
-            {content.pathSpace}
-          </path>
-          {content.svgSpace2}
-        </svg>
-        {content.spanSpace2}
-        {content.label}
-        {content.spanSpace3}
-      </span>
       <h3 {...content.h3Props}>
         {content.h3Space}
         {content.cardTitle}

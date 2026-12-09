@@ -1251,10 +1251,6 @@ main {
   font-size: var(--fs-body);
 }
 
-.ledger .row .aside {
-  justify-self: end;
-}
-
 .ledger.compact .row {
   padding-block: var(--s5);
   grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
@@ -1273,9 +1269,6 @@ main {
     padding-left: 0;
   }
 
-  .ledger .row .aside {
-    justify-self: start;
-  }
 }
 
 /* ISO certification announcement */
@@ -1348,7 +1341,7 @@ main {
 }
 
 .quad>div {
-  padding: var(--s6) var(--s6) var(--s7);
+  padding: var(--s6);
   display: grid;
   gap: var(--s3);
   align-content: start;
@@ -4488,10 +4481,10 @@ fieldset {
 
 @media (min-width: 761px) {
 
-  .hero.has-scene h1,
+  /* .hero.has-scene h1,
   .hero.has-scene .lead {
     max-width: min(36rem, 46vw);
-  }
+  } */
 }
 
 .current canvas[data-scene] {
@@ -4855,9 +4848,6 @@ fieldset {
 }
 
 /* ================= Mid-page CTA band ================= */
-/* .band-sec {
-  padding-block: var(--s7);
-} */
 
 .band {
   position: relative;
@@ -4867,7 +4857,7 @@ fieldset {
   align-items: center;
   justify-content: space-between;
   gap: var(--s6);
-  padding: var(--s6) var(--s7);
+  padding: var(--s6);
   border-radius: 24px;
   border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
   background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent 55%), var(--glass);
@@ -4934,33 +4924,14 @@ fieldset {
 
 /* ================= Offers, results, three steps ================= */
 .offers .offer {
+  grid-template-rows: auto 1fr auto;
   gap: var(--s3);
-}
-
-.offer .pill {
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  justify-self: start;
-  width: max-content;
-  padding: .3rem .7rem;
-  border-radius: var(--r-chip);
-  font: 600 var(--fs-micro) var(--display);
-  color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-}
-
-.offer .pill .ic {
-  width: 13px;
-  height: 13px;
 }
 
 .offer .gets {
   display: grid;
   gap: .2rem;
   padding-top: var(--s3);
-  margin-top: auto;
   border-top: 1px solid var(--line);
   font-size: var(--fs-small);
 }

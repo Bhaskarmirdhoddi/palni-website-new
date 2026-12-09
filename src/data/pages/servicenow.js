@@ -253,9 +253,6 @@ export default {
       "cardTitle": "ITSM & Service Operations",
       "pProps2": {},
       "description2": "Structure incident, request and problem management so teams can see work clearly and follow consistent service processes.",
-      "divProps6": {
-        "className": "aside"
-      },
       "divProps7": {
         "className": "row"
       },
@@ -277,9 +274,6 @@ export default {
       "cardTitle2": "Now Assist & AI",
       "pProps3": {},
       "description3": "Use AI supported service workflows to help teams find information, prioritise work and respond with better context.",
-      "divProps8": {
-        "className": "aside"
-      },
       "divProps9": {
         "className": "row"
       },
@@ -300,10 +294,7 @@ export default {
       },
       "cardTitle3": "Workflow Automation",
       "pProps4": {},
-      "description4": "Replace avoidable manual steps with structured workflows that are easier to track, manage and improve.",
-      "divProps10": {
-        "className": "aside"
-      }
+      "description4": "Replace avoidable manual steps with structured workflows that are easier to track, manage and improve."
     }
   },
   {
@@ -667,19 +658,7 @@ export default {
           "className": "btn btn-primary",
           "href": "/contact-us"
         },
-        "linkLabel": "Start with a Discovery ",
-        "svgProps": {
-          "viewBox": "0 0 14 14",
-          "aria-hidden": "true"
-        },
-        "pathProps": {
-          "d": iconPaths.buttonArrow,
-          "fill": "none",
-          "stroke": "currentColor",
-          "strokeWidth": "1.4",
-          "strokeLinecap": "round",
-          "strokeLinejoin": "round"
-        }
+        "linkLabel": "Start with a Discovery "
       }
     }
   },

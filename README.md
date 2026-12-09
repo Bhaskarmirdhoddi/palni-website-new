@@ -30,7 +30,7 @@ All outgoing form emails currently go to `bhaskar.m@palni.com` for testing, incl
 | Careers job application | `jobs@palni.com` |
 | Engagement Models Guide | `sales@palni.com` |
 
-Set these server-side variables in the Vercel project before deploying. For Vercel Dev, use the same variables in the ignored `.env.local` file.
+Set these server-side variables in the Vercel project before deploying. For local development and preview, use the same variables in the ignored `.env.local` file.
 
 | Variable | Value |
 | --- | --- |
@@ -41,7 +41,7 @@ Set these server-side variables in the Vercel project before deploying. For Verc
 | `SMTP_PASS` | Mailgun SMTP password for the sending user. |
 | `ENGAGEMENT_GUIDE_PDF_URL` | Optional HTTPS URL for the approved guide PDF. The server attempts to email the PDF to the requester after submitting the sales notification. |
 
-Use Vercel Dev to run the function locally. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
+Vite dev and preview run the same submission handler locally. Applications accept a PDF, DOC, or DOCX resume up to 3 MB. The cover letter and resume are sent with the application in one email.
 
 If a submitted contact form shows **Enquiry Sent** but the email is missing, check Mailgun Logs for the configured recipient and the subject **New enquiry from the Palni website**. Vercel function logs record the SMTP message ID for accepted submissions so you can match the event in Mailgun. An **Accepted** event means the message is queued. A **Delivered** event means the receiving mail server accepted it. Use the delivery status on failed events to identify rejection or suppression, and check the recipient’s mail trace or quarantine if Mailgun shows **Delivered**.
 

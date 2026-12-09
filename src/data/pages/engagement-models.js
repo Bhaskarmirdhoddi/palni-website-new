@@ -107,7 +107,6 @@ export default {
         heading: 'Get the Engagement Models Guide',
         description: 'Fill out the form to request a PDF copy of the guide.',
         supportingText: 'Compare the three models and see how each fits your team’s capacity, delivery milestones, and need for specialist expertise.',
-        legacyFormUrl: 'https://palni.com/engagement-models/#et_pb_contact_form_9744a3e7-494e-4b5c-b994-66fb43d3277f',
       },
     },
   ],

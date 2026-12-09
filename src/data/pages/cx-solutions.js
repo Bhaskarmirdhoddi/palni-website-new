@@ -636,19 +636,7 @@ export default {
             "className": "btn btn-primary",
             "href": "/contact-us"
           },
-          "linkLabel": "Start with a Discovery ",
-          "svgProps": {
-            "viewBox": "0 0 14 14",
-            "aria-hidden": "true"
-          },
-          "pathProps": {
-            "d": iconPaths.buttonArrow,
-            "fill": "none",
-            "stroke": "currentColor",
-            "strokeWidth": "1.4",
-            "strokeLinecap": "round",
-            "strokeLinejoin": "round"
-          }
+          "linkLabel": "Start with a Discovery "
         }
       }
     },
@@ -693,19 +681,6 @@ export default {
             "space": "",
             "content": {
               "articleProps": { "className": "tile offer" },
-              "spanProps": {
-                "className": "pill"
-              },
-              "svgProps": {
-                "className": "ic",
-                "viewBox": "0 0 24 24",
-                "aria-hidden": "true",
-                "focusable": "false"
-              },
-              "pathProps": {
-                "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-              },
-              "label": "2 weeks",
               "h3Props": {
                 "className": "h4d"
               },
@@ -726,19 +701,6 @@ export default {
             "space": "",
             "content": {
               "articleProps": { "className": "tile offer" },
-              "spanProps": {
-                "className": "pill"
-              },
-              "svgProps": {
-                "className": "ic",
-                "viewBox": "0 0 24 24",
-                "aria-hidden": "true",
-                "focusable": "false"
-              },
-              "pathProps": {
-                "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-              },
-              "label": "3 weeks",
               "h3Props": {
                 "className": "h4d"
               },
@@ -759,19 +721,6 @@ export default {
             "space": "",
             "content": {
               "articleProps": { "className": "tile offer" },
-              "spanProps": {
-                "className": "pill"
-              },
-              "svgProps": {
-                "className": "ic",
-                "viewBox": "0 0 24 24",
-                "aria-hidden": "true",
-                "focusable": "false"
-              },
-              "pathProps": {
-                "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-              },
-              "label": "4 weeks",
               "h3Props": {
                 "className": "h4d"
               },
@@ -792,19 +741,6 @@ export default {
             "space": "",
             "content": {
               "articleProps": { "className": "tile offer" },
-              "spanProps": {
-                "className": "pill"
-              },
-              "svgProps": {
-                "className": "ic",
-                "viewBox": "0 0 24 24",
-                "aria-hidden": "true",
-                "focusable": "false"
-              },
-              "pathProps": {
-                "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-              },
-              "label": "2 weeks",
               "h3Props": {
                 "className": "h4d"
               },
