@@ -1,5 +1,5 @@
 // Extracted from local content; copy, links and visual variants arrive through props.
-
+import { Fragment } from 'react'
 
 export default function JourneySection({ content }) {
   return (
@@ -13,7 +13,12 @@ export default function JourneySection({ content }) {
             {content.divSpace3}
             <h2 {...content.h2Props}>
               {content.h2Space}
-              {content.heading}
+              {Array.isArray(content.heading) ? content.heading.map((line, index) => (
+                <Fragment key={line}>
+                  {index > 0 && <br />}
+                  {line}
+                </Fragment>
+              )) : content.heading}
               {content.h2Space2}
             </h2>
             {content.divSpace4}

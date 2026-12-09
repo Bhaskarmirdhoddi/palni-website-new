@@ -32,19 +32,6 @@ export default function HireSection({ content }) {
               {content.spanSpace2}
             </span>
             {content.liSpace2}
-            <span {...content.spanProps2}>
-              {content.spanSpace3}
-              <svg {...content.svgProps}>
-                {content.svgSpace}
-                <path {...content.pathProps}>
-                  {content.pathSpace}
-                </path>
-                {content.svgSpace2}
-              </svg>
-              {content.spanSpace4}
-              {content.label2}
-              {content.spanSpace5}
-            </span>
             {content.liSpace3}
             <h3 {...content.h3Props}>
               {content.h3Space}
@@ -68,19 +55,6 @@ export default function HireSection({ content }) {
               {content.spanSpace7}
             </span>
             {content.liSpace7}
-            <span {...content.spanProps4}>
-              {content.spanSpace8}
-              <svg {...content.svgProps2}>
-                {content.svgSpace3}
-                <path {...content.pathProps2}>
-                  {content.pathSpace2}
-                </path>
-                {content.svgSpace4}
-              </svg>
-              {content.spanSpace9}
-              {content.label4}
-              {content.spanSpace10}
-            </span>
             {content.liSpace8}
             <h3 {...content.h3Props2}>
               {content.h3Space3}
@@ -104,19 +78,6 @@ export default function HireSection({ content }) {
               {content.spanSpace12}
             </span>
             {content.liSpace12}
-            <span {...content.spanProps6}>
-              {content.spanSpace13}
-              <svg {...content.svgProps3}>
-                {content.svgSpace5}
-                <path {...content.pathProps3}>
-                  {content.pathSpace3}
-                </path>
-                {content.svgSpace6}
-              </svg>
-              {content.spanSpace14}
-              {content.label6}
-              {content.spanSpace15}
-            </span>
             {content.liSpace13}
             <h3 {...content.h3Props3}>
               {content.h3Space5}
@@ -140,19 +101,6 @@ export default function HireSection({ content }) {
               {content.spanSpace17}
             </span>
             {content.liSpace17}
-            <span {...content.spanProps8}>
-              {content.spanSpace18}
-              <svg {...content.svgProps4}>
-                {content.svgSpace7}
-                <path {...content.pathProps4}>
-                  {content.pathSpace4}
-                </path>
-                {content.svgSpace8}
-              </svg>
-              {content.spanSpace19}
-              {content.label8}
-              {content.spanSpace20}
-            </span>
             {content.liSpace18}
             <h3 {...content.h3Props4}>
               {content.h3Space7}

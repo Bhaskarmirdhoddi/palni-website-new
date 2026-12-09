@@ -147,7 +147,7 @@ export default {
           "--i": "5"
         }
       },
-      "label6": "Data",
+      "label6": "Data-Driven",
       "h1Space7": " ",
       "spanProps13": {
         "className": "w"
@@ -157,7 +157,7 @@ export default {
           "--i": "6"
         }
       },
-      "label7": "Driven",
+      "label7": "Organisation",
       "h1Space8": " ",
       "spanProps15": {
         "className": "w"
@@ -167,11 +167,11 @@ export default {
           "--i": "7"
         }
       },
-      "label8": "Organisation",
-      "pProps": {
-        "className": "lead"
-      },
-      "description": "Enable faster and better informed decision making by uncovering insights from your data.",
+      // "label8": "Organisation",
+      // "pProps": {
+      //   "className": "lead"
+      // },
+      "description": "Build the platforms, pipelines and governed models that make reporting trusted and AI usable.",
       "divProps2": {
         "className": "btns"
       },
@@ -320,9 +320,9 @@ export default {
       "h3Props3": {
         "className": "h3d"
       },
-      "cardTitle3": "Agentic AI",
+      "cardTitle3": "Data for AI Agents",
       "pProps4": {},
-      "description4": "AI agents that interpret data, generate insights, and trigger workflows on governed enterprise context.",
+      "description4": "Governed data with lineage and access control that AI agents can query safely.",
       "divProps10": {
         "className": "aside"
       },

@@ -806,7 +806,7 @@ p {
 
 .btns {
   display: flex;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   gap: .75rem;
 }
 
@@ -1396,6 +1396,12 @@ main {
   perspective: 1200px;
 }
 
+.tiles-heading {
+  grid-column: 1 / -1;
+  font-size: .83em;
+  text-align: left;
+}
+
 .tiles.four {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -1656,6 +1662,48 @@ a.tile:focus-visible::before {
 
   .step h3 {
     margin-top: .4rem;
+  }
+}
+
+.steps-with-icons::before {
+  content: none;
+}
+
+.steps-with-icons .step {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  padding: 0;
+  text-align: center;
+}
+
+.steps-with-icons .step-icon {
+  display: grid;
+  place-items: center;
+  width: clamp(3.5rem, 6vw, 5.25rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+}
+
+.steps-with-icons .step-icon .ic {
+  width: 50px;
+  height: 50px;
+  stroke-width: 1.05;
+}
+
+.steps-with-icons h3 {
+  margin-top: 0;
+  font-size: var(--fs-h4);
+}
+
+.steps-with-icons p {
+  font-size: var(--fs-body);
+}
+
+@media (min-width: 640px) and (max-width: 900px) {
+  .steps-with-icons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -2661,17 +2709,16 @@ fieldset {
   width: auto;
 }
 
-.footer-credentials {
+.credential-logos {
   display: flex;
   flex-wrap: wrap;
   gap: var(--s3);
 }
 
-.footer-credentials img {
+.credential-logos img {
   width: 64px;
   height: 64px;
   object-fit: contain;
-  background: #fff;
   border-radius: 8px;
 }
 
@@ -3642,7 +3689,7 @@ fieldset {
 }
 
 @media (min-width: 1024px) {
-  #locations .office-teams .office-list {
+  .office-teams .office-list {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
@@ -5648,8 +5695,7 @@ fieldset {
 } */
 
 .careers-recognition-intro .lead {
-  margin-top: clamp(1rem, 2vw, 2rem);
-  font-size: clamp(1.125rem, 1.55vw, 1.625rem);
+  margin-top: clamp(0.8rem, 2vw, 1.4rem);
   line-height: 1.5;
   text-wrap: wrap;
 }
@@ -5664,7 +5710,7 @@ fieldset {
   display: grid;
   grid-template-columns: 45px minmax(0, 5fr) minmax(0, 2fr);
   align-items: center;
-  gap: clamp(1rem, 3.5vw, 3.75rem);
+  gap: var(--s5);
   padding-block: clamp(1.5rem, 2vw, 2.25rem);
   padding-inline-start: clamp(.5rem, 1vw, 1.125rem);
 }
@@ -5679,12 +5725,6 @@ fieldset {
 
 .careers-recognition-row+.careers-recognition-row {
   border-top: 1px solid var(--line-strong);
-}
-
-.careers-recognition-badge {
-  display: grid;
-  place-items: center;
-  width: 4rem;
 }
 
 .careers-recognition-badge img {
@@ -5727,6 +5767,7 @@ fieldset {
 
 .careers-recognition-details p+p {
   margin-top: .25em;
+  font-size: 18px;
 }
 
 .careers-recognition-link {
@@ -5736,8 +5777,6 @@ fieldset {
   gap: var(--s2);
   padding-block: var(--s2);
   color: var(--pearl);
-  /* font-size: clamp(var(--fs-small), 1.4vw, 1.5rem);
-  font-weight: 700; */
   text-decoration: none;
 }
 
@@ -5813,7 +5852,6 @@ fieldset {
   }
 }
 
-/* Full-bleed image band */
 .imgband {
   position: relative;
   isolation: isolate;
@@ -5870,7 +5908,7 @@ fieldset {
 
 .careers-social-grid {
   display: grid;
-  grid-template-columns: minmax(0, 4fr) minmax(0, 3fr);
+  grid-template-columns: minmax(0, 50fr) minmax(0, 50fr);
   gap: var(--s5);
 }
 
@@ -5912,16 +5950,24 @@ fieldset {
 .careers-social-body .lead {
   max-width: 40ch;
   color: #EEF2FA;
+  font-size: var(--fs-body);
 }
 
 .careers-social-card:has(.ib-bg) .lead {
   max-width: 23ch;
+
 }
 
 .careers-social-body .btn {
   margin-top: auto;
   max-width: 100%;
   white-space: normal;
+}
+
+.careers-social-body .socials {
+  --pearl: #EEF2FA;
+  --line-strong: rgb(238 242 250 / .4);
+  --wash: 238 242 250;
 }
 
 @media (max-width: 900px) {

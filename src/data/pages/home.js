@@ -2,6 +2,8 @@ import { clientLogos } from './clientLogos'
 import { servicePrinciples } from './servicePrinciples'
 import { homeServiceIntro } from './homeServiceIntro'
 import { chromeByPage } from './navigation'
+import { crossPlatformSolutions } from './crossPlatformSolutions'
+import { howWeWorkSteps } from './howWeWorkSteps'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
 export default {
@@ -314,136 +316,7 @@ export default {
       "label3": "Explore Databricks",
       "divSpace20": "\n          ",
       "aSpace9": "\n        ",
-      "divSpace22": "\n      ",
-      "divProps7": {
-        "className": "cross-platform",
-        "role": "group",
-        "aria-labelledby": "h-cross-platform"
-      },
-      "divSpace23": "\n        ",
-      "divProps8": {
-        "className": "sec-head"
-      },
-      "divSpace24": "\n          ",
-      "h3Props4": {
-        "id": "h-cross-platform"
-      },
-      "cardTitle4": "Cross-Platform Solutions",
-      "divSpace25": "\n          ",
-      "pProps5": {
-        "className": "lead"
-      },
-      "description5": "Connect data, automation and customer experiences across your enterprise platforms.",
-      "divSpace26": "\n        ",
-      "divSpace27": "\n        ",
-      "divProps9": {
-        "className": "currents"
-      },
-      "divSpace28": "\n          ",
-      "aProps4": {
-        "className": "current c-salesforce",
-        "href": "/data-engineering"
-      },
-      "aSpace10": "\n            ",
-      "canvasProps4": {
-        "data-field": "strata",
-        "data-colors": "sf,brand",
-        "data-density": ".6",
-        "aria-hidden": "true"
-      },
-      "aSpace11": "\n            ",
-      "divProps10": {
-        "className": "body"
-      },
-      "divSpace29": "\n              ",
-      "h4Props": {
-        "className": "name"
-      },
-      "text": "Data Engineering",
-      "divSpace30": "\n              ",
-      "pProps6": {},
-      "description6": "Connect fragmented data, build reliable pipelines and create trusted, AI-ready foundations for\n                analytics and better business decisions.",
-      "divSpace31": "\n              ",
-      "spanProps4": {
-        "className": "link",
-        "style": {
-          "--c": "var(--sf)"
-        }
-      },
-      "label4": "Explore Data Engineering",
-      "divSpace32": "\n            ",
-      "aSpace12": "\n          ",
-      "divSpace33": "\n          ",
-      "aProps5": {
-        "className": "current c-brand",
-        "href": "/ai-automation"
-      },
-      "aSpace13": "\n            ",
-      "canvasProps5": {
-        "data-field": "network",
-        "data-colors": "brand,sf",
-        "data-density": ".6",
-        "aria-hidden": "true"
-      },
-      "aSpace14": "\n            ",
-      "divProps11": {
-        "className": "body"
-      },
-      "divSpace34": "\n              ",
-      "h4Props2": {
-        "className": "name"
-      },
-      "text2": "AI & Automation",
-      "divSpace35": "\n              ",
-      "pProps7": {},
-      "description7": "Bring enterprise knowledge, intelligent agents and workflow automation together to reduce manual effort\n                and turn AI into practical business outcomes.",
-      "divSpace36": "\n              ",
-      "spanProps5": {
-        "className": "link",
-        "style": {
-          "--c": "var(--brand)"
-        }
-      },
-      "label5": "Explore AI & Automation",
-      "divSpace37": "\n            ",
-      "aSpace15": "\n          ",
-      "divSpace38": "\n          ",
-      "aProps6": {
-        "className": "current c-servicenow",
-        "href": "/cx-solutions"
-      },
-      "aSpace16": "\n            ",
-      "canvasProps6": {
-        "data-field": "lanes",
-        "data-colors": "sn,brand",
-        "data-density": ".6",
-        "aria-hidden": "true"
-      },
-      "aSpace17": "\n            ",
-      "divProps12": {
-        "className": "body"
-      },
-      "divSpace39": "\n              ",
-      "h4Props3": {
-        "className": "name"
-      },
-      "text3": "CX Solutions",
-      "divSpace40": "\n              ",
-      "pProps8": {},
-      "description8": "Connect customer journeys across channels and teams, improve support experiences and help people get\n                consistent, useful answers faster.",
-      "divSpace41": "\n              ",
-      "spanProps6": {
-        "className": "link",
-        "style": {
-          "--c": "var(--sn)"
-        }
-      },
-      "label6": "Explore CX Solutions",
-      "divSpace42": "\n            ",
-      "aSpace18": "\n          ",
-      "divSpace43": "\n        ",
-      "divSpace44": "\n      ",
-      "divSpace45": "\n    ",
+      crossPlatformSolutions,
       "sectionSpace2": "\n  "
     }
   },
@@ -665,81 +538,7 @@ export default {
       "description": "We begin with the business priority, define a practical route forward, deliver working solutions\n          and improve them based on what the organisation needs next.",
       "divSpace6": "\n      ",
       "divSpace7": "\n      ",
-      "processSteps": {
-        "olProps": {
-          "className": "steps",
-          "style": {
-            "listStyle": "none",
-            "margin": "0",
-            "padding": "0"
-          }
-        },
-        "olSpace": "\n        ",
-        "liProps": {
-          "className": "step"
-        },
-        "spanProps": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label": "1",
-        "liSpace2": "\n          ",
-        "h3Props": {},
-        "cardTitle": "Align",
-        "liSpace3": "\n          ",
-        "pProps": {},
-        "description": "Understand the objective, the existing environment and the change the business needs.",
-        "liSpace4": "\n        ",
-        "olSpace2": "\n        ",
-        "liProps2": {
-          "className": "step"
-        },
-        "spanProps2": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label2": "2",
-        "liSpace6": "\n          ",
-        "h3Props2": {},
-        "cardTitle2": "Execute",
-        "liSpace7": "\n          ",
-        "pProps2": {},
-        "description2": "Turn the agreed priority into a focused solution with clear responsibilities and practical milestones.",
-        "liSpace8": "\n        ",
-        "olSpace3": "\n        ",
-        "liProps3": {
-          "className": "step"
-        },
-        "spanProps3": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label3": "3",
-        "liSpace10": "\n          ",
-        "h3Props3": {},
-        "cardTitle3": "Optimise",
-        "liSpace11": "\n          ",
-        "pProps3": {},
-        "description3": "Review what is working, address friction and improve the solution.",
-        "liSpace12": "\n        ",
-        "olSpace4": "\n        ",
-        "liProps4": {
-          "className": "step"
-        },
-        "spanProps4": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label4": "4",
-        "liSpace14": "\n          ",
-        "h3Props4": {},
-        "cardTitle4": "Scale",
-        "liSpace15": "\n          ",
-        "pProps4": {},
-        "description4": "Extend proven approaches where they create value across teams or operations.",
-        "liSpace16": "\n        ",
-        "olSpace5": "\n      "
-      },
+      "processSteps": howWeWorkSteps,
       "divSpace8": "\n    ",
       "sectionSpace2": "\n  "
     }

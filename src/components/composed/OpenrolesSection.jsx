@@ -38,7 +38,7 @@ export default function OpenrolesSection({ content }) {
                 setCategory(name)
                 setShown(pageSize)
               }}>
-                {name} <span className="n">{name === allRoles ? matches.length : matches.filter(job => job.department === name).length}</span>
+                {name}
               </button>
             ))}
           </div>

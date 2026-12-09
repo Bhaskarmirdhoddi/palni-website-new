@@ -1,4 +1,4 @@
-import { contactTeam, salesEnquiry } from './contactTeams'
+import { contactTeam } from './contactTeams'
 import { chromeByPage } from './navigation'
 
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
@@ -153,10 +153,7 @@ export default {
         width: 589,
         height: 555,
       },
-      contactTeam: {
-        ...contactTeam,
-        teams: contactTeam.teams.filter(team => team !== salesEnquiry),
-      },
+      contactTeam,
       smsConsent: "By providing your phone number, you agree to receive text messages from Palni. Message and data rates may apply. Message frequency varies. To stop receiving messages, reply 'STOP' at any time. For more information, reply 'HELP'.",
       legalLinks: [
         { href: '/privacy-policy', label: 'Privacy Policy' },

@@ -152,6 +152,23 @@ body[data-svc] .sec-head .lead,
   #how .sec-head .lead {
     grid-column: 7 / -1;
   }
+
+}
+
+@media (min-width: 901px) and (max-width: 1199px) {
+  body[data-svc="databricks"] #journey .sec-head :is(.t, .lead) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1200px) {
+  body[data-svc="databricks"] #journey .sec-head .t {
+    grid-column: 1 / span 8;
+  }
+
+  body[data-svc="databricks"] #journey .sec-head .lead {
+    grid-column: 9 / -1;
+  }
 }
 
 @media (min-width: 761px) {

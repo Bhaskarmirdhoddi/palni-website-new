@@ -106,7 +106,7 @@ export function CareersSocialSection({ content }) {
   return (
     <section className="sec" id="stay-connected" data-tone="night" aria-labelledby="h-stay-connected">
       <div className="wrap careers-social-grid">
-        {content.cards.map(({ id, heading, description, image, link }) => (
+        {content.cards.map(({ id, heading, description, image, link, socialLinks }) => (
           <article className="imgband careers-social-card" key={id} aria-labelledby={id}>
             {image ? (
               <>
@@ -119,17 +119,31 @@ export function CareersSocialSection({ content }) {
             <div className="careers-social-body">
               <h2 id={id}>{heading}</h2>
               <p className="lead">{description}</p>
-              <a
-                className="btn btn-primary"
-                href={link.href}
-                target={link.newTab ? '_blank' : undefined}
-                rel={link.newTab ? 'noopener noreferrer' : undefined}
-              >
-                {link.label}
-                <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d={iconPaths.arrowRight} />
-                </svg>
-              </a>
+              {socialLinks && (
+                <nav className="socials" aria-label="Palni social media">
+                  {socialLinks.map(({ href, label, icon }) => (
+                    <a key={href} href={href} target="_blank" rel="noopener noreferrer">
+                      <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d={icon} />
+                      </svg>
+                      {label}
+                    </a>
+                  ))}
+                </nav>
+              )}
+              {link && (
+                <a
+                  className="btn btn-primary"
+                  href={link.href}
+                  target={link.newTab ? '_blank' : undefined}
+                  rel={link.newTab ? 'noopener noreferrer' : undefined}
+                >
+                  {link.label}
+                  <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d={iconPaths.arrowRight} />
+                  </svg>
+                </a>
+              )}
             </div>
           </article>
         ))}

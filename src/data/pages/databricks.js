@@ -416,13 +416,16 @@ export default {
       "h2Props": {
         "id": "h-journey"
       },
-      "heading": "One Databricks Partner. From Strategy to Production AI.",
+      "heading": [
+        "One Databricks Partner. ",
+        "From Strategy to Production AI."
+      ],
       "divSpace4": "\n        ",
       "divSpace5": "\n        ",
       "pProps": {
         "className": "lead"
       },
-      "description": "Connect strategy, engineering, governance and operations in one practical delivery path.",
+      "description": "Connect strategy, engineering, governance and operations in one practical delivery path.", 
       "divSpace6": "\n      ",
       "divSpace7": "\n      ",
       "divProps4": {

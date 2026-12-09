@@ -1,5 +1,5 @@
 // Extracted from local content; copy, links and visual variants arrive through props.
-
+import CrossPlatformSolutions from './CrossPlatformSolutions'
 
 export default function ServicesSection({ content }) {
   return (
@@ -120,121 +120,7 @@ export default function ServicesSection({ content }) {
           </a>
           {content.divSpace21}
         </div>
-        {content.divSpace22}
-        <div {...content.divProps7}>
-          {content.divSpace23}
-          <div {...content.divProps8}>
-            {content.divSpace24}
-            <h3 {...content.h3Props4}>
-              {content.h3Space7}
-              {content.cardTitle4}
-              {content.h3Space8}
-            </h3>
-            {content.divSpace25}
-            <p {...content.pProps5}>
-              {content.pSpace9}
-              {content.description5}
-              {content.pSpace10}
-            </p>
-            {content.divSpace26}
-          </div>
-          {content.divSpace27}
-          <div {...content.divProps9}>
-            {content.divSpace28}
-            <a {...content.aProps4}>
-              {content.aSpace10}
-              <canvas {...content.canvasProps4}>
-                {content.canvasSpace4}
-              </canvas>
-              {content.aSpace11}
-              <div {...content.divProps10}>
-                {content.divSpace29}
-                <h4 {...content.h4Props}>
-                  {content.h4Space}
-                  {content.text}
-                  {content.h4Space2}
-                </h4>
-                {content.divSpace30}
-                <p {...content.pProps6}>
-                  {content.pSpace11}
-                  {content.description6}
-                  {content.pSpace12}
-                </p>
-                {content.divSpace31}
-                <span {...content.spanProps4}>
-                  {content.spanSpace7}
-                  {content.label4}
-                  {content.spanSpace8}
-                </span>
-                {content.divSpace32}
-              </div>
-              {content.aSpace12}
-            </a>
-            {content.divSpace33}
-            <a {...content.aProps5}>
-              {content.aSpace13}
-              <canvas {...content.canvasProps5}>
-                {content.canvasSpace5}
-              </canvas>
-              {content.aSpace14}
-              <div {...content.divProps11}>
-                {content.divSpace34}
-                <h4 {...content.h4Props2}>
-                  {content.h4Space3}
-                  {content.text2}
-                  {content.h4Space4}
-                </h4>
-                {content.divSpace35}
-                <p {...content.pProps7}>
-                  {content.pSpace13}
-                  {content.description7}
-                  {content.pSpace14}
-                </p>
-                {content.divSpace36}
-                <span {...content.spanProps5}>
-                  {content.spanSpace9}
-                  {content.label5}
-                  {content.spanSpace10}
-                </span>
-                {content.divSpace37}
-              </div>
-              {content.aSpace15}
-            </a>
-            {content.divSpace38}
-            <a {...content.aProps6}>
-              {content.aSpace16}
-              <canvas {...content.canvasProps6}>
-                {content.canvasSpace6}
-              </canvas>
-              {content.aSpace17}
-              <div {...content.divProps12}>
-                {content.divSpace39}
-                <h4 {...content.h4Props3}>
-                  {content.h4Space5}
-                  {content.text3}
-                  {content.h4Space6}
-                </h4>
-                {content.divSpace40}
-                <p {...content.pProps8}>
-                  {content.pSpace15}
-                  {content.description8}
-                  {content.pSpace16}
-                </p>
-                {content.divSpace41}
-                <span {...content.spanProps6}>
-                  {content.spanSpace11}
-                  {content.label6}
-                  {content.spanSpace12}
-                </span>
-                {content.divSpace42}
-              </div>
-              {content.aSpace18}
-            </a>
-            {content.divSpace43}
-          </div>
-          {content.divSpace44}
-        </div>
-        {content.divSpace45}
+        <CrossPlatformSolutions content={content.crossPlatformSolutions} />
       </div>
       {content.sectionSpace2}
     </section>

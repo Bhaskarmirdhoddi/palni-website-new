@@ -2,8 +2,10 @@
 
 
 export default function FeatureCardVariant2({ content }) {
+  const Card = content.divProps?.href ? 'a' : 'div'
+
   return (
-    <div {...content.divProps}>
+    <Card {...content.divProps}>
       {content.divSpace}
       <span {...content.spanProps}>
         {content.spanSpace}
@@ -29,6 +31,6 @@ export default function FeatureCardVariant2({ content }) {
         {content.pSpace2}
       </p>
       {content.divSpace4}
-    </div>
+    </Card>
   )
 }

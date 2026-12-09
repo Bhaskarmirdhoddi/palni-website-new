@@ -39,6 +39,12 @@ export default function PhilosophySection({ content }) {
               {content.pSpace2}
             </p>
             {content.divSpace6}
+            <div className="credential-logos">
+              {content.credentialLogos.map(logo => (
+                <img key={logo.src} {...logo} loading="lazy" decoding="async" />
+              ))}
+            </div>
+            {/* Counters are paused.
             <div {...content.divProps4}>
               {content.divSpace7}
               <div {...content.divProps5}>
@@ -120,6 +126,7 @@ export default function PhilosophySection({ content }) {
               </div>
               {content.divSpace28}
             </div>
+            */}
             {content.divSpace29}
           </div>
           {content.divSpace30}

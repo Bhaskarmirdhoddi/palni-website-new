@@ -3,6 +3,7 @@ import { iconPaths } from '../iconPaths'
 import { clientLogos } from './clientLogos'
 import { chromeByPage } from './navigation'
 
+const { siteFooter } = chromeByPage.careers
 const valuesHeading = 'What Drives Us'
 const values = [
   { heading: 'Think Bigger. Grow Further.', icon: iconPaths.mountain, description: 'We set ambitious goals and provide the support, mentorship, and opportunities to achieve them. Success here is driven by growth, not pressure.' },
@@ -284,6 +285,7 @@ export default {
   {
     type: 'CareersCommunityVoices',
     key: 'testimonials',
+    hidden: true,
     content: {
       heading: 'Testimonials',
       quote: 'We value continuous learning, open knowledge sharing, and constructive feedback. Questions are encouraged, and growth is a shared responsibility.',
@@ -514,6 +516,7 @@ export default {
   {
     type: 'CareersRecognitionSection',
     key: 'recognition',
+    hidden: true,
     content: {
       heading: 'Awards & Recognitions',
       description: 'Industry recognition and milestones in information security.',
@@ -565,22 +568,21 @@ export default {
       cards: [
         {
           id: 'h-stay-connected',
-          heading: 'Stay Connected with Palni',
-          description: 'Worked at Palni? Reconnect with former colleagues and share where your career has taken you.',
-          link: {
-            href: chromeByPage.careers.siteFooter.aProps2.href,
-            label: 'Meet our Palni Alumni',
-            newTab: true,
-          },
+          heading: 'Stay Connected',
+          description: 'Follow us on',
+          socialLinks: [
+            { href: siteFooter.aProps2.href, label: siteFooter.linkLabel, icon: siteFooter.pathProps.d },
+            { href: siteFooter.aProps3.href, label: siteFooter.linkLabel2, icon: siteFooter.pathProps2.d },
+          ],
         },
         {
           id: 'h-life-at-palni',
-          heading: 'Life at Palni',
-          description: 'Meet our people and see what working at Palni looks like.',
-          image: '/assets/img/palni-culture.webp',
+          heading: 'Find Your Next Role',
+          description: 'Explore open roles and find a team where you can do your best work.',
+          image: '/assets/img/life-at-palni.webp',
           link: {
-            href: 'mailto:hrteam@palni.com',
-            label: 'Share your team stories',
+            href: '#openroles',
+            label: 'View Open Roles',
           },
         },
       ],
@@ -830,19 +832,6 @@ export default {
         "aria-hidden": "true"
       },
       "label": "1",
-      "spanProps2": {
-        "className": "time"
-      },
-      "svgProps": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-      },
-      "label2": "~5 min",
       "h3Props": {},
       "cardTitle": "Apply",
       "pProps2": {},
@@ -855,19 +844,6 @@ export default {
         "aria-hidden": "true"
       },
       "label3": "2",
-      "spanProps4": {
-        "className": "time"
-      },
-      "svgProps2": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps2": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-      },
-      "label4": "~30 min",
       "h3Props2": {},
       "cardTitle2": "Talk with TA",
       "pProps3": {},
@@ -880,19 +856,6 @@ export default {
         "aria-hidden": "true"
       },
       "label5": "3",
-      "spanProps6": {
-        "className": "time"
-      },
-      "svgProps3": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps3": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-      },
-      "label6": "~60 min",
       "h3Props3": {},
       "cardTitle3": "Technical round",
       "pProps4": {},
@@ -905,19 +868,6 @@ export default {
         "aria-hidden": "true"
       },
       "label7": "4",
-      "spanProps8": {
-        "className": "time"
-      },
-      "svgProps4": {
-        "className": "ic",
-        "viewBox": "0 0 24 24",
-        "aria-hidden": "true",
-        "focusable": "false"
-      },
-      "pathProps4": {
-        "d": "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3.5 2"
-      },
-      "label8": "[Timeline]",
       "h3Props4": {},
       "cardTitle4": "Offer and welcome",
       "pProps5": {},

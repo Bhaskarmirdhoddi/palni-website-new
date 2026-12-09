@@ -1,6 +1,6 @@
 import { iconPaths } from '../iconPaths'
 
-export const salesEnquiry = {
+const salesEnquiry = {
   label: 'Sales Enquiries',
   email: 'sales@palni.com',
   icon: iconPaths.growth,

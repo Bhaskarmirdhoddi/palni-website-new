@@ -29,7 +29,9 @@ export default function PartnersSection({ content }) {
         </div>
         {content.divSpace7}
         <div {...content.divProps4}>
-          {content.featureCardVariant2Items.map(item => (
+          {content.featureCardVariant2Items.map(item => item.heading ? (
+            <h3 className="tiles-heading" key={item.key}>{item.heading}</h3>
+          ) : (
             <Fragment key={item.key}>{item.space}<FeatureCardVariant2 content={item.content} /></Fragment>
           ))}
           {content.divSpace8}
