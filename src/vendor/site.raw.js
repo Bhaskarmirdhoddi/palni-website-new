@@ -363,42 +363,75 @@
     const paused = logos.classList.toggle('is-paused');
     logoToggle.setAttribute('aria-pressed', String(paused));
   });
-  document.querySelectorAll('.slider').forEach(sl => {
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const hoverSupported = matchMedia('(any-hover: hover)');
+  const slideDuration = 7000;
+  document.querySelectorAll('.slider-sec .slider').forEach(sl => {
     const slides = [...sl.querySelectorAll('.slide')], dots = [...sl.querySelectorAll('.sl-dot')];
     if (slides.length < 2) return;
     const toggle = sl.querySelector('[data-rotation-toggle]');
+    const hoverTarget = sl.closest('.slider-sec');
     let i = 0, timer = null, visible = false, paused = false;
+    let remaining = slideDuration, deadline = 0;
     const show = n => {
       i = (n + slides.length) % slides.length;
       slides.forEach((s, k) => { s.hidden = k !== i; });
       dots.forEach((d, k) => d.setAttribute('aria-current', String(k === i)));
       const c = sl.querySelector('.sl-count b'); if (c) c.textContent = i + 1;
     };
-    const stop = () => clearInterval(timer);
-    const play = () => {
-      stop();
-      if (!reduce && visible && !paused && !sl.matches(':hover') && !sl.contains(document.activeElement)) {
-        timer = setInterval(() => show(i + 1), 7000);
+    const stop = () => {
+      if (timer === null) return;
+      clearTimeout(timer);
+      timer = null;
+      remaining = Math.max(0, deadline - performance.now());
+    };
+    const updateRotation = () => {
+      const hovering = hoverSupported.matches && hoverTarget.matches(':hover');
+      const shouldPlay = !reducedMotion.matches && visible && !document.hidden &&
+        !paused && !hovering && !sl.contains(document.activeElement);
+      sl.classList.toggle('is-rotation-paused', !shouldPlay);
+      if (!shouldPlay) {
+        stop();
+        return;
       }
+      if (timer !== null) return;
+      deadline = performance.now() + remaining;
+      timer = setTimeout(() => {
+        timer = null;
+        remaining = slideDuration;
+        show(i + 1);
+        updateRotation();
+      }, remaining);
+    };
+    const select = n => {
+      stop();
+      remaining = slideDuration;
+      show(n);
+      updateRotation();
     };
     toggle?.addEventListener('click', () => {
       paused = !paused;
       toggle.setAttribute('aria-pressed', String(paused));
-      play();
+      updateRotation();
     });
-    sl.querySelector('.prev')?.addEventListener('click', () => { show(i - 1); play(); });
-    sl.querySelector('.next')?.addEventListener('click', () => { show(i + 1); play(); });
-    dots.forEach((d, k) => d.addEventListener('click', () => { show(k); play(); }));
-    sl.addEventListener('mouseenter', stop); sl.addEventListener('mouseleave', play);
-    sl.addEventListener('focusin', stop);
-    sl.addEventListener('focusout', e => { if (!sl.contains(e.relatedTarget)) requestAnimationFrame(play); });
+    sl.querySelector('.prev')?.addEventListener('click', () => select(i - 1));
+    sl.querySelector('.next')?.addEventListener('click', () => select(i + 1));
+    dots.forEach((d, k) => d.addEventListener('click', () => select(k)));
+    hoverTarget.addEventListener('mouseenter', updateRotation);
+    hoverTarget.addEventListener('mouseleave', updateRotation);
+    sl.addEventListener('focusin', updateRotation);
+    sl.addEventListener('focusout', e => { if (!sl.contains(e.relatedTarget)) requestAnimationFrame(updateRotation); });
+    document.addEventListener('visibilitychange', updateRotation);
+    reducedMotion.addEventListener('change', updateRotation);
+    hoverSupported.addEventListener('change', updateRotation);
     sl.addEventListener('keydown', e => {
       if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
       e.preventDefault();
-      show(i + (e.key === 'ArrowRight' ? 1 : -1));
+      select(i + (e.key === 'ArrowRight' ? 1 : -1));
     });
     let x0 = null; sl.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-    sl.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
-    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; play(); }).observe(sl);
+    sl.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) select(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; updateRotation(); }).observe(sl);
+    updateRotation();
   });
 })();

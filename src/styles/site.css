@@ -5275,6 +5275,16 @@ fieldset {
   animation: slzoom 9s ease-out both;
 }
 
+.slider.is-rotation-paused .sl-bg {
+  animation-play-state: paused;
+}
+
+@media (any-hover: hover) {
+  .slider-sec:hover .sl-bg {
+    animation-play-state: paused;
+  }
+}
+
 @keyframes slzoom {
   from {
     transform: scale(1.08);

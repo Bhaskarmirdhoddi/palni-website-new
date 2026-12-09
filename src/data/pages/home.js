@@ -5,6 +5,12 @@ import { chromeByPage } from './navigation'
 import { crossPlatformSolutions } from './crossPlatformSolutions'
 import { howWeWorkSteps } from './howWeWorkSteps'
 
+const homeSolutionDescriptions = {
+  '/data-engineering': 'Connect fragmented data, build reliable pipelines and create trusted, AI-ready foundations for analytics and better business decisions.',
+  '/ai-automation': 'Bring enterprise knowledge, intelligent agents and workflow automation together to reduce manual effort and turn AI into practical business outcomes.',
+  '/cx-solutions': 'Connect customer journeys across channels and teams, improve support experiences and help people get consistent, useful answers faster.',
+}
+
 // Local content preserved verbatim. Reorder sections here; templates contain no page copy.
 export default {
   layout: "PageLayout",
@@ -316,7 +322,13 @@ export default {
       "label3": "Explore Databricks",
       "divSpace20": "\n          ",
       "aSpace9": "\n        ",
-      crossPlatformSolutions,
+      crossPlatformSolutions: {
+        ...crossPlatformSolutions,
+        cards: crossPlatformSolutions.cards.map(card => ({
+          ...card,
+          description: homeSolutionDescriptions[card.href] ?? card.description,
+        })),
+      },
       "sectionSpace2": "\n  "
     }
   },
