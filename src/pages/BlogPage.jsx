@@ -141,7 +141,7 @@ function Archive() {
           </div>
           <div className="journal-hero-intro">
             <p className="lead">{journalDescription}</p>
-            <a href="#latest-insights" className="journal-read">Explore the journal <span><InlineArrow direction="down" /></span></a>
+            <a href="#latest-insights" className="journal-read">Explore more <span><InlineArrow direction="down" /></span></a>
           </div>
         </div>
       </section>
@@ -153,14 +153,14 @@ function Archive() {
               <p className="journal-kicker">The archive</p>
               <h2 id="journal-index-title">Latest insights</h2>
             </div>
-            <form action={archivePath()} onSubmit={search} role="search" className="journal-search" key={query}>
+            {/* <form action={archivePath()} onSubmit={search} role="search" className="journal-search" key={query}>
               <label htmlFor="journal-query">Search articles</label>
               <div>
                 <input id="journal-query" name="q" type="search" defaultValue={query} placeholder="Title or keyword" />
                 {topic && <input type="hidden" name="topic" value={topic} />}
                 <button className="btn btn-ghost" type="submit">Search</button>
               </div>
-            </form>
+            </form> */}
           </div>
           <nav aria-label="Explore topics" className="journal-topics">
             <Link to={urlFor(1, '')} aria-current={!topic ? 'true' : undefined} preventScrollReset>All articles</Link>

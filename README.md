@@ -22,11 +22,11 @@ Run npm install when dependencies are needed, npm run dev for a local preview, a
 
 The contact, careers, and Engagement Models Guide forms post to the Vercel function at `/api/submissions`, which sends through [Mailgun SMTP](https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/send-smtp).
 
-All outgoing form emails currently go to `bhaskar.m@palni.com` for testing, including the optional guide PDF. Clear `testRecipient` in `api/submissions.js` and redeploy to restore the recipients below and guide delivery to the requester.
+Form notifications go to the addresses listed below. When `ENGAGEMENT_GUIDE_PDF_URL` is configured, the optional guide PDF is emailed directly to the requester.
 
-| Form | Recipient |
+| Form | Normal recipients |
 | --- | --- |
-| Contact | `bhaskar.m@palni.com` |
+| Contact | `info@palni.com`, `sudhi@palni.com`, `liza@palni.com`, `sales@palni.com`, `prem.l@palni.com` |
 | Careers job application | `jobs@palni.com` |
 | Engagement Models Guide | `sales@palni.com` |
 

@@ -224,7 +224,7 @@ export default {
       },
       "cardTitle": "Revenue Cloud & CPQ",
       "pProps2": {},
-      "description2": "Simplify complex quoting, pricing and approvals. Connect the steps that move a deal from quote to cash.",
+      "description2": "Simplify complex quoting, pricing and approval processes. Connect the steps that move a deal from quote to cash.",
       "divProps7": {
         "className": "row"
       },
@@ -681,7 +681,7 @@ export default {
       "pProps": {
         "className": "lead"
       },
-      "description": "We bring these in where they make the Salesforce solution stronger.",
+      "description": "We bring these in where we make the Salesforce solution stronger.",
       "divProps4": {
         "className": "ledger compact"
       },
@@ -708,7 +708,7 @@ export default {
             "h3Props": {},
             "cardTitle": "Platform & Integration",
             "pProps": {},
-            "description": "Connect Salesforce with ERP, finance and other enterprise systems. Plan APIs and integrations around reliable information flow."
+            "description": "Connect Salesforce with ERP, Finance and other enterprise systems. Plan APIs and integrations around reliable information flow."
           }
         },
         {

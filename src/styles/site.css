@@ -1,7 +1,3 @@
-/* Palni "Confluence" design system, v2
-   Layout: asymmetric 12 column grid. Headlines hang left, reading copy sits in an offset column.
-   Ground: the logo navy. Atmosphere: a fixed gradient layer whose tones shift section by section.
-   Signature: the live flow field. Type: Space Grotesk, one family for headlines and reading, self hosted. */
 @property --tone-a {
   syntax: '<color>';
   inherits: true;
@@ -33,38 +29,28 @@
   --mist: #AAB6CF;
   --dim: #8592B0;
   --wash: 238 242 250;
-  /* rgb channels for hover washes */
-  /* Palni brand, from the logo */
   --brand-hi: #A99BFF;
-  /* Iris: company accent for text, lines and icons */
   --value: #E8B45A;
-  /* gold, used only for value in scenes and fields */
   --glow: 169 155 255;
-  /* pointer glow, iris */
   --btn-bg: #A99BFF;
   --btn-fg: #120C33;
   --btn-hover: #BDB2FF;
-  /* service currents: wayfinding colours */
   --sf: #4FB6FF;
   --sn: #5ED9A0;
   --db: #FF7448;
   --brand: var(--brand-hi);
-  /* semantic */
   --review: #F5C451;
   --danger: #FF8E8E;
   --accent: var(--brand);
   --grain: .09;
-  /* tones (animated by scroll) */
   --tone-a: #33287F;
   --tone-b: #123A78;
   --tone-c: #2A2470;
   color-scheme: dark;
 
-  /* type: fixed scale, three breakpoints (desktop >= 1024, tablet 640 to 1023, phone < 640) */
   --display: "Space Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
   --text: "Space Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
   --fs-display: 5rem;
-  /* 80  home H1 */
   --fs-h1: 4rem;
   /* 64  page H1, CTA heading */
   --fs-h2: 3rem;
@@ -87,7 +73,7 @@
   /* 64  case figures, stage numbers */
   --sec-y: 7.55rem;
   /* 96  section padding */
-  --head-gap: 3rem;
+  --head-gap: 3.8rem;
   /* 48  section head to content */
   --hero-top: 7.5rem;
   --hero-bottom: 6rem;
@@ -806,7 +792,7 @@ p {
 
 .btns {
   display: flex;
-  /* flex-wrap: wrap; */
+  flex-wrap: wrap;
   gap: .75rem;
 }
 
@@ -1520,9 +1506,13 @@ a.tile:focus-visible::before {
 }
 
 .current {
+  --current-art-height: 230px;
   position: relative;
+  isolation: isolate;
+  min-width: 0;
   display: grid;
-  grid-template-rows: 230px auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: var(--current-art-height) auto;
   border-radius: var(--r-tile);
   overflow: hidden;
   text-decoration: none;
@@ -1537,13 +1527,24 @@ a.tile:focus-visible::before {
 }
 
 .current canvas {
+  position: relative;
+  z-index: 0;
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 0;
   width: 100%;
-  height: 100%;
+  height: var(--current-art-height);
   display: block;
   border-bottom: 1px solid var(--line);
 }
 
 .current .body {
+  position: relative;
+  z-index: 1;
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
   padding: var(--s6);
   display: grid;
   gap: var(--s3);
@@ -1564,22 +1565,23 @@ a.tile:focus-visible::before {
   }
 
   .current {
-    grid-template-rows: 170px auto;
+    --current-art-height: 170px;
   }
 }
 
 /* ---------- steps (real sequences only) ---------- */
 .steps {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--steps-columns, 4), minmax(0, 1fr));
   gap: var(--s5);
   position: relative;
   list-style: none;
   margin: 0;
   padding: 0;
+  padding-top: var(--s7);
 }
 
-.steps::before {
+/* .steps::before {
   content: "";
   position: absolute;
   top: 21px;
@@ -1587,7 +1589,7 @@ a.tile:focus-visible::before {
   right: 22px;
   height: 1px;
   background: linear-gradient(90deg, var(--line-strong), var(--accent), var(--line-strong));
-}
+} */
 
 .step {
   position: relative;
@@ -2322,7 +2324,7 @@ a.tile:focus-visible::before {
 }
 
 .split> :first-child {
-  grid-column: 1 / span 4;
+  grid-column: 1 / span 5;
 }
 
 .split> :last-child {
@@ -2705,7 +2707,7 @@ fieldset {
 .credential-logos {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--s3);
+  gap: var(--s4);
 }
 
 .credential-logos img {
@@ -4863,19 +4865,30 @@ fieldset {
   background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent 55%), var(--glass);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-}
 
-.band-glow {
-  position: absolute;
-  z-index: -1;
-  width: 420px;
-  height: 420px;
-  left: -120px;
-  top: 50%;
-  transform: translateY(-50%);
-  border-radius: 50%;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 35%, transparent), transparent);
-  animation: bandglow 9s ease-in-out infinite alternate;
+
+  .band-glow {
+    position: absolute;
+    z-index: -1;
+    width: 420px;
+    height: 420px;
+    left: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 35%, transparent), transparent);
+    animation: bandglow 9s ease-in-out infinite alternate;
+  }
+
+  .btns {
+    display: grid;
+    flex-direction: column;
+    grid-auto-columns: max-content;
+    align-items: center;
+    justify-content: end;
+    flex-wrap: wrap;
+    gap: .75rem;
+  }
 }
 
 @keyframes bandglow {
@@ -5500,6 +5513,14 @@ fieldset {
 .ps-body {
   display: grid;
   gap: var(--s5);
+
+  .credential-logos img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
 }
 
 .ps-body h2 {

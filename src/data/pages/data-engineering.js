@@ -679,7 +679,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Source map, quality risks, and a sequenced modernization plan."
+            "label3": "A source map, quality issues, and a modernization roadmap."
           }
         },
         {
@@ -699,7 +699,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Pipeline inventory, bottleneck list, and a 90-day acceleration scope."
+            "label3": "A pipeline map, bottlenecks, and a 90-day efficiency plan."
           }
         },
         {
@@ -719,7 +719,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Metric conflict list, governed model recommendations, and dashboard priorities."
+            "label3": "Metric conflicts, model fixes, and dashboard improvements."
           }
         },
         {
@@ -739,7 +739,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Readiness score, data gaps, and the first AI-safe use case."
+            "label3": "Readiness score, known gaps, and a safe first AI use case."
           }
         }
       ]
@@ -751,7 +751,7 @@ export default {
     "content": "\n"
   },
   {
-    "type": "HowSectionVariant2",
+    "type": "HowSection",
     "key": "how",
     "content": {
       "sectionProps": {
@@ -777,52 +777,26 @@ export default {
         "className": "lead"
       },
       "description": "From assessment through production. Data platforms built for quality, governance and AI readiness.",
-      "processStepsVariant2": {
-        "olProps": {
-          "className": "steps three",
-          "style": {
-            "listStyle": "none",
-            "margin": "0",
-            "padding": "0"
-          }
+      "processSteps": [
+        {
+          "title": "Align",
+          "description": "We review your current data environment and identify where quality, pipelines, or AI readiness can improve.",
+          "icon": iconPaths.targetArrow,
+          "colorClass": "c-databricks"
         },
-        "liProps": {
-          "className": "step"
+        {
+          "title": "Execute",
+          "description": "From assessment and architecture to implementation — one team designs and builds platforms that unify data, analytics, and AI.",
+          "icon": iconPaths.gearPlay,
+          "colorClass": "c-salesforce"
         },
-        "spanProps": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label": "1",
-        "h3Props": {},
-        "cardTitle": "Align",
-        "pProps": {},
-        "description": "We review your current data environment and identify where quality, pipelines, or AI readiness can improve.",
-        "liProps2": {
-          "className": "step"
-        },
-        "spanProps2": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label2": "2",
-        "h3Props2": {},
-        "cardTitle2": "Execute",
-        "pProps2": {},
-        "description2": "From assessment and architecture to implementation — one team designs and builds platforms that unify data, analytics, and AI.",
-        "liProps3": {
-          "className": "step"
-        },
-        "spanProps3": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label3": "3",
-        "h3Props3": {},
-        "cardTitle3": "Scale",
-        "pProps3": {},
-        "description3": "Architectures designed for growth and complexity, with governed data that stays reliable as the business expands."
-      }
+        {
+          "title": "Scale",
+          "description": "Architectures designed for growth and complexity, with governed data that stays reliable as the business expands.",
+          "icon": iconPaths.growthChart,
+          "colorClass": "c-servicenow"
+        }
+      ]
     }
   },
   {

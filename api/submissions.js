@@ -8,7 +8,6 @@ import { engagementInterests } from '../src/content/engagementGuide.js'
 
 const reply = (status, body) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } })
 const unavailable = 'We could not send your submission. Please try again.'
-const testRecipient = 'bhaskar.m@palni.com'
 const emailPattern = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/
 const uuidPattern = /^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i
 
@@ -60,9 +59,9 @@ async function buildEmail(form) {
   if (kind === 'contact') {
     const company = readText(form, 'company', 'Company', limits.company, true)
     return {
-      to: ['info@palni.com'],
+      to: ['info@palni.com', 'sudhi@palni.com', 'liza@palni.com', 'sales@palni.com', 'prem.l@palni.com'],
       replyTo: { address: email },
-      subject: 'New enquiry from the Palni website',
+      subject: 'New Contact Inquiry from the Palni website',
       text: [...lines, `Company: ${company}`, `SMS opt-in: ${form.get('sms') === 'on' ? 'Yes' : 'No'}`,
         '', 'Message', message || 'Not provided'].join('\n'),
     }
@@ -97,7 +96,7 @@ function buildGuideEmails(form) {
     {
       to: ['sales@palni.com'],
       replyTo: { address: email },
-      subject: 'New Engagement Models Guide request',
+      subject: 'New Engagement Models Guide request From the Palni website',
       text: [
         `First name: ${firstName}`, `Last name: ${lastName}`, `Work email: ${email}`,
         `Company: ${company}`, `Phone: ${phone}`, `Area of interest: ${interest}`,
@@ -178,7 +177,6 @@ export default {
         from: { name: 'Palni Website', address: user },
         messageId: `<website.${submissionId}.${fingerprint}@${user.split('@')[1]}>`,
         ...email,
-        to: testRecipient ? [testRecipient] : email.to,
       })
     }
 

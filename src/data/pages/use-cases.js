@@ -709,11 +709,11 @@ export default {
       "pProps3": {
         "className": "small muted",
         "style": {
-          "marginTop": "var(--s6)"
+          "marginTop": "var(--s9)"
         },
         "data-v": "Cross Platform filter appears once a case genuinely uses more than one of the three services. None of the eleven current cases does."
       },
-      "description2": "Cross Platform examples will appear here once a published case uses more than one service.",
+      // "description2": "Cross Platform examples will appear here once a published case uses more than one service.",
       "divSpace19": "\n"
     }
   },

@@ -665,7 +665,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Ranked opportunity list, data and process gaps, and a 90 day automation path."
+            "label3": "Top opportunities, key gaps, and a 90-day automation plan."
           }
         },
         {
@@ -685,7 +685,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Working agent workflow, governance notes and an expansion backlog."
+            "label3": "A working agent, guardrails, and a backlog for scaling up."
           }
         },
         {
@@ -705,7 +705,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Source inventory, retrieval design and a first answer set with owners."
+            "label3": "Source list, retrieval design, and answers with ownership."
           }
         },
         {
@@ -725,7 +725,7 @@ export default {
             "bProps": {},
             "label2": "You get",
             "spanProps2": {},
-            "label3": "Voice intake path, routing rules and a quality baseline for the first process."
+            "label3": "Voice intake, routing rules, and a baseline quality score."
           }
         }
       ]
@@ -737,7 +737,7 @@ export default {
     "content": "\n"
   },
   {
-    "type": "HowSectionVariant2",
+    "type": "HowSection",
     "key": "how",
     "content": {
       "sectionProps": {
@@ -763,52 +763,26 @@ export default {
         "className": "lead"
       },
       "description": "From assessment through production. AI built for real workflows, governance and scale.",
-      "processStepsVariant2": {
-        "olProps": {
-          "className": "steps three",
-          "style": {
-            "listStyle": "none",
-            "margin": "0",
-            "padding": "0"
-          }
+      "processSteps": [
+        {
+          "title": "Align",
+          "description": "We rank automation opportunities, map workflow bottlenecks and check data readiness, ending with a 90 day automation path.",
+          "icon": iconPaths.targetArrow,
+          "colorClass": "c-databricks"
         },
-        "liProps": {
-          "className": "step"
+        {
+          "title": "Execute",
+          "description": "One team builds the agents, integrations and approval steps, from architecture to rollout, with governance notes.",
+          "icon": iconPaths.gearPlay,
+          "colorClass": "c-salesforce"
         },
-        "spanProps": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label": "1",
-        "h3Props": {},
-        "cardTitle": "Align",
-        "pProps": {},
-        "description": "We rank automation opportunities, map workflow bottlenecks and check data readiness, ending with a 90 day automation path.",
-        "liProps2": {
-          "className": "step"
-        },
-        "spanProps2": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label2": "2",
-        "h3Props2": {},
-        "cardTitle2": "Execute",
-        "pProps2": {},
-        "description2": "One team builds the agents, integrations and approval steps, from architecture to rollout, with governance notes.",
-        "liProps3": {
-          "className": "step"
-        },
-        "spanProps3": {
-          "className": "n",
-          "aria-hidden": "true"
-        },
-        "label3": "3",
-        "h3Props3": {},
-        "cardTitle3": "Scale",
-        "pProps3": {},
-        "description3": "We expand through the pilot's expansion backlog, tracking accuracy and automation coverage as usage grows."
-      }
+        {
+          "title": "Scale",
+          "description": "We expand through the pilot's expansion backlog, tracking accuracy and automation coverage as usage grows.",
+          "icon": iconPaths.growthChart,
+          "colorClass": "c-servicenow"
+        }
+      ]
     }
   },
   {

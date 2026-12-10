@@ -175,6 +175,16 @@ export default {
     "content": "\n\n  "
   },
   {
+    type: 'AnnouncementSection',
+    key: 'latest-announcement',
+    content: {
+      id: 'latest-announcement',
+      label: 'Latest announcement',
+      title: 'Palni Achieves ISO/IEC 42001 Certification and SOC 2 Type 2 Attestation',
+      href: '/iso-certified',
+    },
+  },
+  {
     type: 'TrustSection',
     key: 'trust',
     content: {

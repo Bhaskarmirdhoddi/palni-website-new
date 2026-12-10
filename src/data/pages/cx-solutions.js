@@ -693,7 +693,7 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Journey friction map, ranked fixes, and a 90-day CX path."
+              "label3": "Journey map, priority fixes,  a 90-day CX rollout plan."
             }
           },
           {
@@ -713,7 +713,7 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Support flow map, assist opportunities, and a fundable automation scope."
+              "label3": "Support flows, AI use cases, and a scoped automation plan."
             }
           },
           {
@@ -733,7 +733,7 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Channel operating model, case ownership rules, and an implementation plan."
+              "label3": "Channel model, case ownership, and an implementation plan."
             }
           },
           {
@@ -753,7 +753,7 @@ export default {
               "bProps": {},
               "label2": "You get",
               "spanProps2": {},
-              "label3": "Knowledge gap list, ownership model, and a first consistent answer set."
+              "label3": "Knowledge gaps, named owners, and a shared set of answers."
             }
           }
         ]
@@ -765,7 +765,7 @@ export default {
       "content": "\n"
     },
     {
-      "type": "HowSectionVariant2",
+      "type": "HowSection",
       "key": "how",
       "content": {
         "sectionProps": {
@@ -791,52 +791,26 @@ export default {
           "className": "lead"
         },
         "description": "From assessment through production. CX built for journeys, service operations and scale.",
-        "processStepsVariant2": {
-          "olProps": {
-            "className": "steps three",
-            "style": {
-              "listStyle": "none",
-              "margin": "0",
-              "padding": "0"
-            }
+        "processSteps": [
+          {
+            "title": "Align",
+            "description": "We assess your current journeys, support model, and operations to identify where CX and automation can improve.",
+            "icon": iconPaths.targetArrow,
+            "colorClass": "c-databricks"
           },
-          "liProps": {
-            "className": "step"
+          {
+            "title": "Execute",
+            "description": "From journey design to platform delivery — one team connects channels, data, and AI into working customer operations.",
+            "icon": iconPaths.gearPlay,
+            "colorClass": "c-salesforce"
           },
-          "spanProps": {
-            "className": "n",
-            "aria-hidden": "true"
-          },
-          "label": "1",
-          "h3Props": {},
-          "cardTitle": "Align",
-          "pProps": {},
-          "description": "We assess your current journeys, support model, and operations to identify where CX and automation can improve.",
-          "liProps2": {
-            "className": "step"
-          },
-          "spanProps2": {
-            "className": "n",
-            "aria-hidden": "true"
-          },
-          "label2": "2",
-          "h3Props2": {},
-          "cardTitle2": "Execute",
-          "pProps2": {},
-          "description2": "From journey design to platform delivery — one team connects channels, data, and AI into working customer operations.",
-          "liProps3": {
-            "className": "step"
-          },
-          "spanProps3": {
-            "className": "n",
-            "aria-hidden": "true"
-          },
-          "label3": "3",
-          "h3Props3": {},
-          "cardTitle3": "Scale",
-          "pProps3": {},
-          "description3": "Processes designed for growth and complexity, with CX systems built for consistent service and measurable loyalty outcomes."
-        }
+          {
+            "title": "Scale",
+            "description": "Processes designed for growth and complexity, with CX systems built for consistent service and measurable loyalty outcomes.",
+            "icon": iconPaths.growthChart,
+            "colorClass": "c-servicenow"
+          }
+        ]
       }
     },
     {

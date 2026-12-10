@@ -795,7 +795,7 @@ export default {
         "spanProps9": {
           "className": "chip c-brand"
         },
-        "label7": "Hyderabad ×4",
+        "label7": "Hyderabad",
         "spanProps10": {
           "className": "chip c-brand"
         },
